@@ -25,13 +25,13 @@ A standalone engine that turns familiar phrases into Super Speech puzzles: strin
 
 ```bash
 pip install -r requirements.txt
-python3 -m pytest -q                                  # 24 tests
+python3 -m pytest -q                                  # 27 tests
 python3 -m superspeech_gen batch --top 50 --out output/batch-002.json
 python3 -m superspeech_gen alternatives "Piece of cake" -n 20
 python3 -m superspeech_gen score "PEE SUCK ACHE" "Piece of cake"
 ```
 
-`batch` skips answers already listed in `data/approved.json`, if that file exists. The engine reads that file but never writes it.
+`batch` skips answers in `data/approved.json` and never re-offers a puzzle a reviewer rejected or sent back for revision (`data/reviews/*.json`). When a rejection says the puzzle was too visually close, the words that spelled out the answer are banned for that answer. The engine reads these files but never writes them; they are written from exported review decisions.
 
 ## Reviewing
 

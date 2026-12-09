@@ -43,7 +43,19 @@ REDUCED = {
 # Words CMUdict does not know, so they can appear in answers.
 EXTRA = {
     "mcdonald's": [["M", "AH0", "K", "D", "AA1", "N", "AH0", "L", "D", "Z"]],
+    "incredibles": [["IH2", "N", "K", "R", "EH1", "D", "AH0", "B", "AH0", "L", "Z"]],
+    "thrones": [["TH", "R", "OW1", "N", "Z"]],
+    "squarepants": [["S", "K", "W", "EH1", "R", "P", "AE2", "N", "T", "S"]],
+    "zookeeper": [["Z", "UW1", "K", "IY2", "P", "ER0"]],
+    "sharpener": [["SH", "AA1", "R", "P", "AH0", "N", "ER0"]],
+    "supervillain": [["S", "UW1", "P", "ER0", "V", "IH2", "L", "AH0", "N"]],
 }
+
+
+def _spelled_out(word, phones):
+    """True for a letter-by-letter reading (TAC as T-A-C): a short word with a vowel per letter."""
+    letters = len(re.sub(r"[^a-z]", "", word))
+    return letters <= 4 and sum(1 for t in phones if t[:2] in VOWELS) >= letters
 
 
 def is_vowel(t):
@@ -82,6 +94,9 @@ def pronunciations(word, reduced=True):
         n = norm(p)
         if n not in out:
             out.append(n)
+    if len(out) > 1:
+        kept = [n for n in out if not _spelled_out(w, n)]
+        out = kept or out
     return out
 
 

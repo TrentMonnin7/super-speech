@@ -1,0 +1,1207 @@
+{
+ "source": "output/batch-001.json",
+ "reviews": [
+  {
+   "id": "SS-0001",
+   "puzzle": "ROUGH RIDGE ARE EIGHT ARE",
+   "answer": "Refrigerator",
+   "category": "Household",
+   "difficulty": "Expert",
+   "qualityScore": 95.2,
+   "scores": {
+    "phoneticAccuracy": 39.6,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T19:59:47.327Z"
+   }
+  },
+  {
+   "id": "SS-0002",
+   "puzzle": "PETE SUPPORT HE",
+   "answer": "Pizza party",
+   "category": "Food",
+   "difficulty": "Expert",
+   "qualityScore": 93.9,
+   "scores": {
+    "phoneticAccuracy": 36.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T19:59:52.360Z"
+   }
+  },
+  {
+   "id": "SS-0003",
+   "puzzle": "ROW LURK O STIR",
+   "answer": "Roller coaster",
+   "category": "Object",
+   "difficulty": "Expert",
+   "qualityScore": 93.1,
+   "scores": {
+    "phoneticAccuracy": 39.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T19:59:56.110Z"
+   }
+  },
+  {
+   "id": "SS-0004",
+   "puzzle": "MINE DOUGH FIRM AT ARE",
+   "answer": "Mind over matter",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 93.0,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 17.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:00:02.526Z"
+   }
+  },
+  {
+   "id": "SS-0005",
+   "puzzle": "PULL HE SAW FUSS ARE",
+   "answer": "Police officer",
+   "category": "Occupation",
+   "difficulty": "Expert",
+   "qualityScore": 92.9,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:00:04.943Z"
+   }
+  },
+  {
+   "id": "SS-0006",
+   "puzzle": "PEE SUCK ACHE",
+   "answer": "Piece of cake",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 92.8,
+   "scores": {
+    "phoneticAccuracy": 39.3,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:00:06.693Z"
+   }
+  },
+  {
+   "id": "SS-0007",
+   "puzzle": "SIGH MINCE AS",
+   "answer": "Simon says",
+   "category": "Culture",
+   "difficulty": "Expert",
+   "qualityScore": 92.4,
+   "scores": {
+    "phoneticAccuracy": 36.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:00:08.860Z"
+   }
+  },
+  {
+   "id": "SS-0008",
+   "puzzle": "COUGH EAT A BULL",
+   "answer": "Coffee table",
+   "category": "Household",
+   "difficulty": "Expert",
+   "qualityScore": 92.4,
+   "scores": {
+    "phoneticAccuracy": 36.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:00:12.159Z"
+   }
+  },
+  {
+   "id": "SS-0009",
+   "puzzle": "CAUSE TO NOR MUD NAIL EGG",
+   "answer": "Cost an arm and a leg",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 92.3,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 22.0,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 6,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:00:27.342Z"
+   }
+  },
+  {
+   "id": "SS-0010",
+   "puzzle": "TOM A SAID IS AN",
+   "answer": "Thomas Edison",
+   "category": "Person",
+   "difficulty": "Hard",
+   "qualityScore": 92.2,
+   "scores": {
+    "phoneticAccuracy": 38.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:00:40.042Z"
+   }
+  },
+  {
+   "id": "SS-0011",
+   "puzzle": "WE LAUGH ARCH AN",
+   "answer": "Wheel of Fortune",
+   "category": "Television",
+   "difficulty": "Expert",
+   "qualityScore": 92.0,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:02:09.225Z"
+   }
+  },
+  {
+   "id": "SS-0012",
+   "puzzle": "LAW SAN JEALOUS",
+   "answer": "Los Angeles",
+   "category": "Place",
+   "difficulty": "Medium",
+   "qualityScore": 91.9,
+   "scores": {
+    "phoneticAccuracy": 36.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:02:23.808Z"
+   }
+  },
+  {
+   "id": "SS-0013",
+   "puzzle": "SELF OWN",
+   "answer": "Cell phone",
+   "category": "Object",
+   "difficulty": "Medium",
+   "qualityScore": 91.9,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 2,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:02:52.291Z"
+   }
+  },
+  {
+   "id": "SS-0014",
+   "puzzle": "SEEK RAW TIE TEN TO TEA",
+   "answer": "Secret identity",
+   "category": "Superhero",
+   "difficulty": "Expert",
+   "qualityScore": 91.8,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:02:54.824Z"
+   }
+  },
+  {
+   "id": "SS-0015",
+   "puzzle": "RIM OAK AND ROLE",
+   "answer": "Remote control",
+   "category": "Household",
+   "difficulty": "Expert",
+   "qualityScore": 91.6,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:02:59.174Z"
+   }
+  },
+  {
+   "id": "SS-0016",
+   "puzzle": "BAKE A NONE DIGS",
+   "answer": "Bacon and eggs",
+   "category": "Food",
+   "difficulty": "Expert",
+   "qualityScore": 91.4,
+   "scores": {
+    "phoneticAccuracy": 36.7,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:03:10.974Z"
+   }
+  },
+  {
+   "id": "SS-0017",
+   "puzzle": "FLAW RUDD A",
+   "answer": "Florida",
+   "category": "Place",
+   "difficulty": "Medium",
+   "qualityScore": 91.3,
+   "scores": {
+    "phoneticAccuracy": 39.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:03:20.090Z"
+   }
+  },
+  {
+   "id": "SS-0018",
+   "puzzle": "BY SICKLE",
+   "answer": "Bicycle",
+   "category": "Object",
+   "difficulty": "Easy",
+   "qualityScore": 90.9,
+   "scores": {
+    "phoneticAccuracy": 39.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 2,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:03:52.757Z"
+   }
+  },
+  {
+   "id": "SS-0019",
+   "puzzle": "SOUP ARE HE ROW",
+   "answer": "Superhero",
+   "category": "Superhero",
+   "difficulty": "Medium",
+   "qualityScore": 90.7,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 15.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:03:59.374Z"
+   }
+  },
+  {
+   "id": "SS-0020",
+   "puzzle": "PEE SUNK WHY IT",
+   "answer": "Peace and quiet",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 90.7,
+   "scores": {
+    "phoneticAccuracy": 36.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:04:08.607Z"
+   }
+  },
+  {
+   "id": "SS-0021",
+   "puzzle": "TOOTH ARE AS QUEUE",
+   "answer": "To the rescue",
+   "category": "Superhero",
+   "difficulty": "Expert",
+   "qualityScore": 90.4,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:04:22.457Z"
+   }
+  },
+  {
+   "id": "SS-0022",
+   "puzzle": "LEE AN ARE TOAD OF IN SEE",
+   "answer": "Leonardo da Vinci",
+   "category": "Person",
+   "difficulty": "Expert",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 18.4,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 7,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:04:31.507Z"
+   }
+  },
+  {
+   "id": "SS-0023",
+   "puzzle": "COKE AN IT",
+   "answer": "Coconut",
+   "category": "Food",
+   "difficulty": "Medium",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 36.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:04:39.240Z"
+   }
+  },
+  {
+   "id": "SS-0024",
+   "puzzle": "AN TORQUE TICK A",
+   "answer": "Antarctica",
+   "category": "Place",
+   "difficulty": "Hard",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 38.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:04:49.907Z"
+   }
+  },
+  {
+   "id": "SS-0025",
+   "puzzle": "ADD PULSE EYED ARE",
+   "answer": "Apple cider",
+   "category": "Food",
+   "difficulty": "Expert",
+   "qualityScore": 89.9,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:05:01.496Z"
+   }
+  },
+  {
+   "id": "SS-0026",
+   "puzzle": "TECH SIS",
+   "answer": "Texas",
+   "category": "Place",
+   "difficulty": "Medium",
+   "qualityScore": 89.9,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 2,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:05:10.023Z"
+   }
+  },
+  {
+   "id": "SS-0027",
+   "puzzle": "SAW CURB HALL",
+   "answer": "Soccer ball",
+   "category": "Object",
+   "difficulty": "Hard",
+   "qualityScore": 89.7,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:05:17.057Z"
+   }
+  },
+  {
+   "id": "SS-0028",
+   "puzzle": "PACK ACHE SINCERE UP",
+   "answer": "Pancakes and syrup",
+   "category": "Food",
+   "difficulty": "Expert",
+   "qualityScore": 89.5,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:05:26.556Z"
+   }
+  },
+  {
+   "id": "SS-0029",
+   "puzzle": "LAMB AN AID",
+   "answer": "Lemonade",
+   "category": "Food",
+   "difficulty": "Medium",
+   "qualityScore": 88.9,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:05:34.690Z"
+   }
+  },
+  {
+   "id": "SS-0030",
+   "puzzle": "VETERAN AIRY IN",
+   "answer": "Veterinarian",
+   "category": "Occupation",
+   "difficulty": "Medium",
+   "qualityScore": 88.8,
+   "scores": {
+    "phoneticAccuracy": 39.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 14.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "rejected",
+   "review": {
+    "reasons": [],
+    "note": "Rejecting, too close to the original",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:06:16.479Z"
+   }
+  },
+  {
+   "id": "SS-0031",
+   "puzzle": "AID I MUD IS AN",
+   "answer": "A dime a dozen",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 88.8,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 4,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:06:23.489Z"
+   }
+  },
+  {
+   "id": "SS-0032",
+   "puzzle": "PAY PART OWL",
+   "answer": "Paper towel",
+   "category": "Household",
+   "difficulty": "Expert",
+   "qualityScore": 88.5,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:06:32.356Z"
+   }
+  },
+  {
+   "id": "SS-0033",
+   "puzzle": "MARE A LIMB AN ROW",
+   "answer": "Marilyn Monroe",
+   "category": "Person",
+   "difficulty": "Hard",
+   "qualityScore": 88.4,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:06:43.049Z"
+   }
+  },
+  {
+   "id": "SS-0034",
+   "puzzle": "MINE TREE DARE",
+   "answer": "Mind reader",
+   "category": "Superhero",
+   "difficulty": "Expert",
+   "qualityScore": 88.4,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:06:53.172Z"
+   }
+  },
+  {
+   "id": "SS-0035",
+   "puzzle": "BRAY KALE EGG",
+   "answer": "Break a leg",
+   "category": "Expression",
+   "difficulty": "Medium",
+   "qualityScore": 88.1,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 15.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.9
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:06:58.956Z"
+   }
+  },
+  {
+   "id": "SS-0036",
+   "puzzle": "SIGH AN TEST",
+   "answer": "Scientist",
+   "category": "Occupation",
+   "difficulty": "Medium",
+   "qualityScore": 87.6,
+   "scores": {
+    "phoneticAccuracy": 36.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:07:09.656Z"
+   }
+  },
+  {
+   "id": "SS-0037",
+   "puzzle": "ARE JENNA ME",
+   "answer": "Archenemy",
+   "category": "Superhero",
+   "difficulty": "Hard",
+   "qualityScore": 87.6,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:07:20.205Z"
+   }
+  },
+  {
+   "id": "SS-0038",
+   "puzzle": "SEND ARE ELLE A",
+   "answer": "Cinderella",
+   "category": "Movie",
+   "difficulty": "Medium",
+   "qualityScore": 86.9,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:07:29.705Z"
+   }
+  },
+  {
+   "id": "SS-0039",
+   "puzzle": "COLLIDE ASK HOPE",
+   "answer": "Kaleidoscope",
+   "category": "Object",
+   "difficulty": "Easy",
+   "qualityScore": 86.4,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:07:38.822Z"
+   }
+  },
+  {
+   "id": "SS-0040",
+   "puzzle": "THUS DOWN DUMB YOU SICK",
+   "answer": "The Sound of Music",
+   "category": "Movie",
+   "difficulty": "Expert",
+   "qualityScore": 85.7,
+   "scores": {
+    "phoneticAccuracy": 35.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 4,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:07:50.072Z"
+   }
+  },
+  {
+   "id": "SS-0041",
+   "puzzle": "TICKED HE A SEAT O",
+   "answer": "Tic tac toe",
+   "category": "Culture",
+   "difficulty": "Medium",
+   "qualityScore": 85.4,
+   "scores": {
+    "phoneticAccuracy": 37.7,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 11.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "rejected",
+   "review": {
+    "reasons": [],
+    "note": "Too far off original word",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:08:12.559Z"
+   }
+  },
+  {
+   "id": "SS-0042",
+   "puzzle": "SAN TUCK LOSS",
+   "answer": "Santa Claus",
+   "category": "Person",
+   "difficulty": "Hard",
+   "qualityScore": 85.0,
+   "scores": {
+    "phoneticAccuracy": 37.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:08:14.938Z"
+   }
+  },
+  {
+   "id": "SS-0043",
+   "puzzle": "RUB HERB AUNT",
+   "answer": "Rubber band",
+   "category": "Object",
+   "difficulty": "Hard",
+   "qualityScore": 84.1,
+   "scores": {
+    "phoneticAccuracy": 37.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Poor phonetic match"
+    ],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:08:31.455Z"
+   }
+  },
+  {
+   "id": "SS-0044",
+   "puzzle": "CRUST A FORK ALUM BUS",
+   "answer": "Christopher Columbus",
+   "category": "Person",
+   "difficulty": "Hard",
+   "qualityScore": 82.7,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:08:40.738Z"
+   }
+  },
+  {
+   "id": "SS-0045",
+   "puzzle": "SAT ARE DEAN ISLE OF",
+   "answer": "Saturday Night Live",
+   "category": "Television",
+   "difficulty": "Hard",
+   "qualityScore": 82.1,
+   "scores": {
+    "phoneticAccuracy": 35.0,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 10.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "needs_revision",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:09:00.421Z"
+   }
+  },
+  {
+   "id": "SS-0046",
+   "puzzle": "FIRE FIDE ARE",
+   "answer": "Firefighter",
+   "category": "Occupation",
+   "difficulty": "Easy",
+   "qualityScore": 82.1,
+   "scores": {
+    "phoneticAccuracy": 38.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Easy",
+    "reviewedAt": "2026-12-09T20:09:11.154Z"
+   }
+  },
+  {
+   "id": "SS-0047",
+   "puzzle": "DEN DUST",
+   "answer": "Dentist",
+   "category": "Occupation",
+   "difficulty": "Hard",
+   "qualityScore": 81.9,
+   "scores": {
+    "phoneticAccuracy": 37.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 2,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:09:18.954Z"
+   }
+  },
+  {
+   "id": "SS-0048",
+   "puzzle": "ELLE BURR DINE STEIN",
+   "answer": "Albert Einstein",
+   "category": "Person",
+   "difficulty": "Expert",
+   "qualityScore": 81.6,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.5
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:09:26.354Z"
+   }
+  },
+  {
+   "id": "SS-0049",
+   "puzzle": "YANK EAT WHO DULL",
+   "answer": "Yankee Doodle",
+   "category": "Song",
+   "difficulty": "Expert",
+   "qualityScore": 80.3,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.4,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "reviewedAt": "2026-12-09T20:09:34.138Z"
+   }
+  },
+  {
+   "id": "SS-0050",
+   "puzzle": "FROST HEATH EASE GNOME AN",
+   "answer": "Frosty the snowman",
+   "category": "Song",
+   "difficulty": "Hard",
+   "qualityScore": 80.2,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 8.7,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:09:38.571Z"
+   }
+  }
+ ]
+}

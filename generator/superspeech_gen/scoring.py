@@ -187,8 +187,11 @@ def score(puzzle, phrase, familiarity=3, puzzle_phones=None):
     # --- difficulty: misdirection, not length, and never poor sound
     vp = [(P[pi], T[ti]) for pi, ti, _ in pairs if pi is not None and ti is not None and is_vowel(P[pi]) and is_vowel(T[ti])]
     stress_mis = sum(1 for a, b in vp if a[2] != b[2]) / max(1, len(vp))
-    d_index = 0.42 * disr / 25 + 0.38 * vis / 20 + 0.20 * min(1.0, stress_mis * 2)
     dc = CONFIG["difficulty"]
+    breaks = min(1.0, (len(ans_l) - 1) / 2)
+    parts = [(dc["w_disruption"], disr / 25), (dc["w_visual"], vis / 20),
+             (dc["w_stress"], min(1.0, stress_mis * 2)), (dc["w_answer_breaks"], breaks)]
+    d_index = sum(w * v for w, v in parts) / sum(w for w, _ in parts)
     level = "Expert" if d_index >= dc["expert"] else "Hard" if d_index >= dc["hard"] else "Medium" if d_index >= dc["medium"] else "Easy"
 
     if "".join(pw) == "".join(ans_l):

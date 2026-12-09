@@ -21,11 +21,39 @@ PHRASES = os.path.join(ROOT, "data", "phrases.json")
 APPROVED = os.path.join(ROOT, "data", "approved.json")
 
 
+VISUAL_REASONS = {"Too visually obvious", "Too easy"}
+
+
+def _giveaways(puzzle, answer):
+    """Puzzle words that spell a 3+ letter piece of the answer: what made it look too close."""
+    ans = [a for a in answer.lower().replace("-", " ").split() if len(a) >= 3]
+    out = set()
+    for w in puzzle.lower().split():
+        if len(w) >= 3 and any(w[i:i + 3] in a for a in ans for i in range(len(w) - 2)):
+            out.add(w.upper())
+    return out
+
+
 def _approved():
-    if not os.path.exists(APPROVED):
-        return [], set()
-    data = json.load(open(APPROVED))
-    return [p["puzzle"] for p in data], {p["answer"].lower() for p in data}
+    """Approved puzzles and answers; reviewed puzzles that must not come back; and, per answer,
+    words a reviewer found too revealing."""
+    puzzles, answers, blocked = [], set(), {}
+    if os.path.exists(APPROVED):
+        data = json.load(open(APPROVED))
+        data = data.get("puzzles", []) if isinstance(data, dict) else data
+        puzzles += [p["puzzle"] for p in data]
+        answers |= {p["answer"].lower() for p in data}
+    rdir = os.path.join(ROOT, "data", "reviews")
+    for name in sorted(os.listdir(rdir)) if os.path.isdir(rdir) else []:
+        if name.endswith(".json"):
+            for r in json.load(open(os.path.join(rdir, name))).get("reviews", []):
+                if r.get("status") in ("rejected", "needs_revision"):
+                    puzzles.append(r["puzzle"])
+                rv = r.get("review", {})
+                visual = VISUAL_REASONS & set(rv.get("reasons", [])) or "close" in rv.get("note", "").lower()
+                if r.get("status") == "rejected" and visual:
+                    blocked.setdefault(r["answer"].lower(), set()).update(_giveaways(r["puzzle"], r["answer"]))
+    return puzzles, answers, blocked
 
 
 def _pick(accepted, top):
@@ -71,11 +99,11 @@ def main(argv=None):
         phrases = json.load(open(PHRASES))["phrases"]
         if args.category:
             phrases = [p for p in phrases if p["category"].lower() == args.category.lower()]
-        existing_puzzles, existing_answers = _approved()
+        existing_puzzles, existing_answers, blocked = _approved()
         phrases = [p for p in phrases if p["answer"].lower() not in existing_answers]
         if args.limit:
             phrases = phrases[: args.limit]
-        accepted, rejected = run(phrases, existing_puzzles, log=lambda m: print(m, file=sys.stderr))
+        accepted, rejected = run(phrases, existing_puzzles, blocked=blocked, log=lambda m: print(m, file=sys.stderr))
         kept = number(_pick(accepted, args.top))
         os.makedirs(os.path.dirname(args.out), exist_ok=True)
         save(args.out, {"generated": len(phrases), "passed": len(accepted), "kept": len(kept), "puzzles": kept})

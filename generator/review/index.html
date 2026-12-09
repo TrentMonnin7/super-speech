@@ -90,7 +90,8 @@ dialog textarea{min-height:40vh;font:13px ui-monospace,monospace}
 <div class="acts">
   <button id="xj">Export JSON</button><button id="xc">Export CSV</button>
   <button id="cj">Copy JSON</button><button id="cc">Copy CSV</button>
-  <label><button type="button" id="lb">Load another batch</button><input type="file" id="lf" accept=".json,application/json" hidden></label>
+  <label>Batch <select id="fb" aria-label="Batch"></select></label>
+  <label><button type="button" id="lb">Open a batch file</button><input type="file" id="lf" accept=".json,application/json" hidden></label>
   <span class="save" id="save">Reviews are saved in this browser.</span>
 </div>
 <main id="list" aria-live="polite"></main>
@@ -104,8 +105,11 @@ const $=s=>document.querySelector(s);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const keyOf=a=>String(a).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"x";
 let items=[],batchName="batch.json",rev={},shown=new Set(),editing=new Set(),db=null,col=null,tts=null,speaking=null,dls=null;
-try{rev=JSON.parse(localStorage.getItem(LS)||"{}")||{}}catch(e){rev={}}
-const keep=()=>{try{localStorage.setItem(LS,JSON.stringify(rev))}catch(e){}};
+// Each batch keeps its own reviews; batch 1 keeps the original store so its saved verdicts still load.
+let colName="reviews",lsKey=LS,unsub=null;
+const storeFor=id=>id==="batch-001"||id==="batch"?["reviews",LS]:["reviews-"+id,LS+"-"+id];
+const loadLocal=()=>{try{rev=JSON.parse(localStorage.getItem(lsKey)||"{}")||{}}catch(e){rev={}}};
+const keep=()=>{try{localStorage.setItem(lsKey,JSON.stringify(rev))}catch(e){}};
 const chain={};
 function save(k){
   rev[k].at=new Date().toISOString();keep();
@@ -166,6 +170,8 @@ function setBatch(data,name){
   const arr=Array.isArray(data)?data:data?.puzzles;
   if(!Array.isArray(arr))throw new Error("This file has no puzzles list.");
   items=arr.filter(x=>x&&x.answer&&x.puzzle);batchName=name;
+  [colName,lsKey]=storeFor(keyOf((!Array.isArray(data)&&data.batch)||name.replace(/\.json$/i,"")));
+  loadLocal();shown.clear();editing.clear();subscribe();
   const cats=[...new Set(items.map(x=>x.category))].sort();
   $("#fc").innerHTML=`<option value="">All</option>`+cats.map(x=>`<option>${esc(x)}</option>`).join("");
   render();
@@ -225,10 +231,29 @@ $("#dlgC").onclick=()=>$("#dlg").close();
 $("#lb").onclick=()=>$("#lf").click();
 $("#lf").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{setBatch(JSON.parse(await f.text()),f.name)}catch(err){$("#list").innerHTML=`<p class="empty">${esc(err.message)}</p>`}};
 
+async function open(u){
+  $("#list").innerHTML=`<p class="empty">Loading ${esc(u)}…</p>`;
+  try{const r=await fetch(u);if(!r.ok)throw 0;setBatch(await r.json(),u.split("/").pop());return true}catch(e){return false}
+}
+$("#fb").onchange=e=>open(e.target.value);
+function subscribe(){
+  if(unsub){try{unsub()}catch(e){}unsub=null}
+  col=null;if(!db)return;
+  const mine=colName;col=db.collection(mine);
+  const timer=setTimeout(()=>{$("#save").textContent="Reviews are saved in this browser; the artifact store did not answer."},10000);
+  try{unsub=col.onSnapshot(snap=>{
+    clearTimeout(timer);if(mine!==colName)return;
+    for(const d of snap.docs){const x=d.data();if(!rev[d.id]||!rev[d.id].at||(x.at||"")>=rev[d.id].at)rev[d.id]={...x}}
+    keep();$("#save").textContent="Reviews are saved to this artifact, so Claude can read them.";
+    if(!editing.size&&!document.activeElement?.matches("textarea"))render();
+  },()=>{clearTimeout(timer);if(mine===colName){col=null;$("#save").textContent="Reviews are saved in this browser only."}})}catch(e){col=null}
+}
 (async()=>{
-  for(const u of["batch.json","../output/batch-001.json"]){
-    try{const r=await fetch(u);if(r.ok){setBatch(await r.json(),u.split("/").pop());break}}catch(e){}
-  }
+  let list=[];
+  try{const r=await fetch("batches.json");if(r.ok)list=await r.json()}catch(e){}
+  if(!Array.isArray(list)||!list.length)list=[{file:"batch.json",label:"Current batch"},{file:"../output/batch-002.json",label:"Batch 2"},{file:"../output/batch-001.json",label:"Batch 1"}];
+  $("#fb").innerHTML=list.map(b=>`<option value="${esc(b.file)}">${esc(b.label||b.file)}</option>`).join("");
+  for(const b of list){if(await open(b.file)){$("#fb").value=b.file;break}}
   if(!items.length)render();
 })();
 (async()=>{
@@ -236,15 +261,7 @@ $("#lf").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{setBatch(
   c.use("tts").then(t=>{tts=t}).catch(()=>{});
   c.use("downloads").then(d=>{dls=d}).catch(()=>{});
   try{
-    db=await c.use("db");if(!db)return;
-    col=db.collection("reviews");
-    const timer=setTimeout(()=>{$("#save").textContent="Reviews are saved in this browser; the artifact store did not answer."},10000);
-    col.onSnapshot(snap=>{
-      clearTimeout(timer);
-      for(const d of snap.docs){const x=d.data();if(!rev[d.id]||!rev[d.id].at||(x.at||"")>=rev[d.id].at)rev[d.id]={...x}}
-      keep();$("#save").textContent="Reviews are saved to this artifact, so Claude can read them.";
-      if(!editing.size&&!document.activeElement?.matches("textarea"))render();
-    },()=>{clearTimeout(timer);col=null;$("#save").textContent="Reviews are saved in this browser only."});
+    db=await c.use("db");if(db)subscribe();
   }catch(e){col=null}
 })();
 }

@@ -1,0 +1,5234 @@
+[
+ {
+  "answer": "No pain no gain",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 19.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "NOPE A AN IN OAK AIM",
+   "qualityScore": 70.3,
+   "scores": {
+    "phoneticAccuracy": 19.7,
+    "wordBoundaryDisruption": 18.0,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Once upon a time",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was total 76.7 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "ONE SIP ANA DIME",
+   "qualityScore": 76.7,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 11.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Long time no see",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 20.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "LAW NIGH MOST HE",
+   "qualityScore": 73.6,
+   "scores": {
+    "phoneticAccuracy": 20.5,
+    "wordBoundaryDisruption": 20.5,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Better safe than sorry",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "BED ARE SAVED AN SORE HE",
+   "qualityScore": 71.7,
+   "scores": {
+    "phoneticAccuracy": 31.7,
+    "wordBoundaryDisruption": 11.9,
+    "visualDeception": 13.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Hit the road",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "HID ARE O",
+   "qualityScore": 81.6,
+   "scores": {
+    "phoneticAccuracy": 27.0,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 19.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Time flies",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "TIME LICE",
+   "qualityScore": 65.7,
+   "scores": {
+    "phoneticAccuracy": 24.4,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 8.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Cold feet",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "COAL DEFEAT",
+   "qualityScore": 80.4,
+   "scores": {
+    "phoneticAccuracy": 31.8,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 15.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Under the weather",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was total 71.8 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "AND EARTH A WHETHER",
+   "qualityScore": 71.8,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 6.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Spill the beans",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 18.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "IS BUILD HUB TEENS",
+   "qualityScore": 74.8,
+   "scores": {
+    "phoneticAccuracy": 18.3,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Let the cat out of the bag",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "LEAD THICK ADD DOW DID HUB EGG",
+   "qualityScore": 74.6,
+   "scores": {
+    "phoneticAccuracy": 26.0,
+    "wordBoundaryDisruption": 17.9,
+    "visualDeception": 15.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Easy come easy go",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "HE SEEK A ME SEEK O",
+   "qualityScore": 88.2,
+   "scores": {
+    "phoneticAccuracy": 29.6,
+    "wordBoundaryDisruption": 23.9,
+    "visualDeception": 19.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Back to square one",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "PACT ASK WHERE AN",
+   "qualityScore": 81.9,
+   "scores": {
+    "phoneticAccuracy": 25.6,
+    "wordBoundaryDisruption": 21.6,
+    "visualDeception": 19.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Call it a day",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "COLA TATE HAY",
+   "qualityScore": 80.2,
+   "scores": {
+    "phoneticAccuracy": 29.3,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Cut to the chase",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was total 76.1 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "KIT TOOTH EACH ACE",
+   "qualityScore": 76.1,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 10.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Down to earth",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 18.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "DOUBT HURT",
+   "qualityScore": 69.2,
+   "scores": {
+    "phoneticAccuracy": 18.2,
+    "wordBoundaryDisruption": 17.3,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Out of the blue",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "HOW DID HUB LIEU",
+   "qualityScore": 81.4,
+   "scores": {
+    "phoneticAccuracy": 26.4,
+    "wordBoundaryDisruption": 20.5,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Over the moon",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "O FIRTH HIM TUNE",
+   "qualityScore": 86.9,
+   "scores": {
+    "phoneticAccuracy": 29.3,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 19.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Raining cats and dogs",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was total 74.5 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "RAY MINK AT SON DOGS",
+   "qualityScore": 74.5,
+   "scores": {
+    "phoneticAccuracy": 36.7,
+    "wordBoundaryDisruption": 15.6,
+    "visualDeception": 8.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "Up in the air",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 17.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "A PINNED AHEAD ARE",
+   "qualityScore": 70.9,
+   "scores": {
+    "phoneticAccuracy": 17.5,
+    "wordBoundaryDisruption": 20.5,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Wild goose chase",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 21.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "WHILE TO GOOSE ACE",
+   "qualityScore": 56.9,
+   "scores": {
+    "phoneticAccuracy": 21.5,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 7.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Beat around the bush",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "BE TO ROUND HUB HUSH",
+   "qualityScore": 77.8,
+   "scores": {
+    "phoneticAccuracy": 30.9,
+    "wordBoundaryDisruption": 23.9,
+    "visualDeception": 8.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Bite the bullet",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "BY TUB HULL IT",
+   "qualityScore": 77.7,
+   "scores": {
+    "phoneticAccuracy": 24.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Hit the nail on the head",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 20.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "HID AN A LAWN A ADD",
+   "qualityScore": 75.9,
+   "scores": {
+    "phoneticAccuracy": 20.7,
+    "wordBoundaryDisruption": 21.2,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "In a nutshell",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "TO NONE HUSH ELLE",
+   "qualityScore": 80.3,
+   "scores": {
+    "phoneticAccuracy": 28.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "Make a long story short",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was total 78.3 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "MAY KALE HONG STORE EACH ART",
+   "qualityScore": 78.3,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 17.7,
+    "visualDeception": 11.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "On the same page",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "AWE NICE HEMP AGE",
+   "qualityScore": 68.9,
+   "scores": {
+    "phoneticAccuracy": 23.2,
+    "wordBoundaryDisruption": 20.5,
+    "visualDeception": 10.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Once in a blue moon",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was total 71.4 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "ONE SIN HAY BLOOM TUNE",
+   "qualityScore": 71.4,
+   "scores": {
+    "phoneticAccuracy": 35.0,
+    "wordBoundaryDisruption": 11.1,
+    "visualDeception": 10.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The best of both worlds",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "DUB AS TUB OATH HURLED IS",
+   "qualityScore": 76.7,
+   "scores": {
+    "phoneticAccuracy": 27.7,
+    "wordBoundaryDisruption": 16.8,
+    "visualDeception": 18.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.9
+   }
+  }
+ },
+ {
+  "answer": "Under my thumb",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "AN TERM ITEM",
+   "qualityScore": 83.5,
+   "scores": {
+    "phoneticAccuracy": 29.9,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Off the top of my head",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 21.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "AWE FEAT AWE PAM I ADD",
+   "qualityScore": 75.1,
+   "scores": {
+    "phoneticAccuracy": 21.8,
+    "wordBoundaryDisruption": 20.5,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Pull my leg",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was total 72.7 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "POOL MILE EGG",
+   "qualityScore": 72.7,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 10.2,
+    "visualDeception": 11.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "See you later alligator",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "SEAL A TO RAT LEG EIGHT ARE",
+   "qualityScore": 81.1,
+   "scores": {
+    "phoneticAccuracy": 25.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "In a while crocodile",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "AN AWHILE RAW CUT ISLE",
+   "qualityScore": 63.7,
+   "scores": {
+    "phoneticAccuracy": 30.3,
+    "wordBoundaryDisruption": 13.4,
+    "visualDeception": 4.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "No way",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 15.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "IN O AWAY",
+   "qualityScore": 35.5,
+   "scores": {
+    "phoneticAccuracy": 15.8,
+    "wordBoundaryDisruption": 4.7,
+    "visualDeception": 0.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Not a chance",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "NOD TOUCH AN IS",
+   "qualityScore": 77.7,
+   "scores": {
+    "phoneticAccuracy": 25.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Oh my goodness",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "HOME HIKE HOOD NICE",
+   "qualityScore": 81.1,
+   "scores": {
+    "phoneticAccuracy": 25.3,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Give me a break",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "GIVEN HE HUB RAKE",
+   "qualityScore": 60.3,
+   "scores": {
+    "phoneticAccuracy": 24.3,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 7.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Mind your own business",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "MINE DUE ROBE IS NICE",
+   "qualityScore": 87.1,
+   "scores": {
+    "phoneticAccuracy": 32.5,
+    "wordBoundaryDisruption": 21.7,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "What a nightmare",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "WOODEN EYED HIM AIR",
+   "qualityScore": 82.1,
+   "scores": {
+    "phoneticAccuracy": 27.9,
+    "wordBoundaryDisruption": 19.2,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "I told you so",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "EYED OLD USE O",
+   "qualityScore": 76.3,
+   "scores": {
+    "phoneticAccuracy": 38.3,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 8.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Never mind",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "NET FIRM HIND",
+   "qualityScore": 82.6,
+   "scores": {
+    "phoneticAccuracy": 28.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "You never know",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "YEN OF EARN O",
+   "qualityScore": 90.1,
+   "scores": {
+    "phoneticAccuracy": 33.1,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Fair enough",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "FED RUN IF",
+   "qualityScore": 84.8,
+   "scores": {
+    "phoneticAccuracy": 27.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Good night",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "GOON EYED",
+   "qualityScore": 78.9,
+   "scores": {
+    "phoneticAccuracy": 27.4,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 19.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "Good morning",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "GUM OR NONE",
+   "qualityScore": 81.4,
+   "scores": {
+    "phoneticAccuracy": 28.2,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "How are you",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 22.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "OUR A",
+   "qualityScore": 73.1,
+   "scores": {
+    "phoneticAccuracy": 22.3,
+    "wordBoundaryDisruption": 15.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Thank you very much",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "TANK OF AIR HIM HUTCH",
+   "qualityScore": 81.3,
+   "scores": {
+    "phoneticAccuracy": 25.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "I beg your pardon",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "HIGH BIG HERB ARE DONE",
+   "qualityScore": 69.3,
+   "scores": {
+    "phoneticAccuracy": 26.0,
+    "wordBoundaryDisruption": 15.6,
+    "visualDeception": 12.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Excuse me",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 20.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "AXE QUEUE IS HIM HE",
+   "qualityScore": 57.8,
+   "scores": {
+    "phoneticAccuracy": 20.4,
+    "wordBoundaryDisruption": 9.4,
+    "visualDeception": 13.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Not in a million years",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was total 72.4 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "NOD TO NAME ILL YEN YOURS",
+   "qualityScore": 72.4,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 16.8,
+    "visualDeception": 4.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Without a doubt",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was 58% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "WITH HOW TATE OUT",
+   "qualityScore": 75.8,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 4.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Over my dead body",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "O FIRM I DUB AWE DEE",
+   "qualityScore": 82.4,
+   "scores": {
+    "phoneticAccuracy": 32.0,
+    "wordBoundaryDisruption": 18.0,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Just kidding",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "JAW SKID ING",
+   "qualityScore": 77.2,
+   "scores": {
+    "phoneticAccuracy": 31.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Head over heels",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "HAY DOVE A REAL IS",
+   "qualityScore": 79.6,
+   "scores": {
+    "phoneticAccuracy": 25.3,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 15.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Out of order",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "HOW TO FORD ARE",
+   "qualityScore": 88.5,
+   "scores": {
+    "phoneticAccuracy": 33.9,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 16.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Odds and ends",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "OUGHT SON DEN DOES",
+   "qualityScore": 84.6,
+   "scores": {
+    "phoneticAccuracy": 28.7,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 17.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Safe and sound",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was 56% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "SAY FUNDS HOUND",
+   "qualityScore": 80.8,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 11.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Sick and tired",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "SEE KENT I ARE",
+   "qualityScore": 84.3,
+   "scores": {
+    "phoneticAccuracy": 31.2,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Cats and dogs",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "CUT SON DID OX",
+   "qualityScore": 80.7,
+   "scores": {
+    "phoneticAccuracy": 25.4,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Ladies and gentlemen",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was total 72.5 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "LADY SON GEN DULL MAN",
+   "qualityScore": 72.5,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 15.0,
+    "visualDeception": 6.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Pins and needles",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "PING SUNNY TALES",
+   "qualityScore": 76.0,
+   "scores": {
+    "phoneticAccuracy": 24.2,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Front and center",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was 55% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "FROM TON SENT ARE",
+   "qualityScore": 80.2,
+   "scores": {
+    "phoneticAccuracy": 36.6,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 15.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Twenty questions",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "TWIN TICK WEST CHANCE",
+   "qualityScore": 86.4,
+   "scores": {
+    "phoneticAccuracy": 29.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "A blessing in disguise",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "HUB LESSON INTO SKIES",
+   "qualityScore": 72.7,
+   "scores": {
+    "phoneticAccuracy": 32.2,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 13.1,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The tip of the iceberg",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "THAT IT PATH A I IS BURKE",
+   "qualityScore": 73.8,
+   "scores": {
+    "phoneticAccuracy": 25.1,
+    "wordBoundaryDisruption": 17.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Burn the midnight oil",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "BIRTH HIM IN I TOIL",
+   "qualityScore": 75.6,
+   "scores": {
+    "phoneticAccuracy": 32.8,
+    "wordBoundaryDisruption": 21.7,
+    "visualDeception": 9.1,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "Jump on the bandwagon",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "GYM POND HUB AN WHACK AN",
+   "qualityScore": 83.1,
+   "scores": {
+    "phoneticAccuracy": 31.1,
+    "wordBoundaryDisruption": 21.7,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Miss the boat",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "MIDST ABODE",
+   "qualityScore": 75.1,
+   "scores": {
+    "phoneticAccuracy": 27.6,
+    "wordBoundaryDisruption": 17.3,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "On thin ice",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 17.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "AUNT IT NIGH IS",
+   "qualityScore": 71.7,
+   "scores": {
+    "phoneticAccuracy": 17.3,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Sit tight",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "SET EYED",
+   "qualityScore": 77.7,
+   "scores": {
+    "phoneticAccuracy": 26.6,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Go the extra mile",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "AGO DECK STREAM ISLE",
+   "qualityScore": 66.5,
+   "scores": {
+    "phoneticAccuracy": 27.4,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 11.7,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Barking up the wrong tree",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "BAR KEY NAP THEIR AUNT READ",
+   "qualityScore": 67.2,
+   "scores": {
+    "phoneticAccuracy": 28.3,
+    "wordBoundaryDisruption": 17.7,
+    "visualDeception": 8.2,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Every cloud has a silver lining",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "OF RICK LOUD ASSESS ILL FOR LIE NONE",
+   "qualityScore": 70.1,
+   "scores": {
+    "phoneticAccuracy": 27.8,
+    "wordBoundaryDisruption": 19.8,
+    "visualDeception": 9.4,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Steal the show",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "SEALED HUSH O",
+   "qualityScore": 77.4,
+   "scores": {
+    "phoneticAccuracy": 28.0,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Back to the drawing board",
+  "category": "Expression",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "PACT HEATH EAT WRONG BORE IT",
+   "qualityScore": 76.0,
+   "scores": {
+    "phoneticAccuracy": 27.5,
+    "wordBoundaryDisruption": 18.6,
+    "visualDeception": 17.1,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Actions speak louder than words",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "HACK SONS SPEED CLOUD EARTH ONWARDS",
+   "qualityScore": 76.1,
+   "scores": {
+    "phoneticAccuracy": 32.1,
+    "wordBoundaryDisruption": 18.6,
+    "visualDeception": 10.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "An apple a day keeps the doctor away",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "TO NAPA LAID ACHE HEAPS THAT HAWK TO RUNWAY",
+   "qualityScore": 83.1,
+   "scores": {
+    "phoneticAccuracy": 32.4,
+    "wordBoundaryDisruption": 19.5,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.4
+   }
+  }
+ },
+ {
+  "answer": "Practice makes perfect",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "PACK TO SNAKE SPUR FACT",
+   "qualityScore": 88.1,
+   "scores": {
+    "phoneticAccuracy": 32.9,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Two heads are better than one",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "TO AS HERB AT EARTH AN WHEN",
+   "qualityScore": 71.5,
+   "scores": {
+    "phoneticAccuracy": 30.0,
+    "wordBoundaryDisruption": 14.5,
+    "visualDeception": 12.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Honesty is the best policy",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "ANA SEIZE DUB TEST PAUL A SEE",
+   "qualityScore": 73.4,
+   "scores": {
+    "phoneticAccuracy": 28.7,
+    "wordBoundaryDisruption": 14.0,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "Time is money",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was total 70.3 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "TIE MISS MINNIE",
+   "qualityScore": 70.3,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 10.2,
+    "visualDeception": 10.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Look before you leap",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "LUCK BEEF AWE RULE HEAP",
+   "qualityScore": 71.2,
+   "scores": {
+    "phoneticAccuracy": 29.8,
+    "wordBoundaryDisruption": 14.5,
+    "visualDeception": 12.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Home sweet home",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 20.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "HOME WHEAT OWN",
+   "qualityScore": 67.0,
+   "scores": {
+    "phoneticAccuracy": 20.5,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 11.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Laughter is the best medicine",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "LAUGH TO ROSE DUB AS MET A SON",
+   "qualityScore": 70.7,
+   "scores": {
+    "phoneticAccuracy": 32.1,
+    "wordBoundaryDisruption": 15.0,
+    "visualDeception": 8.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Knowledge is power",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "NOD LEGIT SPOUT ARE",
+   "qualityScore": 82.4,
+   "scores": {
+    "phoneticAccuracy": 27.5,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 17.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "Silence is golden",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was total 79.8 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "SIGH LIN SIS GOAL DONE",
+   "qualityScore": 79.8,
+   "scores": {
+    "phoneticAccuracy": 36.7,
+    "wordBoundaryDisruption": 15.0,
+    "visualDeception": 13.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Seeing is believing",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "SEATING SPILL EVEN",
+   "qualityScore": 78.3,
+   "scores": {
+    "phoneticAccuracy": 25.4,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 17.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The early bird catches the worm",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "THEIR LEE BURKE ASH IS THAT WERE HIM",
+   "qualityScore": 68.6,
+   "scores": {
+    "phoneticAccuracy": 29.7,
+    "wordBoundaryDisruption": 11.5,
+    "visualDeception": 12.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Rome was not built in a day",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "ROAM IS KNOB ILL TO NUT HAY",
+   "qualityScore": 76.6,
+   "scores": {
+    "phoneticAccuracy": 28.2,
+    "wordBoundaryDisruption": 17.9,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "Beauty is in the eye of the beholder",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "BUTTE EASE INDY HIVE DUB HE WHOLE DARE",
+   "qualityScore": 66.6,
+   "scores": {
+    "phoneticAccuracy": 24.5,
+    "wordBoundaryDisruption": 12.2,
+    "visualDeception": 16.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.3
+   }
+  }
+ },
+ {
+  "answer": "Curiosity killed the cat",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "CURE HE AWE SAW TICK ILL THICK AT",
+   "qualityScore": 73.0,
+   "scores": {
+    "phoneticAccuracy": 31.2,
+    "wordBoundaryDisruption": 18.0,
+    "visualDeception": 8.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Great minds think alike",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "GRADE MY AND STINK LIKE",
+   "qualityScore": 63.9,
+   "scores": {
+    "phoneticAccuracy": 31.6,
+    "wordBoundaryDisruption": 14.5,
+    "visualDeception": 3.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Haste makes waste",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "HAY SNAKE SPACED",
+   "qualityScore": 79.3,
+   "scores": {
+    "phoneticAccuracy": 27.0,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 17.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Money does not grow on trees",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "MUD NEED IS KNOCK ROW AUNT EASE",
+   "qualityScore": 69.7,
+   "scores": {
+    "phoneticAccuracy": 31.5,
+    "wordBoundaryDisruption": 15.2,
+    "visualDeception": 8.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "All good things must come to an end",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "HALL GET THIN IS MUSK UNTO MEND",
+   "qualityScore": 54.0,
+   "scores": {
+    "phoneticAccuracy": 28.4,
+    "wordBoundaryDisruption": 11.6,
+    "visualDeception": 0.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "Birds of a feather flock together",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "BURT SAFE EIGHTH EARTH LOCKED EGG HEATHER",
+   "qualityScore": 74.9,
+   "scores": {
+    "phoneticAccuracy": 28.0,
+    "wordBoundaryDisruption": 21.4,
+    "visualDeception": 13.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "The pen is mightier than the sword",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "DEEP TENNIS MY TEA EARTH AN THUS ART",
+   "qualityScore": 77.2,
+   "scores": {
+    "phoneticAccuracy": 33.3,
+    "wordBoundaryDisruption": 16.1,
+    "visualDeception": 14.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "When in Rome",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "WAY NEAR HOME",
+   "qualityScore": 77.1,
+   "scores": {
+    "phoneticAccuracy": 26.0,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 19.1,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "You can't judge a book by its cover",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "YUCK AUNT JAW JOB HOOK BIAS CUFF ARE",
+   "qualityScore": 71.5,
+   "scores": {
+    "phoneticAccuracy": 32.3,
+    "wordBoundaryDisruption": 12.8,
+    "visualDeception": 14.6,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 3.8
+   }
+  }
+ },
+ {
+  "answer": "A penny saved is a penny earned",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "UP ANY SAVE TO ZIP ANY ARE AND",
+   "qualityScore": 69.0,
+   "scores": {
+    "phoneticAccuracy": 31.9,
+    "wordBoundaryDisruption": 16.1,
+    "visualDeception": 8.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Absence makes the heart grow fonder",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 22.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "ABSENT SNAKE IS DEE ARE GROVE ON DARE",
+   "qualityScore": 61.9,
+   "scores": {
+    "phoneticAccuracy": 22.4,
+    "wordBoundaryDisruption": 16.0,
+    "visualDeception": 10.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Where there is a will there is a way",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "WORTH ERA SAY WEALTH ERA SAY WHEY",
+   "qualityScore": 72.4,
+   "scores": {
+    "phoneticAccuracy": 32.6,
+    "wordBoundaryDisruption": 15.5,
+    "visualDeception": 12.2,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "Slow and steady wins the race",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "SLOAN ITS TED HE WEDNESDAY RAISE",
+   "qualityScore": 67.4,
+   "scores": {
+    "phoneticAccuracy": 30.1,
+    "wordBoundaryDisruption": 12.9,
+    "visualDeception": 12.4,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.0
+   }
+  }
+ },
+ {
+  "answer": "Strike while the iron is hot",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "STRIKE WILD A I ARE KNEE SWAT",
+   "qualityScore": 70.1,
+   "scores": {
+    "phoneticAccuracy": 32.7,
+    "wordBoundaryDisruption": 14.5,
+    "visualDeception": 10.3,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Too many cooks spoil the broth",
+  "category": "Proverb",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "TOMB A NICK HOOK IS SPOILED HUB WROUGHT",
+   "qualityScore": 60.9,
+   "scores": {
+    "phoneticAccuracy": 24.5,
+    "wordBoundaryDisruption": 19.8,
+    "visualDeception": 4.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Take out the trash",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was total 72.7 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "DAY COW THAT RASH",
+   "qualityScore": 72.7,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 8.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Do the dishes",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "TOOTH IT ITCH IS",
+   "qualityScore": 86.5,
+   "scores": {
+    "phoneticAccuracy": 30.2,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 19.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Make your bed",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was total 73.8 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "MAY CURE BET",
+   "qualityScore": 73.8,
+   "scores": {
+    "phoneticAccuracy": 38.3,
+    "wordBoundaryDisruption": 10.2,
+    "visualDeception": 10.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Brush your teeth",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "BRA SHIRT HEATH",
+   "qualityScore": 76.5,
+   "scores": {
+    "phoneticAccuracy": 25.8,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Wash your hands",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 17.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "WATCH OR AS",
+   "qualityScore": 73.3,
+   "scores": {
+    "phoneticAccuracy": 17.9,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Clean your room",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 21.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "GLEE NEURAL WHOM",
+   "qualityScore": 73.8,
+   "scores": {
+    "phoneticAccuracy": 21.7,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 18.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Turn off the lights",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 21.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "TO RAW FEEL ICE",
+   "qualityScore": 76.1,
+   "scores": {
+    "phoneticAccuracy": 21.0,
+    "wordBoundaryDisruption": 20.5,
+    "visualDeception": 19.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Shut the door",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "SHOULD ADORE",
+   "qualityScore": 78.4,
+   "scores": {
+    "phoneticAccuracy": 28.0,
+    "wordBoundaryDisruption": 17.3,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Dinner is ready",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "TIN A REAR EDDY",
+   "qualityScore": 85.3,
+   "scores": {
+    "phoneticAccuracy": 32.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Time for bed",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 22.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "DYE MORBID",
+   "qualityScore": 70.9,
+   "scores": {
+    "phoneticAccuracy": 22.3,
+    "wordBoundaryDisruption": 15.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Laundry basket",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was total 73.2 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "LAWN TREE BASS CUT",
+   "qualityScore": 73.2,
+   "scores": {
+    "phoneticAccuracy": 37.8,
+    "wordBoundaryDisruption": 9.4,
+    "visualDeception": 10.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Kitchen sink",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "KEY CHANCE INK",
+   "qualityScore": 82.0,
+   "scores": {
+    "phoneticAccuracy": 33.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Living room",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "LIVE UNTRUE HIM",
+   "qualityScore": 80.0,
+   "scores": {
+    "phoneticAccuracy": 23.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Front door",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "FRIEND ARE",
+   "qualityScore": 81.8,
+   "scores": {
+    "phoneticAccuracy": 30.6,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Garage door",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "GOOD ROD OR",
+   "qualityScore": 81.3,
+   "scores": {
+    "phoneticAccuracy": 25.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Vacuum cleaner",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "FACT YOU UNCLEAN ARE",
+   "qualityScore": 74.4,
+   "scores": {
+    "phoneticAccuracy": 24.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 13.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "Washing machine",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "WASHINGTON A SHEEN",
+   "qualityScore": 69.6,
+   "scores": {
+    "phoneticAccuracy": 25.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.8
+   }
+  }
+ },
+ {
+  "answer": "Alarm clock",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "A LARK LOCK",
+   "qualityScore": 76.6,
+   "scores": {
+    "phoneticAccuracy": 31.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 7.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "Light bulb",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 17.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "LIGHT HERB",
+   "qualityScore": 61.6,
+   "scores": {
+    "phoneticAccuracy": 17.7,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 10.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Toothbrush",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was the puzzle is the answer with new spaces",
+  "bestCandidate": {
+   "puzzle": "TOOTH BRUSH",
+   "qualityScore": 74.9,
+   "scores": {
+    "phoneticAccuracy": 39.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 0.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Microwave oven",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was total 64.4 is below 70",
+  "bestCandidate": {
+   "puzzle": "MIKE RAW WAVE OF AN",
+   "qualityScore": 64.4,
+   "scores": {
+    "phoneticAccuracy": 37.0,
+    "wordBoundaryDisruption": 9.4,
+    "visualDeception": 3.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Picture frame",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "PITCH EARTH RAIN",
+   "qualityScore": 81.0,
+   "scores": {
+    "phoneticAccuracy": 23.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Welcome mat",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "WELL COMBAT",
+   "qualityScore": 79.1,
+   "scores": {
+    "phoneticAccuracy": 30.8,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 15.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Teddy bear",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "TO DEEP AIR",
+   "qualityScore": 84.4,
+   "scores": {
+    "phoneticAccuracy": 28.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Rocking chair",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "RACK INCH AIR",
+   "qualityScore": 75.4,
+   "scores": {
+    "phoneticAccuracy": 30.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 7.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Ceiling fan",
+  "category": "Household",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "SEE LENGTH AN",
+   "qualityScore": 87.0,
+   "scores": {
+    "phoneticAccuracy": 31.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Peanut butter",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "PEE KNOB A TOUR",
+   "qualityScore": 86.1,
+   "scores": {
+    "phoneticAccuracy": 28.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Peanut butter and jelly",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was total 71.2 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "PEE NUT BUD A RUN GEL HE",
+   "qualityScore": 71.2,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 13.1,
+    "visualDeception": 6.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Ice cream sandwich",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "I SCREAM SAM WHICH",
+   "qualityScore": 72.9,
+   "scores": {
+    "phoneticAccuracy": 39.6,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 5.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Spaghetti and meatballs",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "SPEC A TEEN MEET BOWLS",
+   "qualityScore": 76.9,
+   "scores": {
+    "phoneticAccuracy": 30.8,
+    "wordBoundaryDisruption": 15.0,
+    "visualDeception": 16.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Chocolate chip cookie",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "CHA CLUTCH UP COUP KEY",
+   "qualityScore": 76.5,
+   "scores": {
+    "phoneticAccuracy": 31.6,
+    "wordBoundaryDisruption": 16.5,
+    "visualDeception": 13.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Apple pie",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "ADD PULP I",
+   "qualityScore": 87.6,
+   "scores": {
+    "phoneticAccuracy": 32.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "French fries",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 21.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "IF WRENCH RISE",
+   "qualityScore": 71.1,
+   "scores": {
+    "phoneticAccuracy": 21.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 11.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Hot dog",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 19.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "AWE TALK",
+   "qualityScore": 72.8,
+   "scores": {
+    "phoneticAccuracy": 19.7,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Chicken nuggets",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "CHICK AN HUG ITS",
+   "qualityScore": 79.2,
+   "scores": {
+    "phoneticAccuracy": 32.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Grilled cheese sandwich",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "GRILLED EASE SAM WHICH",
+   "qualityScore": 65.4,
+   "scores": {
+    "phoneticAccuracy": 31.4,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 5.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Orange juice",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "OR INCH CHOOSE",
+   "qualityScore": 59.9,
+   "scores": {
+    "phoneticAccuracy": 30.2,
+    "wordBoundaryDisruption": 4.7,
+    "visualDeception": 10.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Scrambled eggs",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was 62% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "SCRAMBLE DIGS",
+   "qualityScore": 76.8,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 7.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.0
+   }
+  }
+ },
+ {
+  "answer": "Corn on the cob",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "CORE NON DUCK HOP",
+   "qualityScore": 75.9,
+   "scores": {
+    "phoneticAccuracy": 31.5,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 15.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Mashed potatoes",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 22.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "MESH TODAY DOSE",
+   "qualityScore": 80.0,
+   "scores": {
+    "phoneticAccuracy": 22.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Popcorn",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 34.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "PUP CORN",
+   "qualityScore": 77.7,
+   "scores": {
+    "phoneticAccuracy": 34.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Banana split",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "BEEN AN IS PLEAD",
+   "qualityScore": 89.0,
+   "scores": {
+    "phoneticAccuracy": 33.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Strawberry shortcake",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was total 75.7 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "STRAW BEAR EACH ART CAKE",
+   "qualityScore": 75.7,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 1.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Chicken noodle soup",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was total 72.9 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "CHICK AN NEWT ELSE HOOP",
+   "qualityScore": 72.9,
+   "scores": {
+    "phoneticAccuracy": 35.0,
+    "wordBoundaryDisruption": 16.5,
+    "visualDeception": 7.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.8
+   }
+  }
+ },
+ {
+  "answer": "Fish and chips",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 17.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "FEE SHUN DIP IS",
+   "qualityScore": 75.7,
+   "scores": {
+    "phoneticAccuracy": 17.9,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Milk and cookies",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was 64% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "MILL CAN COOK EASE",
+   "qualityScore": 73.1,
+   "scores": {
+    "phoneticAccuracy": 39.5,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 5.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Hot chocolate",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "HUTCH AWE CLOT",
+   "qualityScore": 80.9,
+   "scores": {
+    "phoneticAccuracy": 28.2,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.4
+   }
+  }
+ },
+ {
+  "answer": "Root beer float",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "ROUTE IF LOAD",
+   "qualityScore": 75.2,
+   "scores": {
+    "phoneticAccuracy": 23.0,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Bubble gum",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "BUD BULK DUMB",
+   "qualityScore": 81.1,
+   "scores": {
+    "phoneticAccuracy": 25.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Potato chips",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "PUTT EIGHT OUCH HEAPS",
+   "qualityScore": 80.7,
+   "scores": {
+    "phoneticAccuracy": 26.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.3
+   }
+  }
+ },
+ {
+  "answer": "Caesar salad",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "SEIZE HERS ELLE IT",
+   "qualityScore": 88.0,
+   "scores": {
+    "phoneticAccuracy": 30.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Meat loaf",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "MEAL OFF",
+   "qualityScore": 76.2,
+   "scores": {
+    "phoneticAccuracy": 27.9,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 15.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Pot roast",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "PAR HOST",
+   "qualityScore": 83.4,
+   "scores": {
+    "phoneticAccuracy": 31.8,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 18.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Tuna fish",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "TUNE IF ITCH",
+   "qualityScore": 87.4,
+   "scores": {
+    "phoneticAccuracy": 33.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Cheeseburger",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "CHEESE BERG ARE",
+   "qualityScore": 82.7,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 8.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Pumpkin pie",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "BUM CAMP I",
+   "qualityScore": 85.2,
+   "scores": {
+    "phoneticAccuracy": 28.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Jelly beans",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "GEL HEAP TEENS",
+   "qualityScore": 83.1,
+   "scores": {
+    "phoneticAccuracy": 27.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Candy cane",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "KEN DECAY",
+   "qualityScore": 78.8,
+   "scores": {
+    "phoneticAccuracy": 25.7,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Chicken pot pie",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "CHICK UP HOP I",
+   "qualityScore": 73.9,
+   "scores": {
+    "phoneticAccuracy": 28.6,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 8.8,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Sweet and sour",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "IS WE TENSE HOW ARE",
+   "qualityScore": 80.0,
+   "scores": {
+    "phoneticAccuracy": 26.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Upside down cake",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "UP SITE DOWN ACHE",
+   "qualityScore": 60.7,
+   "scores": {
+    "phoneticAccuracy": 29.0,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 5.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Iced tea",
+  "category": "Food",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "I SEE",
+   "qualityScore": 72.9,
+   "scores": {
+    "phoneticAccuracy": 23.5,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Abraham Lincoln",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "A BRA HAMLET DUNCAN",
+   "qualityScore": 69.2,
+   "scores": {
+    "phoneticAccuracy": 23.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "George Washington",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "JAR JOSH UNDONE",
+   "qualityScore": 82.6,
+   "scores": {
+    "phoneticAccuracy": 25.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Benjamin Franklin",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "BENCH A MONTH RANG CLAN",
+   "qualityScore": 88.5,
+   "scores": {
+    "phoneticAccuracy": 33.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Martin Luther King",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was total 71.6 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "MORE TON LIEU TURK ING",
+   "qualityScore": 71.6,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 16.5,
+    "visualDeception": 5.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.0
+   }
+  }
+ },
+ {
+  "answer": "Elvis Presley",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "ELF A SPRAY SLAY",
+   "qualityScore": 82.2,
+   "scores": {
+    "phoneticAccuracy": 27.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Michael Jackson",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "MY COLLEGE AXE AN",
+   "qualityScore": 87.8,
+   "scores": {
+    "phoneticAccuracy": 30.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Taylor Swift",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "TAIL HERS WHIFF",
+   "qualityScore": 86.6,
+   "scores": {
+    "phoneticAccuracy": 32.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Oprah Winfrey",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "O PRO WHEN FREE",
+   "qualityScore": 67.9,
+   "scores": {
+    "phoneticAccuracy": 33.8,
+    "wordBoundaryDisruption": 9.4,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "William Shakespeare",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "WHEEL A MAKE SPEAR",
+   "qualityScore": 69.8,
+   "scores": {
+    "phoneticAccuracy": 23.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Neil Armstrong",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "KNEE ALARM STRUNG",
+   "qualityScore": 81.0,
+   "scores": {
+    "phoneticAccuracy": 30.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.4,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Isaac Newton",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "ICE ACUTE AN",
+   "qualityScore": 84.8,
+   "scores": {
+    "phoneticAccuracy": 29.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Napoleon",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was total 77.6 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "NAP O LEE AN",
+   "qualityScore": 77.6,
+   "scores": {
+    "phoneticAccuracy": 36.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Cleopatra",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "GLEE UP AT RAW",
+   "qualityScore": 81.6,
+   "scores": {
+    "phoneticAccuracy": 31.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.4,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Mona Lisa",
+  "category": "Person",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "NO NULL EASE A",
+   "qualityScore": 86.7,
+   "scores": {
+    "phoneticAccuracy": 32.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "New York City",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 18.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "IN YOU OX IT HE",
+   "qualityScore": 75.7,
+   "scores": {
+    "phoneticAccuracy": 18.2,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 19.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Las Vegas",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "LAS A GUESS",
+   "qualityScore": 72.0,
+   "scores": {
+    "phoneticAccuracy": 24.6,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 11.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "San Francisco",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "SAFFRON SIS GO",
+   "qualityScore": 82.0,
+   "scores": {
+    "phoneticAccuracy": 30.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "The White House",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 22.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "THE WHY DOW IS",
+   "qualityScore": 63.6,
+   "scores": {
+    "phoneticAccuracy": 22.6,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 12.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "The Grand Canyon",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "THUG RANK AN YEN",
+   "qualityScore": 85.3,
+   "scores": {
+    "phoneticAccuracy": 32.8,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 15.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Niagara Falls",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "NIGH EGG ROUGH ALL IS",
+   "qualityScore": 77.5,
+   "scores": {
+    "phoneticAccuracy": 29.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 11.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "The Statue of Liberty",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "THUS TO JEWEL HUB ARE TEA",
+   "qualityScore": 87.3,
+   "scores": {
+    "phoneticAccuracy": 31.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "The Eiffel Tower",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "THIGH IF ALT OUR",
+   "qualityScore": 83.2,
+   "scores": {
+    "phoneticAccuracy": 28.6,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "The North Pole",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was 67% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "THAN HEARTH POLL",
+   "qualityScore": 70.6,
+   "scores": {
+    "phoneticAccuracy": 36.2,
+    "wordBoundaryDisruption": 10.2,
+    "visualDeception": 10.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "Mount Everest",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 34.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "NOUN DEV A RUST",
+   "qualityScore": 88.8,
+   "scores": {
+    "phoneticAccuracy": 34.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "The Great Wall of China",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "THUG RAY TWAT LATCH I NUT",
+   "qualityScore": 82.1,
+   "scores": {
+    "phoneticAccuracy": 30.3,
+    "wordBoundaryDisruption": 21.5,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.5
+   }
+  }
+ },
+ {
+  "answer": "Hollywood",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was 56% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "HOLLY WOULD",
+   "qualityScore": 83.3,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Disney World",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "DOES KNEE HURLED",
+   "qualityScore": 59.4,
+   "scores": {
+    "phoneticAccuracy": 32.5,
+    "wordBoundaryDisruption": 4.7,
+    "visualDeception": 8.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "New Orleans",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 15.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "IN UTAH ARE LEES",
+   "qualityScore": 71.4,
+   "scores": {
+    "phoneticAccuracy": 15.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.5
+   }
+  }
+ },
+ {
+  "answer": "Washington",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was 70% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "WASHING DONE",
+   "qualityScore": 80.5,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Australia",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "TOSS TRAIL A",
+   "qualityScore": 81.1,
+   "scores": {
+    "phoneticAccuracy": 28.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Mexico City",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "MAC SUCK DOSE IT HE",
+   "qualityScore": 88.4,
+   "scores": {
+    "phoneticAccuracy": 30.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Hawaii",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "A WHY HE",
+   "qualityScore": 83.3,
+   "scores": {
+    "phoneticAccuracy": 27.6,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Alaska",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "HULL ASK A",
+   "qualityScore": 80.1,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Canada",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "CAN A TO",
+   "qualityScore": 82.8,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "London Bridge",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "LUNG DUB RIDGE",
+   "qualityScore": 78.1,
+   "scores": {
+    "phoneticAccuracy": 31.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Times Square",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "TIMES QUEER",
+   "qualityScore": 66.2,
+   "scores": {
+    "phoneticAccuracy": 25.4,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 9.7,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Central Park",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "SENT HELP ARC",
+   "qualityScore": 83.8,
+   "scores": {
+    "phoneticAccuracy": 30.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The Pacific Ocean",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "DEEP IS IF AGO SHUN",
+   "qualityScore": 85.8,
+   "scores": {
+    "phoneticAccuracy": 31.4,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Mount Rushmore",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "MAO TRASH MAR",
+   "qualityScore": 82.2,
+   "scores": {
+    "phoneticAccuracy": 29.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "The Amazon",
+  "category": "Place",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "THEM IS AWE IN",
+   "qualityScore": 79.1,
+   "scores": {
+    "phoneticAccuracy": 26.7,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Star Wars",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "STORE OURS",
+   "qualityScore": 76.2,
+   "scores": {
+    "phoneticAccuracy": 25.3,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The Lion King",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "DULL I AKIN",
+   "qualityScore": 79.6,
+   "scores": {
+    "phoneticAccuracy": 27.0,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Toy Story",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "TO HOIST OR HE",
+   "qualityScore": 78.6,
+   "scores": {
+    "phoneticAccuracy": 24.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "Jurassic Park",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "GIRAFFE SIP ARC",
+   "qualityScore": 80.7,
+   "scores": {
+    "phoneticAccuracy": 25.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Back to the Future",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "PACT HATH IF YOU CHEER",
+   "qualityScore": 87.9,
+   "scores": {
+    "phoneticAccuracy": 30.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "The Wizard of Oz",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "THAT WAS ARE TO VASE",
+   "qualityScore": 76.4,
+   "scores": {
+    "phoneticAccuracy": 31.5,
+    "wordBoundaryDisruption": 15.6,
+    "visualDeception": 14.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Finding Nemo",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "FINE TING AMMO",
+   "qualityScore": 79.4,
+   "scores": {
+    "phoneticAccuracy": 26.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "Beauty and the Beast",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "BUTTE TEETH OBESE",
+   "qualityScore": 77.2,
+   "scores": {
+    "phoneticAccuracy": 25.1,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.0
+   }
+  }
+ },
+ {
+  "answer": "Home Alone",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "O MILL OWN",
+   "qualityScore": 85.5,
+   "scores": {
+    "phoneticAccuracy": 29.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The Little Mermaid",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "DULL IT HELM ARE MADE",
+   "qualityScore": 88.4,
+   "scores": {
+    "phoneticAccuracy": 31.8,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 19.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Frozen",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was 83% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "FROZE AN",
+   "qualityScore": 81.9,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 6.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Titanic",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "TIGHT AN HOOK",
+   "qualityScore": 86.0,
+   "scores": {
+    "phoneticAccuracy": 32.2,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Ghostbusters",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was 67% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "GHOST BEST HERS",
+   "qualityScore": 77.9,
+   "scores": {
+    "phoneticAccuracy": 35.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The Incredibles",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "THINK READ A BULL IS",
+   "qualityScore": 83.4,
+   "scores": {
+    "phoneticAccuracy": 30.2,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Mary Poppins",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "MARE HEAP AWE PENCE",
+   "qualityScore": 87.6,
+   "scores": {
+    "phoneticAccuracy": 33.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Forrest Gump",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "FAR IS TRUMP",
+   "qualityScore": 78.7,
+   "scores": {
+    "phoneticAccuracy": 28.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Jaws",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 11.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "JOE IS",
+   "qualityScore": 65.0,
+   "scores": {
+    "phoneticAccuracy": 11.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Gone with the Wind",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "GONG WIDTH A WHY AND",
+   "qualityScore": 59.2,
+   "scores": {
+    "phoneticAccuracy": 27.7,
+    "wordBoundaryDisruption": 9.5,
+    "visualDeception": 9.4,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Indiana Jones",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "IN DEE AN EDGE OWN IS",
+   "qualityScore": 84.6,
+   "scores": {
+    "phoneticAccuracy": 30.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Snow White",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 22.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "SNOW EYED",
+   "qualityScore": 65.1,
+   "scores": {
+    "phoneticAccuracy": 22.3,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 11.7,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Sleeping Beauty",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "SLIPPING YOU TEA",
+   "qualityScore": 75.0,
+   "scores": {
+    "phoneticAccuracy": 27.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 14.4,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Peter Pan",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "PETE HERB AN",
+   "qualityScore": 79.7,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The Wizard",
+  "category": "Movie",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "THE WAS ARE",
+   "qualityScore": 56.6,
+   "scores": {
+    "phoneticAccuracy": 30.6,
+    "wordBoundaryDisruption": 4.7,
+    "visualDeception": 8.3,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Sesame Street",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 34.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "SAY SOME EASE TREAT",
+   "qualityScore": 91.8,
+   "scores": {
+    "phoneticAccuracy": 34.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The Simpsons",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 34.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "THUS HUMP SONS",
+   "qualityScore": 78.0,
+   "scores": {
+    "phoneticAccuracy": 34.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 8.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Game of Thrones",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "KAY MYTH ROSE",
+   "qualityScore": 79.6,
+   "scores": {
+    "phoneticAccuracy": 27.9,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Friends",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "FRONT IS",
+   "qualityScore": 76.7,
+   "scores": {
+    "phoneticAccuracy": 23.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "SpongeBob SquarePants",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 34.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "SPONGE BOSS QUEER PANTS",
+   "qualityScore": 72.3,
+   "scores": {
+    "phoneticAccuracy": 34.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 0.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "The Price Is Right",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 21.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "DEEP DRY SIS EYED",
+   "qualityScore": 74.0,
+   "scores": {
+    "phoneticAccuracy": 21.9,
+    "wordBoundaryDisruption": 19.4,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Family Feud",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "FAN A LEAF YOU",
+   "qualityScore": 87.4,
+   "scores": {
+    "phoneticAccuracy": 32.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.1,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Scooby Doo",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "SKEW BEAD WHO",
+   "qualityScore": 83.7,
+   "scores": {
+    "phoneticAccuracy": 29.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 3.6
+   }
+  }
+ },
+ {
+  "answer": "The Office",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "THAW IF IS",
+   "qualityScore": 76.4,
+   "scores": {
+    "phoneticAccuracy": 24.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.2,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Stranger Things",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 21.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "STRAIN JAW RING IS",
+   "qualityScore": 70.5,
+   "scores": {
+    "phoneticAccuracy": 21.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 13.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Breaking Bad",
+  "category": "Television",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "BRAY KING ADD",
+   "qualityScore": 71.5,
+   "scores": {
+    "phoneticAccuracy": 28.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Happy Birthday",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "HAD PEEP EARTH A",
+   "qualityScore": 84.1,
+   "scores": {
+    "phoneticAccuracy": 29.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   }
+  }
+ },
+ {
+  "answer": "Jingle Bells",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "GIN GULL ELSE",
+   "qualityScore": 78.9,
+   "scores": {
+    "phoneticAccuracy": 25.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.9
+   }
+  }
+ },
+ {
+  "answer": "Twinkle Twinkle Little Star",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "WING CULT WING CURL IT ULSTER",
+   "qualityScore": 83.7,
+   "scores": {
+    "phoneticAccuracy": 27.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Row row row your boat",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "ROAR OR O HERB O",
+   "qualityScore": 77.8,
+   "scores": {
+    "phoneticAccuracy": 23.4,
+    "wordBoundaryDisruption": 22.3,
+    "visualDeception": 17.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Old MacDonald had a farm",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "HOLD MUCK DONALD ADD DUFF ARM",
+   "qualityScore": 62.1,
+   "scores": {
+    "phoneticAccuracy": 32.2,
+    "wordBoundaryDisruption": 16.8,
+    "visualDeception": 0.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.1
+   }
+  }
+ },
+ {
+  "answer": "The Star Spangled Banner",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "THUS ARSE PANG GUILD BAD NEAR",
+   "qualityScore": 71.7,
+   "scores": {
+    "phoneticAccuracy": 33.4,
+    "wordBoundaryDisruption": 18.0,
+    "visualDeception": 6.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.9
+   }
+  }
+ },
+ {
+  "answer": "Take me out to the ball game",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 20.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "TAME HE DOUBT TEETH HUB AWE LAME",
+   "qualityScore": 65.1,
+   "scores": {
+    "phoneticAccuracy": 20.9,
+    "wordBoundaryDisruption": 14.7,
+    "visualDeception": 14.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Mary had a little lamb",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "MARE HE ADD DULL IT ILL LAN",
+   "qualityScore": 72.0,
+   "scores": {
+    "phoneticAccuracy": 26.9,
+    "wordBoundaryDisruption": 17.8,
+    "visualDeception": 12.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Rudolph the red nosed reindeer",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was total 79.6 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "RUDE OFF THEIR HEAD NO STRAINED EAR",
+   "qualityScore": 79.6,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 14.9,
+    "visualDeception": 14.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Silent night",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "STYLE AND EYED",
+   "qualityScore": 80.9,
+   "scores": {
+    "phoneticAccuracy": 23.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Amazing grace",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was 58% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "HIM A ZINC RACE",
+   "qualityScore": 80.0,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.8,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Let it go",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.7 is below 35",
+  "bestCandidate": {
+   "puzzle": "LAY DIG O",
+   "qualityScore": 77.6,
+   "scores": {
+    "phoneticAccuracy": 27.7,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Somewhere over the rainbow",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "SOME WAY ROW FIRTH EAR AIM BOW",
+   "qualityScore": 70.8,
+   "scores": {
+    "phoneticAccuracy": 32.5,
+    "wordBoundaryDisruption": 23.9,
+    "visualDeception": 2.1,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "You are my sunshine",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was 62% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "WHEW ARM ICE AN SHINE",
+   "qualityScore": 70.4,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 15.6,
+    "visualDeception": 5.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "The itsy bitsy spider",
+  "category": "Song",
+  "reason": "no candidate met the thresholds: best was total 71.8 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "DEE IT SEE BID CEASE PIED ARE",
+   "qualityScore": 71.8,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 13.1,
+    "visualDeception": 10.7,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "Trick or treat",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "TREE COURT READ",
+   "qualityScore": 85.4,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Happy New Year",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "HAD BEAN YOU EAR",
+   "qualityScore": 75.4,
+   "scores": {
+    "phoneticAccuracy": 24.8,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 12.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Merry Christmas",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "MARE DECREASE MISS",
+   "qualityScore": 88.4,
+   "scores": {
+    "phoneticAccuracy": 30.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "April Fools",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 21.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "TAPE RALPH DUAL IS",
+   "qualityScore": 78.9,
+   "scores": {
+    "phoneticAccuracy": 21.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Thanksgiving dinner",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "THANKS GIVE AND IN ARE",
+   "qualityScore": 84.0,
+   "scores": {
+    "phoneticAccuracy": 37.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Valentine's Day",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was 64% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "VALENTINE STAY",
+   "qualityScore": 77.4,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 7.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "The Fourth of July",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 34.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "THIEF OR FUDGE A LIE",
+   "qualityScore": 88.5,
+   "scores": {
+    "phoneticAccuracy": 34.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Rock paper scissors",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "RAW CAPE HERS IS HERS",
+   "qualityScore": 82.9,
+   "scores": {
+    "phoneticAccuracy": 27.3,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 17.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Hide and seek",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was total 72.7 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "HIGH DONE SICK",
+   "qualityScore": 72.7,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 10.2,
+    "visualDeception": 12.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Musical chairs",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "MUSE CULTURE IS",
+   "qualityScore": 87.8,
+   "scores": {
+    "phoneticAccuracy": 30.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Video games",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 20.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "FIT HE OAK AIM IS",
+   "qualityScore": 76.9,
+   "scores": {
+    "phoneticAccuracy": 20.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Social media",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was total 72.1 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "SO SHELL ME DEE A",
+   "qualityScore": 72.1,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 9.4,
+    "visualDeception": 10.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Selfie stick",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was 64% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "SELL FEAST TICK",
+   "qualityScore": 81.0,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 7.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Peek a boo",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "PEE CUP WHO",
+   "qualityScore": 74.1,
+   "scores": {
+    "phoneticAccuracy": 30.0,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 12.2,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Hopscotch",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 34.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "HOPPED SCOTCH",
+   "qualityScore": 74.5,
+   "scores": {
+    "phoneticAccuracy": 34.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Duck duck goose",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.1 is below 35",
+  "bestCandidate": {
+   "puzzle": "DUCT HOOK GOOSE",
+   "qualityScore": 63.0,
+   "scores": {
+    "phoneticAccuracy": 33.1,
+    "wordBoundaryDisruption": 10.2,
+    "visualDeception": 7.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Red light green light",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "READ LIKE REAL EYED",
+   "qualityScore": 71.0,
+   "scores": {
+    "phoneticAccuracy": 29.8,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 13.8,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Tug of war",
+  "category": "Culture",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 25.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "TO GALORE",
+   "qualityScore": 72.3,
+   "scores": {
+    "phoneticAccuracy": 25.5,
+    "wordBoundaryDisruption": 15.8,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.2
+   }
+  }
+ },
+ {
+  "answer": "Astronaut",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "AS RUN OUGHT",
+   "qualityScore": 87.5,
+   "scores": {
+    "phoneticAccuracy": 31.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Doctor",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "DOC TEAR",
+   "qualityScore": 79.9,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 8.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Teacher",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "DITCH ARE",
+   "qualityScore": 84.7,
+   "scores": {
+    "phoneticAccuracy": 30.6,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Mail carrier",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "MAKE AIRY ARE",
+   "qualityScore": 85.1,
+   "scores": {
+    "phoneticAccuracy": 31.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Lifeguard",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was 78% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "LIFE CARD",
+   "qualityScore": 79.1,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Bus driver",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 33.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "BUD STRIVE ARE",
+   "qualityScore": 83.8,
+   "scores": {
+    "phoneticAccuracy": 33.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 12.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Baker",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was 80% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "BAKE ARE",
+   "qualityScore": 83.4,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Plumber",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was 57% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "PLUM ARE",
+   "qualityScore": 84.6,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Lawyer",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "LAW YOUR",
+   "qualityScore": 79.5,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 8.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Magician",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "MUCH DISH AN",
+   "qualityScore": 84.7,
+   "scores": {
+    "phoneticAccuracy": 29.6,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Pilot",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was 60% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "PILE IT",
+   "qualityScore": 90.1,
+   "scores": {
+    "phoneticAccuracy": 38.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Detective",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was 67% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "DETECT OF",
+   "qualityScore": 79.7,
+   "scores": {
+    "phoneticAccuracy": 36.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.3,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Librarian",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was 67% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "LIBRARY AN",
+   "qualityScore": 81.7,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 10.6,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Construction worker",
+  "category": "Occupation",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 30.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "CAN STRUCK SHUN ARC ARE",
+   "qualityScore": 80.2,
+   "scores": {
+    "phoneticAccuracy": 30.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 14.8,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Umbrella",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 34.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "HIM BRILL A",
+   "qualityScore": 85.5,
+   "scores": {
+    "phoneticAccuracy": 34.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "Sunglasses",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "SON GLASS IS",
+   "qualityScore": 83.8,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 8.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Backpack",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 34.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "BAG PACK",
+   "qualityScore": 78.6,
+   "scores": {
+    "phoneticAccuracy": 34.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 8.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Wristwatch",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "RUST WATCH",
+   "qualityScore": 79.5,
+   "scores": {
+    "phoneticAccuracy": 36.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   }
+  }
+ },
+ {
+  "answer": "Rubber band",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was acceptable (84.1)",
+  "bestCandidate": {
+   "puzzle": "RUB HERB AUNT",
+   "qualityScore": 84.1,
+   "scores": {
+    "phoneticAccuracy": 37.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Pencil sharpener",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was total 66.3 is below 70",
+  "bestCandidate": {
+   "puzzle": "PENCE ILL SHORE PIN ARE",
+   "qualityScore": 66.3,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 9.4,
+    "visualDeception": 6.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Flashlight",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "FLASH LIED",
+   "qualityScore": 82.4,
+   "scores": {
+    "phoneticAccuracy": 37.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Skateboard",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "SKATE BARRED",
+   "qualityScore": 81.7,
+   "scores": {
+    "phoneticAccuracy": 38.7,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Basketball",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was 60% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "BASS CABAL",
+   "qualityScore": 87.0,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   }
+  }
+ },
+ {
+  "answer": "Hula hoop",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "WHO LOOP",
+   "qualityScore": 76.1,
+   "scores": {
+    "phoneticAccuracy": 26.2,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Jump rope",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "GYM PROBE",
+   "qualityScore": 82.3,
+   "scores": {
+    "phoneticAccuracy": 31.8,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 17.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Fire truck",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 28.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "FIGHT HURT RICK",
+   "qualityScore": 83.0,
+   "scores": {
+    "phoneticAccuracy": 28.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Ice skates",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 14.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "I IS IS CASE",
+   "qualityScore": 51.7,
+   "scores": {
+    "phoneticAccuracy": 14.3,
+    "wordBoundaryDisruption": 9.4,
+    "visualDeception": 13.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Hot air balloon",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "AWE TERRIBLE TUNE",
+   "qualityScore": 77.8,
+   "scores": {
+    "phoneticAccuracy": 23.9,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Telescope",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was 89% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "TELL A SCOPE",
+   "qualityScore": 83.3,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Calculator",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was 80% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "CALCULATE ARE",
+   "qualityScore": 87.1,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 11.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Computer mouse",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was 54% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "KEMP YOU TERM HOUSE",
+   "qualityScore": 85.0,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 12.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Traffic light",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "DRAFT A GLIDE",
+   "qualityScore": 82.2,
+   "scores": {
+    "phoneticAccuracy": 27.6,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Stop sign",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "IS TOPS DINE",
+   "qualityScore": 76.9,
+   "scores": {
+    "phoneticAccuracy": 24.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Shopping cart",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "SHAH PINK ART",
+   "qualityScore": 86.7,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Treasure chest",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.3 is below 35",
+  "bestCandidate": {
+   "puzzle": "TRASH URGE TEST",
+   "qualityScore": 80.6,
+   "scores": {
+    "phoneticAccuracy": 27.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Magnifying glass",
+  "category": "Object",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "MAGMA FIGHT INK LAST",
+   "qualityScore": 84.1,
+   "scores": {
+    "phoneticAccuracy": 31.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "With great power",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 23.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "WIG RATE OUR",
+   "qualityScore": 75.8,
+   "scores": {
+    "phoneticAccuracy": 23.8,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Up up and away",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was total 75.2 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "A PUP IN TO WAY",
+   "qualityScore": 75.2,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 16.7,
+    "visualDeception": 7.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ },
+ {
+  "answer": "Faster than a speeding bullet",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was total 70.1 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "VAST EARTH AN ACE BEATING BULL IT",
+   "qualityScore": 70.1,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 14.9,
+    "visualDeception": 5.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Save the day",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.5 is below 35",
+  "bestCandidate": {
+   "puzzle": "SAVED EAT A",
+   "qualityScore": 77.1,
+   "scores": {
+    "phoneticAccuracy": 31.5,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 10.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Saving the world",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 21.0 is below 35",
+  "bestCandidate": {
+   "puzzle": "SAVE INDY WILL IT",
+   "qualityScore": 65.2,
+   "scores": {
+    "phoneticAccuracy": 21.0,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Super strength",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 29.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "ZOO PURSE TRUNK",
+   "qualityScore": 86.7,
+   "scores": {
+    "phoneticAccuracy": 29.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Sidekick",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was 50% of the answer is spelled out inside the puzzle",
+  "bestCandidate": {
+   "puzzle": "SITE KICK",
+   "qualityScore": 80.3,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Invisible man",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.2 is below 35",
+  "bestCandidate": {
+   "puzzle": "IN FUZZ A BALM AN",
+   "qualityScore": 86.5,
+   "scores": {
+    "phoneticAccuracy": 32.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.5
+   }
+  }
+ },
+ {
+  "answer": "Defender of the city",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was total 74.8 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "TO FEND A REV THUS IT HE",
+   "qualityScore": 74.8,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 16.9,
+    "visualDeception": 10.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.3
+   }
+  }
+ },
+ {
+  "answer": "Lightning bolt",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "LINING OLD",
+   "qualityScore": 68.5,
+   "scores": {
+    "phoneticAccuracy": 24.8,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 12.6,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Mild mannered reporter",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was total 69.8 is below 70",
+  "bestCandidate": {
+   "puzzle": "MILE MAN ARE TRIP ART ARE",
+   "qualityScore": 69.8,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 15.0,
+    "visualDeception": 5.3,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Evil genius",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 27.8 is below 35",
+  "bestCandidate": {
+   "puzzle": "EVE ALGAE YES",
+   "qualityScore": 81.2,
+   "scores": {
+    "phoneticAccuracy": 27.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.7
+   }
+  }
+ },
+ {
+  "answer": "Secret hideout",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was total 71.1 is in the revise band",
+  "bestCandidate": {
+   "puzzle": "SEEK WRIT HIGH DOUBT",
+   "qualityScore": 71.1,
+   "scores": {
+    "phoneticAccuracy": 39.5,
+    "wordBoundaryDisruption": 9.4,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.4
+   }
+  }
+ },
+ {
+  "answer": "Utility belt",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 32.4 is below 35",
+  "bestCandidate": {
+   "puzzle": "YOU TILL A DEEP ELLE",
+   "qualityScore": 87.3,
+   "scores": {
+    "phoneticAccuracy": 32.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   }
+  }
+ },
+ {
+  "answer": "Laser vision",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 31.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "LAY SERVE DISH AN",
+   "qualityScore": 83.9,
+   "scores": {
+    "phoneticAccuracy": 31.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Force field",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 26.6 is below 35",
+  "bestCandidate": {
+   "puzzle": "FAR SEALED",
+   "qualityScore": 76.2,
+   "scores": {
+    "phoneticAccuracy": 26.6,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   }
+  }
+ },
+ {
+  "answer": "Time travel",
+  "category": "Superhero",
+  "reason": "no candidate met the thresholds: best was phonetic accuracy 24.9 is below 35",
+  "bestCandidate": {
+   "puzzle": "DIME REV HULL",
+   "qualityScore": 76.3,
+   "scores": {
+    "phoneticAccuracy": 24.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.8
+   }
+  }
+ }
+]

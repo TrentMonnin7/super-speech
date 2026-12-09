@@ -146,3 +146,21 @@ def test_true_resegmentation_has_no_spelling_coverage():
     r = score("PEE SUCK ACHE", "Piece of cake", 5)
     assert r["diagnostics"]["spellingCoverage"] == 0
     assert r["status"] == "pending_review"
+
+
+def test_letter_spelled_readings_are_dropped():
+    from superspeech_gen.phonetics import pronunciations
+    assert pronunciations("tac") == [("T", "AE1", "K")]   # not T-A-C
+    assert pronunciations("i") == [("AY1",)]               # one-letter words keep their reading
+
+
+def test_one_word_answers_are_not_rated_expert_for_splitting():
+    from superspeech_gen.scoring import score
+    assert score("BY SICKLE", "Bicycle", 5)["difficulty"] in ("Easy", "Medium", "Hard")
+    assert score("PEE SUCK ACHE", "Piece of cake", 5)["difficulty"] == "Expert"
+
+
+def test_reviewer_giveaway_words_are_found():
+    from superspeech_gen.cli import _giveaways
+    assert _giveaways("VETERAN AIRY IN", "Veterinarian") == {"VETERAN"}
+    assert _giveaways("PEE SUCK ACHE", "Piece of cake") == set()

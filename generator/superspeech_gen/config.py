@@ -48,7 +48,10 @@ DEFAULTS = {
         "accept": 80.0,
         "revise": 70.0,
     },
-    "difficulty": {"medium": 0.52, "hard": 0.64, "expert": 0.76},
+    # Weights fitted to the first human review (batch-001): a one-word answer has no
+    # word breaks to hide, so the "answer_breaks" term keeps it from rating as Expert.
+    "difficulty": {"medium": 0.52, "hard": 0.65, "expert": 0.75,
+                   "w_disruption": 0.30, "w_visual": 0.30, "w_stress": 0.20, "w_answer_breaks": 0.10},
 }
 
 

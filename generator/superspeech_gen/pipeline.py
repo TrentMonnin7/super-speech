@@ -29,7 +29,7 @@ def candidates_for(phrase, familiarity=3, keep=None):
     return out
 
 
-def run(phrases, existing_puzzles=(), log=print):
+def run(phrases, existing_puzzles=(), blocked=None, log=print):
     """phrases: list of dicts {answer, category, familiarity}. Returns (accepted, rejected)."""
     accepted, rejected = [], []
     used_puzzles = {p.upper() for p in existing_puzzles}
@@ -47,7 +47,9 @@ def run(phrases, existing_puzzles=(), log=print):
             rejected.append({"answer": ans, "category": ph.get("category"), "reason": str(e).strip("'")})
             log(f"[{k}/{len(phrases)}] {ans}: skipped ({e})")
             continue
-        good = [c for c in cands if c["status"] == "pending_review" and c["puzzle"] not in used_puzzles]
+        ban = (blocked or {}).get(ans.lower(), set())
+        good = [c for c in cands if c["status"] == "pending_review" and c["puzzle"] not in used_puzzles
+                and not ban & set(c["puzzle"].split())]
         if not good:
             best = cands[0] if cands else None
             why = best["diagnostics"]["verdict"] if best else "no reconstruction found"
