@@ -15,7 +15,7 @@ import itertools
 
 from .config import CONFIG
 from .lexicon import word_info
-from .phonetics import align, is_vowel, pronunciations, syllables
+from .phonetics import align, as_read, is_vowel, pronunciations, syllables
 from .search import _stem, answer_streams
 
 FUNCTION = set("a an the of to and or in on at for with by is it as be are was i you he she we they my your his her its our their this that".split())
@@ -40,7 +40,7 @@ def _best_alignment(puzzle_words, phrase, puzzle_phones=None):
     if puzzle_phones:
         p_options = [[tuple(p)] for p in puzzle_phones]
     else:
-        p_options = [pronunciations(w, reduced=True)[:3] for w in puzzle_words]
+        p_options = [as_read(w, pronunciations(w, reduced=True))[:3] for w in puzzle_words]
         if not all(p_options):
             missing = [w for w, p in zip(puzzle_words, p_options) if not p]
             raise KeyError("not in dictionary: " + ", ".join(missing))

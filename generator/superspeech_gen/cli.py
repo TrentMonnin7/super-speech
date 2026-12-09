@@ -75,6 +75,7 @@ def main(argv=None):
     sp = ap.add_subparsers(dest="cmd", required=True)
     b = sp.add_parser("batch", help="generate puzzles for the phrase database")
     b.add_argument("--limit", type=int)
+    b.add_argument("--phrases", default=PHRASES, help="phrase file to read")
     b.add_argument("--category")
     b.add_argument("--top", type=int, default=50, help="how many to keep for review")
     b.add_argument("--out", default=os.path.join(ROOT, "output", "batch-001.json"))
@@ -96,7 +97,7 @@ def main(argv=None):
             print(f"{c['qualityScore']:5} phon {s['phoneticAccuracy']:4} disr {s['wordBoundaryDisruption']:4} "
                   f"vis {s['visualDeception']:4} {c['difficulty']:6} {c['status']:14} {c['puzzle']}")
     else:
-        phrases = json.load(open(PHRASES))["phrases"]
+        phrases = json.load(open(args.phrases))["phrases"]
         if args.category:
             phrases = [p for p in phrases if p["category"].lower() == args.category.lower()]
         existing_puzzles, existing_answers, blocked = _approved()

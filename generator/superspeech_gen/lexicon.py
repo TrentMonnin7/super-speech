@@ -11,7 +11,7 @@ from english_words import get_english_words_set
 from wordfreq import zipf_frequency
 
 from .config import CONFIG
-from .phonetics import CMU, norm
+from .phonetics import CMU, as_read, norm
 
 BLOCK = set("""
 ass asses damn dammit hell crap piss pissed shit fuck sex sexy porn nazi nazis rape raped slut whore
@@ -74,7 +74,7 @@ def build(min_zipf=None):
             continue
         if len(w) == 3 and z < 3.6:
             continue
-        for p in prons:
+        for p in as_read(w, prons):
             ph = norm(p)
             rank = (common, z)
             if ph not in best or rank > best[ph][0]:

@@ -100,6 +100,16 @@ def pronunciations(word, reduced=True):
     return out
 
 
+def as_read(word, prons):
+    """How a reader sounds out a puzzle word: a written H is said when the dictionary allows it
+    (HERB as "herb", not "erb")."""
+    if clean(word).startswith("h") and clean(word) not in REDUCED:
+        said = [p for p in prons if p and p[0] == "HH"]
+        if said:
+            return said
+    return prons
+
+
 def syllables(phones):
     return sum(1 for t in phones if is_vowel(t))
 

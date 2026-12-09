@@ -25,8 +25,9 @@ A standalone engine that turns familiar phrases into Super Speech puzzles: strin
 
 ```bash
 pip install -r requirements.txt
-python3 -m pytest -q                                  # 27 tests
+python3 -m pytest -q                                  # 28 tests
 python3 -m superspeech_gen batch --top 50 --out output/batch-002.json
+python3 -m superspeech_gen batch --phrases data/phrases-2.json --top 1000 --out output/batch-003.json
 python3 -m superspeech_gen alternatives "Piece of cake" -n 20
 python3 -m superspeech_gen score "PEE SUCK ACHE" "Piece of cake"
 ```
@@ -43,3 +44,11 @@ Open `review/index.html` (serve the folder, e.g. `python3 -m http.server`, or us
 - export the results as JSON or CSV.
 
 A hand-edited puzzle keeps its old scores until you rescore it with the `score` command. Only approved, exported puzzles should ever be added to the game deck, and only by hand.
+
+## Phrase sets
+
+- `data/phrases.json`: the first 397 answers (batches 1 and 2).
+- `data/phrases-2.json`: 1,000 more, spread over 20 categories (batch 3).
+- `data/phrases-reserve.json`: 489 written but not yet run.
+
+Only answers rated 4 or 5 for familiarity are included, since an unfamiliar answer can't score well.

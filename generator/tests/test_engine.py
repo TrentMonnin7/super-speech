@@ -164,3 +164,9 @@ def test_reviewer_giveaway_words_are_found():
     from superspeech_gen.cli import _giveaways
     assert _giveaways("VETERAN AIRY IN", "Veterinarian") == {"VETERAN"}
     assert _giveaways("PEE SUCK ACHE", "Piece of cake") == set()
+
+
+def test_a_written_h_is_sounded_in_puzzle_words():
+    from superspeech_gen.scoring import score
+    r = score("RUB HERB AUNT", "Rubber band", 5)
+    assert "HH" in r["diagnostics"]["puzzlePhonemes"]
