@@ -1,0 +1,591 @@
+{
+ "source": "output/batch-002.json",
+ "reviews": [
+  {
+   "id": "SS-0001",
+   "puzzle": "WATT ARE MILL AN",
+   "answer": "Watermelon",
+   "category": "Food",
+   "difficulty": "Easy",
+   "qualityScore": 88.8,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:19:47.239Z"
+   }
+  },
+  {
+   "id": "SS-0002",
+   "puzzle": "PIE NAP HULL",
+   "answer": "Pineapple",
+   "category": "Food",
+   "difficulty": "Easy",
+   "qualityScore": 88.8,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:19:52.672Z"
+   }
+  },
+  {
+   "id": "SS-0003",
+   "puzzle": "CAUGHT UNCANNY",
+   "answer": "Cotton candy",
+   "category": "Food",
+   "difficulty": "Easy",
+   "qualityScore": 87.2,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 2,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:20:04.138Z"
+   }
+  },
+  {
+   "id": "SS-0004",
+   "puzzle": "RAW CONTROL",
+   "answer": "Rock and roll",
+   "category": "Expression",
+   "difficulty": "Medium",
+   "qualityScore": 87.0,
+   "scores": {
+    "phoneticAccuracy": 38.3,
+    "wordBoundaryDisruption": 15.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 2,
+   "answerWordCount": 3,
+   "status": "needs_revision",
+   "review": {
+    "reasons": [
+     "Poor phonetic match"
+    ],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:20:20.755Z"
+   }
+  },
+  {
+   "id": "SS-0005",
+   "puzzle": "SOUP ARE VILLE AN",
+   "answer": "Supervillain",
+   "category": "Superhero",
+   "difficulty": "Easy",
+   "qualityScore": 86.9,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 12.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Easy",
+    "reviewedAt": "2026-12-09T20:20:29.039Z"
+   }
+  },
+  {
+   "id": "SS-0006",
+   "puzzle": "VET A RUN AIRY IN",
+   "answer": "Veterinarian",
+   "category": "Occupation",
+   "difficulty": "Easy",
+   "qualityScore": 85.9,
+   "scores": {
+    "phoneticAccuracy": 38.9,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 12.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:20:38.838Z"
+   }
+  },
+  {
+   "id": "SS-0007",
+   "puzzle": "TO NORMAN DULL EGG",
+   "answer": "An arm and a leg",
+   "category": "Expression",
+   "difficulty": "Hard",
+   "qualityScore": 85.1,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 18.6,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 5,
+   "status": "needs_revision",
+   "review": {
+    "reasons": [
+     "Poor phonetic match"
+    ],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:20:50.206Z"
+   }
+  },
+  {
+   "id": "SS-0008",
+   "puzzle": "KNEE STEW ME DUE",
+   "answer": "Nice to meet you",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 84.4,
+   "scores": {
+    "phoneticAccuracy": 38.4,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 16.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 4,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:21:03.872Z"
+   }
+  },
+  {
+   "id": "SS-0009",
+   "puzzle": "KEY PUTT NIGH AWE KNIT",
+   "answer": "Keep an eye on it",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 83.6,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 16.7,
+    "visualDeception": 18.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.4
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 5,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:21:13.605Z"
+   }
+  },
+  {
+   "id": "SS-0010",
+   "puzzle": "TICKED ACT O",
+   "answer": "Tic tac toe",
+   "category": "Culture",
+   "difficulty": "Medium",
+   "qualityScore": 83.5,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 9.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:21:19.672Z"
+   }
+  },
+  {
+   "id": "SS-0011",
+   "puzzle": "HAM BERG ARE",
+   "answer": "Hamburger",
+   "category": "Food",
+   "difficulty": "Easy",
+   "qualityScore": 83.4,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:21:26.206Z"
+   }
+  },
+  {
+   "id": "SS-0012",
+   "puzzle": "SIN HIM ENROLL",
+   "answer": "Cinnamon roll",
+   "category": "Food",
+   "difficulty": "Easy",
+   "qualityScore": 83.4,
+   "scores": {
+    "phoneticAccuracy": 38.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Easy",
+    "reviewedAt": "2026-12-09T20:21:33.288Z"
+   }
+  },
+  {
+   "id": "SS-0013",
+   "puzzle": "BED EARL EIGHTH AN NAVE ARE",
+   "answer": "Better late than never",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 83.2,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 19.1,
+    "visualDeception": 14.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 4,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:21:46.841Z"
+   }
+  },
+  {
+   "id": "SS-0014",
+   "puzzle": "SUE KEEP ARE",
+   "answer": "Zookeeper",
+   "category": "Occupation",
+   "difficulty": "Easy",
+   "qualityScore": 82.9,
+   "scores": {
+    "phoneticAccuracy": 37.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 11.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Easy",
+    "reviewedAt": "2026-12-09T20:21:53.155Z"
+   }
+  },
+  {
+   "id": "SS-0015",
+   "puzzle": "PAY PARK LIP",
+   "answer": "Paper clip",
+   "category": "Object",
+   "difficulty": "Easy",
+   "qualityScore": 82.7,
+   "scores": {
+    "phoneticAccuracy": 36.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:21:59.672Z"
+   }
+  },
+  {
+   "id": "SS-0016",
+   "puzzle": "BIRTH ACHE ACHE",
+   "answer": "Birthday cake",
+   "category": "Food",
+   "difficulty": "Easy",
+   "qualityScore": 82.6,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Easy",
+    "reviewedAt": "2026-12-09T20:22:08.638Z"
+   }
+  },
+  {
+   "id": "SS-0017",
+   "puzzle": "PUP ARE MINT",
+   "answer": "Peppermint",
+   "category": "Food",
+   "difficulty": "Easy",
+   "qualityScore": 82.6,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 10.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Too easy"
+    ],
+    "note": "",
+    "generatedDifficulty": "Easy",
+    "reviewedAt": "2026-12-09T20:22:16.788Z"
+   }
+  },
+  {
+   "id": "SS-0018",
+   "puzzle": "KEY BARRED",
+   "answer": "Keyboard",
+   "category": "Object",
+   "difficulty": "Easy",
+   "qualityScore": 81.7,
+   "scores": {
+    "phoneticAccuracy": 38.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 2,
+   "answerWordCount": 1,
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Poor phonetic match"
+    ],
+    "note": "",
+    "generatedDifficulty": "Easy",
+    "reviewedAt": "2026-12-09T20:22:25.622Z"
+   }
+  },
+  {
+   "id": "SS-0019",
+   "puzzle": "TOMB STAKE LOCK",
+   "answer": "Doomsday clock",
+   "category": "Superhero",
+   "difficulty": "Medium",
+   "qualityScore": 81.5,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.4,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "needs_revision",
+   "review": {
+    "reasons": [
+     "Poor phonetic match"
+    ],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:22:36.705Z"
+   }
+  },
+  {
+   "id": "SS-0020",
+   "puzzle": "SAT ARE DEAN ISLE HIVE",
+   "answer": "Saturday Night Live",
+   "category": "Television",
+   "difficulty": "Expert",
+   "qualityScore": 81.0,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 9.6,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:22:48.655Z"
+   }
+  },
+  {
+   "id": "SS-0021",
+   "puzzle": "MAC ARE OWN INCH EASE",
+   "answer": "Macaroni and cheese",
+   "category": "Food",
+   "difficulty": "Medium",
+   "qualityScore": 80.9,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Medium",
+    "reviewedAt": "2026-12-09T20:23:03.504Z"
+   }
+  },
+  {
+   "id": "SS-0022",
+   "puzzle": "BASE BULB AT",
+   "answer": "Baseball bat",
+   "category": "Object",
+   "difficulty": "Easy",
+   "qualityScore": 80.8,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 7.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Easy",
+    "reviewedAt": "2026-12-09T20:23:28.588Z"
+   }
+  },
+  {
+   "id": "SS-0023",
+   "puzzle": "SOL TON PUP ARE",
+   "answer": "Salt and pepper",
+   "category": "Expression",
+   "difficulty": "Hard",
+   "qualityScore": 80.3,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Hard",
+    "reviewedAt": "2026-12-09T20:23:36.305Z"
+   }
+  },
+  {
+   "id": "SS-0024",
+   "puzzle": "JUST A SLEEK",
+   "answer": "Justice league",
+   "category": "Superhero",
+   "difficulty": "Easy",
+   "qualityScore": 80.1,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 10.5,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Easy",
+    "reviewedAt": "2026-12-09T20:23:44.138Z"
+   }
+  }
+ ]
+}
