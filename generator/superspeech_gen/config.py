@@ -44,7 +44,7 @@ DEFAULTS = {
     "scoring": {
         "phonetic_per_phone": 52.0,   # points lost per unit of cost per answer phone
         "syllable_mismatch": 3.0,     # points lost per syllable gained or lost
-        "min_phonetic": 35.0,
+        "min_phonetic": 35.0, "min_answer_syllables": 3,
         "accept": 80.0,
         "revise": 70.0,
     },

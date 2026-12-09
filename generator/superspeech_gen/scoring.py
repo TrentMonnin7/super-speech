@@ -196,6 +196,8 @@ def score(puzzle, phrase, familiarity=3, puzzle_phones=None):
 
     if "".join(pw) == "".join(ans_l):
         status, verdict = "rejected", "the puzzle is the answer with new spaces"
+    elif sum(1 for t in T if is_vowel(t)) < sc.get("min_answer_syllables", 0):
+        status, verdict = "rejected", "the answer is too short to disguise"
     elif phon < sc["min_phonetic"]:
         status, verdict = "rejected", f"phonetic accuracy {phon:.1f} is below {sc['min_phonetic']:.0f}"
     elif total < sc["revise"]:

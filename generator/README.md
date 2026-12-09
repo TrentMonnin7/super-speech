@@ -18,6 +18,7 @@ A standalone engine that turns familiar phrases into Super Speech puzzles: strin
 - Phonetic accuracy below 35/40 → rejected, whatever the total.
 - Total below 70 → rejected; 70–79 → needs revision; 80–89 acceptable; 90+ exceptional.
 - The answer re-spaced (SIDE KICK) → rejected.
+- Answers under 3 syllables → rejected (too short to disguise; `min_answer_syllables`).
 - Half or more of the answer's letters spelled inside the puzzle (CALCULATE ARE) → needs revision.
 - If no candidate passes, the phrase is rejected; nothing is padded out to hit a count.
 
@@ -25,7 +26,7 @@ A standalone engine that turns familiar phrases into Super Speech puzzles: strin
 
 ```bash
 pip install -r requirements.txt
-python3 -m pytest -q                                  # 28 tests
+python3 -m pytest -q                                  # 29 tests
 python3 -m superspeech_gen batch --top 50 --out output/batch-002.json
 python3 -m superspeech_gen batch --phrases data/phrases-2.json --top 1000 --out output/batch-003.json
 python3 -m superspeech_gen alternatives "Piece of cake" -n 20
@@ -49,6 +50,7 @@ A hand-edited puzzle keeps its old scores until you rescore it with the `score` 
 
 - `data/phrases.json`: the first 397 answers (batches 1 and 2).
 - `data/phrases-2.json`: 1,000 more, spread over 20 categories (batch 3).
-- `data/phrases-reserve.json`: 489 written but not yet run.
+- `data/phrases-3.json`: 1,000 multi-word phrases of 3+ syllables (batch 4).
+- `data/phrases-reserve.json`: 585 written but not yet run.
 
 Only answers rated 4 or 5 for familiarity are included, since an unfamiliar answer can't score well.

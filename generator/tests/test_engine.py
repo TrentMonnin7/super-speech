@@ -170,3 +170,9 @@ def test_a_written_h_is_sounded_in_puzzle_words():
     from superspeech_gen.scoring import score
     r = score("RUB HERB AUNT", "Rubber band", 5)
     assert "HH" in r["diagnostics"]["puzzlePhonemes"]
+
+
+def test_short_answers_are_rejected():
+    from superspeech_gen.scoring import score
+    r = score("LIE AN", "Lion", 5)
+    assert r["status"] == "rejected" and "too short" in r["diagnostics"]["verdict"]

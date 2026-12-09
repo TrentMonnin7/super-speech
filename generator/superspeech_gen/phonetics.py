@@ -48,6 +48,8 @@ EXTRA = {
     "squarepants": [["S", "K", "W", "EH1", "R", "P", "AE2", "N", "T", "S"]],
     "zookeeper": [["Z", "UW1", "K", "IY2", "P", "ER0"]],
     "sharpener": [["SH", "AA1", "R", "P", "AH0", "N", "ER0"]],
+    # CMUdict has her-MEE-oh-nee; the Harry Potter name is her-MY-oh-nee.
+    "hermione": [["HH", "ER0", "M", "AY1", "AH0", "N", "IY0"], ["HH", "ER0", "M", "AY1", "OW0", "N", "IY0"]],
     "supervillain": [["S", "UW1", "P", "ER0", "V", "IH2", "L", "AH0", "N"]],
 }
 
