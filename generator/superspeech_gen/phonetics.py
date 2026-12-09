@@ -1,0 +1,186 @@
+"""Phonemes, pronunciations and the weighted phonetic distance.
+
+Phones are ARPAbet. Vowels are tokens like "AH0" / "AH1": the stress digit is kept
+as 0 (unstressed) or 1 (primary or secondary stress), so stress takes part in
+matching. ER is split into AH + R so that "her" and "a r..." can line up.
+"""
+import functools
+import re
+
+import cmudict
+
+from .config import CONFIG
+
+VOWELS = {"AA", "AE", "AH", "AO", "AW", "AY", "EH", "ER", "EY", "IH", "IY", "OW", "OY", "UH", "UW"}
+WEAK = {"AH", "IH", "UH"}  # vowels that collapse to schwa when unstressed
+LAX = {"AH", "IH", "UH", "EH", "AE"}
+
+CMU = cmudict.dict()
+
+# Connected-speech forms that CMUdict lacks. Each answer word gets these as well as
+# its dictionary pronunciations, so "and" may be heard as "n" and "of" as "uh".
+REDUCED = {
+    "and": [["AH0", "N", "D"], ["AH0", "N"], ["N"]],
+    "the": [["DH", "AH0"], ["DH", "IY0"]],
+    "a": [["AH0"]], "an": [["AH0", "N"]],
+    "to": [["T", "AH0"], ["T", "UW1"]],
+    "of": [["AH0", "V"], ["AH0"]],
+    "for": [["F", "ER0"], ["F", "AO1", "R"]],
+    "you": [["Y", "AH0"], ["Y", "UW1"]],
+    "your": [["Y", "ER0"], ["Y", "AO1", "R"]],
+    "or": [["ER0"], ["AO1", "R"]],
+    "at": [["AH0", "T"]], "from": [["F", "R", "AH0", "M"]],
+    "them": [["DH", "AH0", "M"]], "can": [["K", "AH0", "N"]],
+    "was": [["W", "AH0", "Z"]], "as": [["AH0", "Z"]], "than": [["DH", "AH0", "N"]],
+    "that": [["DH", "AH0", "T"]], "in": [["IH0", "N"], ["AH0", "N"]],
+    "is": [["IH0", "Z"]], "it": [["IH0", "T"]], "on": [["AA1", "N"], ["AO1", "N"]],
+    "with": [["W", "IH1", "TH"], ["W", "IH1", "DH"]],
+    "going": [["G", "OW1", "IH0", "NG"]], "gonna": [["G", "AH1", "N", "AH0"]],
+    "him": [["IH0", "M"], ["HH", "IH1", "M"]], "her": [["ER0"], ["HH", "ER1"]],
+    "his": [["IH0", "Z"], ["HH", "IH1", "Z"]],
+}
+
+# Words CMUdict does not know, so they can appear in answers.
+EXTRA = {
+    "mcdonald's": [["M", "AH0", "K", "D", "AA1", "N", "AH0", "L", "D", "Z"]],
+}
+
+
+def is_vowel(t):
+    return t[:2] in VOWELS
+
+
+def tok(p):
+    base = re.sub(r"\d", "", p)
+    if base in VOWELS:
+        return base + ("0" if p.endswith("0") else "1")
+    return base
+
+
+def norm(phones):
+    """CMUdict pronunciation -> tuple of tokens (stress 0/1, ER -> AH R)."""
+    out = []
+    for p in phones:
+        t = tok(p)
+        if t.startswith("ER"):
+            out += ["AH" + t[2], "R"]
+        else:
+            out.append(t)
+    return tuple(out)
+
+
+def clean(word):
+    return word.lower().strip(".,!?;:\"()")
+
+
+def pronunciations(word, reduced=True):
+    """All pronunciations of a word, reduced connected-speech forms first."""
+    w = clean(word)
+    out = []
+    srcs = (REDUCED.get(w, []) if reduced else []) + EXTRA.get(w, []) + CMU.get(w, [])
+    for p in srcs:
+        n = norm(p)
+        if n not in out:
+            out.append(n)
+    return out
+
+
+def syllables(phones):
+    return sum(1 for t in phones if is_vowel(t))
+
+
+# ------------------------------------------------------------ similarity
+def _table():
+    t = {}
+    for key, c in CONFIG["similarity"].items():
+        a, b = key.split("~")
+        t[(a, b)] = t[(b, a)] = c
+    return t
+
+
+SIM = _table()
+W = CONFIG["weights"]
+
+
+@functools.lru_cache(maxsize=None)
+def sub(a, b):
+    """Cost of puzzle phone `a` being heard where the answer has phone `b`."""
+    if a == b:
+        return 0.0
+    va, vb = is_vowel(a), is_vowel(b)
+    if va != vb:
+        return W["vowel_consonant"]
+    if not va:
+        return SIM.get((a, b), W["consonant_default"])
+    ba, bb = a[:2], b[:2]
+    sa, sb = a[2] == "1", b[2] == "1"
+    if ba == bb:
+        # same vowel, stress differs. Losing the answer's stress hurts more.
+        return W["stress_lost"] if sb and not sa else W["stress_added"]
+    if not sa and not sb and ba in WEAK and bb in WEAK:
+        return W["schwa_schwa"]
+    base = SIM.get((ba, bb), W["vowel_default"])
+    # An unstressed schwa can be heard as a short lax vowel, but not as a full
+    # tense vowel or diphthong ("I", "O" do not stand in for "a").
+    if (not sa or not sb) and (ba in WEAK or bb in WEAK) and ba in LAX and bb in LAX:
+        base = min(base, W["schwa_vowel"])
+    elif (not sb) and bb in WEAK:
+        base = min(base, W["schwa_tense"])
+    if sb and not sa:
+        base += W["stress_lost"]
+    return base
+
+
+def dele(b):
+    """Cost of an answer phone that the puzzle leaves out."""
+    if is_vowel(b):
+        return W["drop_schwa"] if b[2] == "0" and b[:2] in WEAK else W["drop_vowel"]
+    return CONFIG["drop_consonant"].get(b, W["drop_consonant"])
+
+
+def ins(a):
+    """Cost of an extra phone that the puzzle adds."""
+    if is_vowel(a):
+        return W["add_schwa"] if a[2] == "0" and a[:2] in WEAK else W["add_vowel"]
+    return CONFIG["add_consonant"].get(a, W["add_consonant"])
+
+
+def align(P, T):
+    """Weighted edit-distance alignment of puzzle phones P to answer phones T.
+
+    Returns (cost, pairs) where pairs is a list of (p_index|None, t_index|None, cost).
+    """
+    n, m = len(P), len(T)
+    INF = float("inf")
+    D = [[INF] * (m + 1) for _ in range(n + 1)]
+    B = [[None] * (m + 1) for _ in range(n + 1)]
+    D[0][0] = 0.0
+    for i in range(n + 1):
+        for j in range(m + 1):
+            d = D[i][j]
+            if d == INF:
+                continue
+            if i < n and j < m:
+                c = d + sub(P[i], T[j])
+                if c < D[i + 1][j + 1]:
+                    D[i + 1][j + 1], B[i + 1][j + 1] = c, (i, j, "s")
+            if i < n:
+                c = d + ins(P[i])
+                if c < D[i + 1][j]:
+                    D[i + 1][j], B[i + 1][j] = c, (i, j, "i")
+            if j < m:
+                c = d + dele(T[j])
+                if c < D[i][j + 1]:
+                    D[i][j + 1], B[i][j + 1] = c, (i, j, "d")
+    pairs, i, j = [], n, m
+    while (i, j) != (0, 0):
+        pi, pj, op = B[i][j]
+        if op == "s":
+            pairs.append((pi, pj, round(sub(P[pi], T[pj]), 3)))
+        elif op == "i":
+            pairs.append((pi, None, round(ins(P[pi]), 3)))
+        else:
+            pairs.append((None, pj, round(dele(T[pj]), 3)))
+        i, j = pi, pj
+    pairs.reverse()
+    return D[n][m], pairs

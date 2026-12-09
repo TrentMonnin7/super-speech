@@ -1,0 +1,1990 @@
+{
+ "_note": "familiarity is an editorial 1-5 estimate of how quickly an average English speaker recognises the answer; refine it from playtesting.",
+ "phrases": [
+  {
+   "answer": "An arm and a leg",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Piece of cake",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Better late than never",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "No pain no gain",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Once upon a time",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Long time no see",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Better safe than sorry",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Break a leg",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hit the road",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Time flies",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cold feet",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Under the weather",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Spill the beans",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Let the cat out of the bag",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cost an arm and a leg",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Easy come easy go",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Back to square one",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Call it a day",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cut to the chase",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Down to earth",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Out of the blue",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Over the moon",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Raining cats and dogs",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Up in the air",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Wild goose chase",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Beat around the bush",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bite the bullet",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hit the nail on the head",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "In a nutshell",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Keep an eye on it",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Make a long story short",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "On the same page",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Once in a blue moon",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "The best of both worlds",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Under my thumb",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Off the top of my head",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Pull my leg",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "See you later alligator",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "In a while crocodile",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "No way",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Not a chance",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Oh my goodness",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Give me a break",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mind your own business",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "What a nightmare",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "I told you so",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Never mind",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "You never know",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Fair enough",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Good night",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Good morning",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "How are you",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Nice to meet you",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Thank you very much",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "I beg your pardon",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Excuse me",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Not in a million years",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Without a doubt",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Over my dead body",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Just kidding",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mind over matter",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Head over heels",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Out of order",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Odds and ends",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Peace and quiet",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Safe and sound",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sick and tired",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rock and roll",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Salt and pepper",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cats and dogs",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ladies and gentlemen",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pins and needles",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Front and center",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Twenty questions",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "A blessing in disguise",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "The tip of the iceberg",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Burn the midnight oil",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Jump on the bandwagon",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Miss the boat",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "On thin ice",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Sit tight",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Go the extra mile",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "A dime a dozen",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Barking up the wrong tree",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Every cloud has a silver lining",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Steal the show",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Back to the drawing board",
+   "category": "Expression",
+   "familiarity": 4
+  },
+  {
+   "answer": "Actions speak louder than words",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "An apple a day keeps the doctor away",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Practice makes perfect",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Two heads are better than one",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Honesty is the best policy",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Time is money",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Look before you leap",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Home sweet home",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Laughter is the best medicine",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Knowledge is power",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Silence is golden",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Seeing is believing",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "The early bird catches the worm",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rome was not built in a day",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Beauty is in the eye of the beholder",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Curiosity killed the cat",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Great minds think alike",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Haste makes waste",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Money does not grow on trees",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "All good things must come to an end",
+   "category": "Proverb",
+   "familiarity": 5
+  },
+  {
+   "answer": "Birds of a feather flock together",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "The pen is mightier than the sword",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "When in Rome",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "You can't judge a book by its cover",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "A penny saved is a penny earned",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "Absence makes the heart grow fonder",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "Where there is a will there is a way",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "Slow and steady wins the race",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "Strike while the iron is hot",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "Too many cooks spoil the broth",
+   "category": "Proverb",
+   "familiarity": 4
+  },
+  {
+   "answer": "Take out the trash",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Do the dishes",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Make your bed",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Brush your teeth",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Wash your hands",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Clean your room",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Turn off the lights",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Shut the door",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dinner is ready",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Time for bed",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Remote control",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Laundry basket",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kitchen sink",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Living room",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Front door",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Garage door",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Vacuum cleaner",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Washing machine",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Coffee table",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Alarm clock",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Light bulb",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Toothbrush",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Refrigerator",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Microwave oven",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Picture frame",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Welcome mat",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Teddy bear",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Paper towel",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rocking chair",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ceiling fan",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Peanut butter",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Peanut butter and jelly",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ice cream sandwich",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Spaghetti and meatballs",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Macaroni and cheese",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chocolate chip cookie",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Apple pie",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "French fries",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hot dog",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pizza party",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chicken nuggets",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Grilled cheese sandwich",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Orange juice",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Scrambled eggs",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pancakes and syrup",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Corn on the cob",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mashed potatoes",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Popcorn",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cotton candy",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Banana split",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Birthday cake",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Strawberry shortcake",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chicken noodle soup",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Fish and chips",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bacon and eggs",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Milk and cookies",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hot chocolate",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lemonade",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Root beer float",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bubble gum",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Potato chips",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Caesar salad",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Meat loaf",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pot roast",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tuna fish",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hamburger",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cheeseburger",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pumpkin pie",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cinnamon roll",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jelly beans",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Candy cane",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Peppermint",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Watermelon",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pineapple",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Coconut",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chicken pot pie",
+   "category": "Food",
+   "familiarity": 4
+  },
+  {
+   "answer": "Sweet and sour",
+   "category": "Food",
+   "familiarity": 4
+  },
+  {
+   "answer": "Upside down cake",
+   "category": "Food",
+   "familiarity": 4
+  },
+  {
+   "answer": "Apple cider",
+   "category": "Food",
+   "familiarity": 4
+  },
+  {
+   "answer": "Iced tea",
+   "category": "Food",
+   "familiarity": 4
+  },
+  {
+   "answer": "Abraham Lincoln",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "George Washington",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Albert Einstein",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Benjamin Franklin",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Martin Luther King",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Elvis Presley",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Michael Jackson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Taylor Swift",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Oprah Winfrey",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "William Shakespeare",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Thomas Edison",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Christopher Columbus",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Santa Claus",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Leonardo da Vinci",
+   "category": "Person",
+   "familiarity": 4
+  },
+  {
+   "answer": "Marilyn Monroe",
+   "category": "Person",
+   "familiarity": 4
+  },
+  {
+   "answer": "Neil Armstrong",
+   "category": "Person",
+   "familiarity": 4
+  },
+  {
+   "answer": "Isaac Newton",
+   "category": "Person",
+   "familiarity": 4
+  },
+  {
+   "answer": "Napoleon",
+   "category": "Person",
+   "familiarity": 4
+  },
+  {
+   "answer": "Cleopatra",
+   "category": "Person",
+   "familiarity": 4
+  },
+  {
+   "answer": "Mona Lisa",
+   "category": "Person",
+   "familiarity": 4
+  },
+  {
+   "answer": "New York City",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Los Angeles",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Las Vegas",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "San Francisco",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "The White House",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Grand Canyon",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Niagara Falls",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Statue of Liberty",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Eiffel Tower",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "The North Pole",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mount Everest",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Great Wall of China",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hollywood",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Disney World",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "New Orleans",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Washington",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Australia",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Antarctica",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mexico City",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hawaii",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Alaska",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Texas",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Florida",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Canada",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "London Bridge",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Times Square",
+   "category": "Place",
+   "familiarity": 4
+  },
+  {
+   "answer": "Central Park",
+   "category": "Place",
+   "familiarity": 4
+  },
+  {
+   "answer": "The Pacific Ocean",
+   "category": "Place",
+   "familiarity": 4
+  },
+  {
+   "answer": "Mount Rushmore",
+   "category": "Place",
+   "familiarity": 4
+  },
+  {
+   "answer": "The Amazon",
+   "category": "Place",
+   "familiarity": 4
+  },
+  {
+   "answer": "Star Wars",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Lion King",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Toy Story",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jurassic Park",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Back to the Future",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Wizard of Oz",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Finding Nemo",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Beauty and the Beast",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Home Alone",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Little Mermaid",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Frozen",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Titanic",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ghostbusters",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Incredibles",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mary Poppins",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "Forrest Gump",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "Jaws",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "Gone with the Wind",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "The Sound of Music",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "Indiana Jones",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "Snow White",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "Cinderella",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "Sleeping Beauty",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "Peter Pan",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "The Wizard",
+   "category": "Movie",
+   "familiarity": 4
+  },
+  {
+   "answer": "Sesame Street",
+   "category": "Television",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Simpsons",
+   "category": "Television",
+   "familiarity": 5
+  },
+  {
+   "answer": "Wheel of Fortune",
+   "category": "Television",
+   "familiarity": 5
+  },
+  {
+   "answer": "Game of Thrones",
+   "category": "Television",
+   "familiarity": 5
+  },
+  {
+   "answer": "Friends",
+   "category": "Television",
+   "familiarity": 5
+  },
+  {
+   "answer": "SpongeBob SquarePants",
+   "category": "Television",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Price Is Right",
+   "category": "Television",
+   "familiarity": 4
+  },
+  {
+   "answer": "Saturday Night Live",
+   "category": "Television",
+   "familiarity": 4
+  },
+  {
+   "answer": "Family Feud",
+   "category": "Television",
+   "familiarity": 4
+  },
+  {
+   "answer": "Scooby Doo",
+   "category": "Television",
+   "familiarity": 4
+  },
+  {
+   "answer": "The Office",
+   "category": "Television",
+   "familiarity": 4
+  },
+  {
+   "answer": "Stranger Things",
+   "category": "Television",
+   "familiarity": 4
+  },
+  {
+   "answer": "Breaking Bad",
+   "category": "Television",
+   "familiarity": 4
+  },
+  {
+   "answer": "Happy Birthday",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jingle Bells",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Twinkle Twinkle Little Star",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Row row row your boat",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Old MacDonald had a farm",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Star Spangled Banner",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Take me out to the ball game",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mary had a little lamb",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rudolph the red nosed reindeer",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Silent night",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Amazing grace",
+   "category": "Song",
+   "familiarity": 4
+  },
+  {
+   "answer": "Yankee Doodle",
+   "category": "Song",
+   "familiarity": 4
+  },
+  {
+   "answer": "Frosty the snowman",
+   "category": "Song",
+   "familiarity": 4
+  },
+  {
+   "answer": "Let it go",
+   "category": "Song",
+   "familiarity": 4
+  },
+  {
+   "answer": "Somewhere over the rainbow",
+   "category": "Song",
+   "familiarity": 4
+  },
+  {
+   "answer": "You are my sunshine",
+   "category": "Song",
+   "familiarity": 4
+  },
+  {
+   "answer": "The itsy bitsy spider",
+   "category": "Song",
+   "familiarity": 4
+  },
+  {
+   "answer": "Trick or treat",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Happy New Year",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Merry Christmas",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "April Fools",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Thanksgiving dinner",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Valentine's Day",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Fourth of July",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rock paper scissors",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hide and seek",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tic tac toe",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Simon says",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Musical chairs",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Video games",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Social media",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Selfie stick",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Peek a boo",
+   "category": "Culture",
+   "familiarity": 4
+  },
+  {
+   "answer": "Hopscotch",
+   "category": "Culture",
+   "familiarity": 4
+  },
+  {
+   "answer": "Duck duck goose",
+   "category": "Culture",
+   "familiarity": 4
+  },
+  {
+   "answer": "Red light green light",
+   "category": "Culture",
+   "familiarity": 4
+  },
+  {
+   "answer": "Tug of war",
+   "category": "Culture",
+   "familiarity": 4
+  },
+  {
+   "answer": "Police officer",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Firefighter",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Astronaut",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Doctor",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Teacher",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mail carrier",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Veterinarian",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lifeguard",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bus driver",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Baker",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Plumber",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dentist",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lawyer",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Magician",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pilot",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Detective",
+   "category": "Occupation",
+   "familiarity": 4
+  },
+  {
+   "answer": "Librarian",
+   "category": "Occupation",
+   "familiarity": 4
+  },
+  {
+   "answer": "Scientist",
+   "category": "Occupation",
+   "familiarity": 4
+  },
+  {
+   "answer": "Zookeeper",
+   "category": "Occupation",
+   "familiarity": 4
+  },
+  {
+   "answer": "Construction worker",
+   "category": "Occupation",
+   "familiarity": 4
+  },
+  {
+   "answer": "Umbrella",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sunglasses",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Backpack",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cell phone",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Wristwatch",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Paper clip",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rubber band",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pencil sharpener",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Flashlight",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Skateboard",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bicycle",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Basketball",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Soccer ball",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Baseball bat",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hula hoop",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jump rope",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Fire truck",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ice skates",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Roller coaster",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hot air balloon",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Telescope",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Calculator",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Keyboard",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Computer mouse",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Traffic light",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Stop sign",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Shopping cart",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Treasure chest",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Magnifying glass",
+   "category": "Object",
+   "familiarity": 4
+  },
+  {
+   "answer": "Kaleidoscope",
+   "category": "Object",
+   "familiarity": 4
+  },
+  {
+   "answer": "With great power",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Up up and away",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Faster than a speeding bullet",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "To the rescue",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Save the day",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Saving the world",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Secret identity",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Super strength",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Superhero",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sidekick",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Supervillain",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Invisible man",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Defender of the city",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Justice league",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Lightning bolt",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Mild mannered reporter",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Evil genius",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Secret hideout",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Utility belt",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Laser vision",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Force field",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Mind reader",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Time travel",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Archenemy",
+   "category": "Superhero",
+   "familiarity": 4
+  },
+  {
+   "answer": "Doomsday clock",
+   "category": "Superhero",
+   "familiarity": 4
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Super Speech Puzzle Review</title>
+<meta name="claude:search" content="A review desk for generated Super Speech phonetic puzzles. Each card shows a puzzle phrase in comic lettering with a play-aloud button, a hidden answer to reveal, its quality scores and phonetic diagnostics. The reviewer approves, rejects with reasons, edits, swaps in an alternative or changes the difficulty, filters the batch and exports the results as JSON or CSV.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working editor's desk for a comic-book party game: brisk, legible, a little loud.
+   IDEA: a comic letterer's proof sheet: each puzzle a panel to stamp APPROVED or REJECTED.
+   PICTURE: the puzzle cards themselves, big Bangers lettering on paper panels with ink borders.
+   COLOUR and TYPE: the game's paper cream, ink black, hero red and blue, gold for exceptional; Bangers + Comic Neue.
+   LAYOUT: slim masthead with tallies, a filter strip, then a one-to-three column grid of panels. */
+:root{color-scheme:light dark;--bg:light-dark(#f3e6c6,#151318);--paper:light-dark(#fffaf0,#221f28);--ink:light-dark(#19171f,#f4ecdc);--soft:light-dark(#5d5566,#b8aec4);--line:light-dark(#19171f,#4a4454);--red:#d7262e;--blue:light-dark(#1f5fbf,#5b93ea);--gold:#f6c026;--green:light-dark(#1d7a46,#4cc27f);--amber:light-dark(#a35d00,#f0a640);--track:light-dark(#eadcbc,#35303d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:700 16px/1.5 "Comic Neue",system-ui,sans-serif;overflow-x:clip}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;padding:0 14px;border:2.5px solid var(--line);border-radius:10px;background:var(--paper)}
+button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+select,input[type=search]{min-height:44px;padding:0 10px;border:2.5px solid var(--line);border-radius:10px;background:var(--paper);font-size:16px}
+header{background:var(--red);color:#fff;padding:18px max(4vw,16px) 16px;border-bottom:4px solid #19171f}
+h1{font:400 clamp(32px,5vw,48px)/1.05 Bangers,sans-serif;letter-spacing:.02em;margin:0;text-shadow:3px 3px 0 #19171f}
+.sub{margin:4px 0 0;font-weight:400;max-width:70ch}
+.tally{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tally span{background:#19171f;color:#fff;border-radius:999px;padding:4px 12px;white-space:nowrap}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:end;padding:14px max(4vw,16px);border-bottom:2.5px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:2}
+.bar label{display:grid;gap:2px;font-size:13px;color:var(--soft)}
+.bar .grow{flex:1 1 180px}.bar input[type=search]{width:100%}
+.acts{display:flex;flex-wrap:wrap;gap:8px;padding:12px max(4vw,16px);align-items:center}
+.save{font-size:13px;color:var(--soft);margin-inline-start:auto}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px;padding:6px max(4vw,16px) 48px}
+.card{background:var(--paper);border:3px solid var(--line);border-radius:14px;box-shadow:5px 5px 0 var(--line);padding:16px;display:grid;gap:12px;align-content:start;position:relative}
+.card[data-s=approved]{box-shadow:5px 5px 0 var(--green)}.card[data-s=rejected]{box-shadow:5px 5px 0 var(--red);opacity:.85}.card[data-s=needs_revision]{box-shadow:5px 5px 0 var(--amber)}
+.top{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--soft)}
+.pz{display:flex;gap:10px;align-items:center}
+.pz h2{font:400 clamp(28px,4vw,36px)/1.05 Bangers,sans-serif;letter-spacing:.03em;margin:0;flex:1;overflow-wrap:anywhere}
+.say{flex:none;width:48px;height:48px;padding:0;border-radius:50%;background:var(--gold);color:#19171f;font-size:20px}
+.say[aria-pressed=true]{background:var(--blue);color:#fff}
+.ans{display:flex;gap:10px;align-items:center;min-height:44px}
+.ans b{font-size:20px}
+.q{font:400 30px/1 Bangers,sans-serif;color:var(--ink)}.q.hi{color:var(--red)}
+.meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pill{border:2px solid var(--line);border-radius:999px;padding:2px 10px;font-size:13px;white-space:nowrap}
+.pill.st-approved{background:var(--green);color:#fff;border-color:var(--green)}.pill.st-rejected{background:var(--red);color:#fff;border-color:var(--red)}.pill.st-needs_revision{background:var(--amber);color:#fff;border-color:var(--amber)}
+.rows{display:grid;gap:5px;font-size:13px}
+.row{display:grid;grid-template-columns:9.5em 1fr 4.2em;gap:8px;align-items:center}
+.row i{height:10px;border-radius:5px;background:var(--track);overflow:hidden;display:block}
+.row i em{display:block;height:100%;background:var(--blue)}.row i em.lo{background:var(--red)}
+.row span:last-child{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.btns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.btns button[data-a=approved]{border-color:var(--green)}.btns button[data-a=rejected]{border-color:var(--red)}.btns button[data-a=needs_revision]{border-color:var(--amber)}
+.btns button.on[data-a=approved]{background:var(--green);color:#fff}.btns button.on[data-a=rejected]{background:var(--red);color:#fff}.btns button.on[data-a=needs_revision]{background:var(--amber);color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{min-height:36px;font-size:14px;border-width:2px;border-radius:999px;padding:0 12px}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+textarea{width:100%;min-height:60px;border:2px solid var(--line);border-radius:10px;background:var(--bg);padding:8px;font-size:16px;font-weight:400}
+.ed{display:flex;gap:8px}.ed input{flex:1;min-height:44px;border:2.5px solid var(--line);border-radius:10px;padding:0 10px;font-size:16px;background:var(--bg)}
+.warn{font-size:14px;color:var(--amber);font-weight:700}
+code{font:13px/1.4 ui-monospace,Menlo,Consolas,monospace;overflow-wrap:anywhere;font-weight:400}
+details{border-top:2px dashed var(--line);padding-top:8px}
+summary{cursor:pointer;min-height:32px;display:flex;align-items:center}
+.alt{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;padding:6px 0;border-bottom:1px solid var(--track)}
+.alt b{font-family:Bangers,sans-serif;font-weight:400;font-size:20px;letter-spacing:.03em}
+.alt small{display:block;color:var(--soft);font-weight:400}
+.alt button{min-height:36px;font-size:14px}
+dl{display:grid;grid-template-columns:8em 1fr;gap:4px 10px;margin:0;font-size:13px}dt{color:var(--soft)}dd{margin:0}
+.empty{grid-column:1/-1;text-align:center;padding:48px 16px;font-size:18px}
+dialog{border:3px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);width:min(680px,94vw)}
+dialog textarea{min-height:40vh;font:13px ui-monospace,monospace}
+@media(max-width:600px){.bar{position:static}.bar label:not(.grow){flex:1 1 40%}.bar select{width:100%}.btns{grid-template-columns:1fr 1fr 1fr}.row{grid-template-columns:7.5em 1fr 3.8em}.save{margin-inline-start:0;width:100%}}
+@media(prefers-reduced-motion:no-preference){.card{transition:box-shadow .2s}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Super Speech puzzle review</h1>
+  <p class="sub">Generated candidates waiting for a human verdict. Nothing here reaches the game deck until it is approved and exported.</p>
+  <div class="tally" id="tally"><span>Loading batch…</span></div>
+</header>
+<div class="bar" role="search">
+  <label class="grow">Search<input type="search" id="fq" placeholder="Puzzle or answer"></label>
+  <label>Category<select id="fc"><option value="">All</option></select></label>
+  <label>Difficulty<select id="fd"><option value="">All</option><option>Easy</option><option>Medium</option><option>Hard</option><option>Expert</option></select></label>
+  <label>Status<select id="fs"><option value="">All</option><option value="pending_review">Pending review</option><option value="approved">Approved</option><option value="needs_revision">Needs revision</option><option value="rejected">Rejected</option></select></label>
+  <label>Sort<select id="fo"><option value="score">Quality score</option><option value="id">ID</option><option value="cat">Category</option></select></label>
+</div>
+<div class="acts">
+  <button id="xj">Export JSON</button><button id="xc">Export CSV</button>
+  <button id="cj">Copy JSON</button><button id="cc">Copy CSV</button>
+  <label><button type="button" id="lb">Load another batch</button><input type="file" id="lf" accept=".json,application/json" hidden></label>
+  <span class="save" id="save">Reviews are saved in this browser.</span>
+</div>
+<main id="list" aria-live="polite"></main>
+<dialog id="dlg"><p id="dlgT"><b>Copy this text</b></p><textarea id="dlgX" readonly></textarea><p><button id="dlgC">Close</button></p></dialog>
+<script>
+{
+const REASONS=["Too easy","Poor phonetic match","Too visually obvious","Unnatural pronunciation","Unfamiliar answer","Weak word segmentation","Duplicate answer"];
+const SC=[["phoneticAccuracy","Phonetic accuracy",40],["wordBoundaryDisruption","Boundary disruption",25],["visualDeception","Visual deception",20],["answerFamiliarity","Answer familiarity",10],["naturalPuzzleWords","Natural words",5]];
+const LS="ss-review-v1";
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const keyOf=a=>String(a).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||"x";
+let items=[],batchName="batch.json",rev={},shown=new Set(),editing=new Set(),db=null,col=null,tts=null,speaking=null,dls=null;
+try{rev=JSON.parse(localStorage.getItem(LS)||"{}")||{}}catch(e){rev={}}
+const keep=()=>{try{localStorage.setItem(LS,JSON.stringify(rev))}catch(e){}};
+const chain={};
+function save(k){
+  rev[k].at=new Date().toISOString();keep();
+  if(col){const data=JSON.parse(JSON.stringify(rev[k]));chain[k]=(chain[k]||Promise.resolve()).then(()=>col.doc(k).set(data)).catch(()=>{$("#save").textContent="Could not save to the artifact; kept in this browser."})}
+}
+const R=it=>rev[keyOf(it.answer)]||null;
+function view(it){const r=R(it)||{};return{puzzle:r.puzzle||it.puzzle,difficulty:r.difficulty||it.difficulty,status:r.status||it.status,scores:r.scores||it.scores,qualityScore:r.qualityScore??it.qualityScore,reasons:r.reasons||[],note:r.note||"",edited:!!r.edited,alt:!!r.alt}}
+const SN={pending_review:"Pending review",approved:"Approved",rejected:"Rejected",needs_revision:"Needs revision"};
+
+function tally(){
+  const c={pending_review:0,approved:0,needs_revision:0,rejected:0};
+  for(const it of items)c[view(it).status]=(c[view(it).status]||0)+1;
+  $("#tally").innerHTML=`<span>${items.length} candidates</span>`+Object.entries(c).map(([k,n])=>`<span>${n} ${esc(SN[k]||k).toLowerCase()}</span>`).join("");
+}
+function bars(s){return SC.map(([k,l,m])=>{const v=+(s?.[k]??0),p=Math.max(0,Math.min(100,v/m*100));return`<div class="row"><span>${l}</span><i><em class="${k==="phoneticAccuracy"&&v<35?"lo":""}" style="width:${p.toFixed(1)}%"></em></i><span>${v.toFixed(1)} / ${m}</span></div>`}).join("")}
+function card(it){
+  const v=view(it),k=keyOf(it.answer),d=it.diagnostics||{},open=shown.has(k);
+  const alts=(it.alternatives||[]).slice().sort((a,b)=>(a.status==="rejected")-(b.status==="rejected")||b.qualityScore-a.qualityScore);
+  const cli=`python3 -m superspeech_gen score "${v.puzzle}" "${it.answer}"`;
+  return`<article class="card" data-k="${esc(k)}" data-s="${esc(v.status)}">
+<div class="top"><span>${esc(it.id)} · ${esc(it.category)}</span><span>${esc(it.puzzleWordCount)} → ${esc(it.answerWordCount)} words</span></div>
+<div class="pz"><h2>${esc(v.puzzle)}</h2><button class="say" data-a="say" aria-label="Say the puzzle aloud" aria-pressed="${speaking===k}">▶</button></div>
+${editing.has(k)?`<div class="ed"><input data-f="edit" value="${esc(v.puzzle)}" aria-label="Edit puzzle"><button data-a="editok">Save</button></div>`:""}
+${v.edited?`<div class="warn">Edited by hand: scores below are from before the edit. Rescore with<br><code>${esc(cli)}</code></div>`:""}
+<div class="ans">${open?`<span>Answer:</span><b>${esc(it.answer)}</b>`:""}<button data-a="reveal">${open?"Hide answer":"Reveal answer"}</button></div>
+<div class="meta"><span class="q ${v.qualityScore>=90?"hi":""}">${(+v.qualityScore).toFixed(1)}</span>
+<span class="pill st-${esc(v.status)}">${esc(SN[v.status]||v.status)}</span>
+<label>Difficulty <select data-f="diff">${["Easy","Medium","Hard","Expert"].map(x=>`<option${x===v.difficulty?" selected":""}>${x}</option>`).join("")}</select></label></div>
+<div class="rows">${bars(v.scores)}</div>
+<div class="btns"><button data-a="approved" class="${v.status==="approved"?"on":""}">Approve</button><button data-a="needs_revision" class="${v.status==="needs_revision"?"on":""}">Revise</button><button data-a="rejected" class="${v.status==="rejected"?"on":""}">Reject</button></div>
+${v.status==="rejected"||v.status==="needs_revision"?`<div class="chips" role="group" aria-label="Reasons">${REASONS.map(r=>`<button data-a="reason" data-r="${esc(r)}" aria-pressed="${v.reasons.includes(r)}">${esc(r)}</button>`).join("")}</div>`:""}
+<textarea data-f="note" placeholder="Notes for the next generation run" aria-label="Review note">${esc(v.note)}</textarea>
+<div class="meta"><button data-a="edit">Edit puzzle</button>${(R(it)&&(R(it).puzzle||R(it).edited))?`<button data-a="reset">Back to original</button>`:""}</div>
+<details><summary>Alternatives (${alts.filter(a=>a.status!=="rejected").length} passing of ${alts.length})</summary>
+${alts.map((a,i)=>`<div class="alt"><div><b>${esc(a.puzzle)}</b><small>${(+a.qualityScore).toFixed(1)} · ${esc(a.difficulty)} · ${esc(a.status==="rejected"?a.verdict:SN[a.status]||a.status)}</small></div>${a.status==="rejected"?"":`<button data-a="use" data-i="${(it.alternatives||[]).indexOf(a)}">Use</button>`}</div>`).join("")||"<p>No stored alternatives.</p>"}
+<p>For a fresh set, run <code>${esc(`python3 -m superspeech_gen alternatives "${it.answer}" -n 20`)}</code></p></details>
+<details><summary>Diagnostics</summary><dl>
+<dt>Verdict</dt><dd>${esc(d.verdict)}</dd>
+<dt>Answer sounds</dt><dd><code>${esc(d.answerPhonemes)}</code></dd>
+<dt>Puzzle sounds</dt><dd><code>${esc(d.puzzlePhonemes)}</code></dd>
+<dt>Alignment</dt><dd><code>${esc(d.alignment)}</code></dd>
+<dt>Edit distance</dt><dd>${esc(d.editDistance)}</dd>
+<dt>Boundaries</dt><dd>answer ${esc(JSON.stringify(d.answerBoundaries))}, puzzle ${esc(JSON.stringify(d.puzzleBoundaries))}</dd>
+<dt>Resegmenting</dt><dd>${esc(d.merged)} merged, ${esc(d.split)} split, ${esc(d.shifted)} sounds shifted</dd>
+<dt>Stress mismatch</dt><dd>${esc(d.stressMismatch)}</dd>
+<dt>Spelled out</dt><dd>${Math.round((d.spellingCoverage||0)*100)}% of answer letters</dd>
+<dt>Difficulty index</dt><dd>${esc(d.difficultyIndex)}</dd>
+<dt>Flags</dt><dd>${esc((d.reasons||[]).join("; ")||"none")}</dd></dl></details>
+</article>`}
+function render(){
+  const q=$("#fq").value.trim().toLowerCase(),c=$("#fc").value,df=$("#fd").value,st=$("#fs").value,o=$("#fo").value;
+  let L=items.filter(it=>{const v=view(it);return(!c||it.category===c)&&(!df||v.difficulty===df)&&(!st||v.status===st)&&(!q||(v.puzzle+" "+it.answer).toLowerCase().includes(q))});
+  L.sort(o==="id"?(a,b)=>a.id.localeCompare(b.id):o==="cat"?(a,b)=>a.category.localeCompare(b.category)||a.id.localeCompare(b.id):(a,b)=>view(b).qualityScore-view(a).qualityScore);
+  $("#list").innerHTML=L.map(card).join("")||`<p class="empty">${items.length?"No puzzles match these filters.":"No batch loaded yet."}</p>`;
+  tally();
+}
+function setBatch(data,name){
+  const arr=Array.isArray(data)?data:data?.puzzles;
+  if(!Array.isArray(arr))throw new Error("This file has no puzzles list.");
+  items=arr.filter(x=>x&&x.answer&&x.puzzle);batchName=name;
+  const cats=[...new Set(items.map(x=>x.category))].sort();
+  $("#fc").innerHTML=`<option value="">All</option>`+cats.map(x=>`<option>${esc(x)}</option>`).join("");
+  render();
+}
+const touch=k=>(rev[k]=rev[k]||{});
+$("#list").addEventListener("click",async e=>{
+  const b=e.target.closest("button[data-a]");if(!b)return;
+  const el=b.closest(".card"),k=el.dataset.k,it=items.find(x=>keyOf(x.answer)===k),a=b.dataset.a;if(!it)return;
+  if(a==="reveal"){shown.has(k)?shown.delete(k):shown.add(k);return render()}
+  if(a==="say")return say(k,view(it).puzzle);
+  if(a==="edit"){editing.has(k)?editing.delete(k):editing.add(k);render();el.isConnected||document.querySelector(`[data-k="${k}"] input[data-f=edit]`)?.focus();return}
+  if(a==="editok"){const val=el.querySelector("input[data-f=edit]").value.trim().toUpperCase().replace(/\s+/g," ");if(val&&val!==view(it).puzzle){const r=touch(k);r.puzzle=val;r.edited=true;if(r.status==="approved")r.status="needs_revision";save(k)}editing.delete(k);return render()}
+  if(a==="reset"){const r=touch(k);delete r.puzzle;delete r.edited;delete r.scores;delete r.qualityScore;delete r.alt;delete r.difficulty;save(k);return render()}
+  if(a==="use"){const alt=it.alternatives[+b.dataset.i];const r=touch(k);r.puzzle=alt.puzzle;r.scores=alt.scores;r.qualityScore=alt.qualityScore;r.difficulty=alt.difficulty;r.alt=true;r.edited=false;save(k);return render()}
+  if(a==="reason"){const r=touch(k);r.reasons=r.reasons||[];const i=r.reasons.indexOf(b.dataset.r);i<0?r.reasons.push(b.dataset.r):r.reasons.splice(i,1);save(k);return render()}
+  if(SN[a]){const r=touch(k);r.status=r.status===a?"pending_review":a;if(r.status==="approved")r.reasons=[];save(k);return render()}
+});
+$("#list").addEventListener("change",e=>{
+  const el=e.target.closest(".card");if(!el)return;const k=el.dataset.k;
+  if(e.target.dataset.f==="diff"){touch(k).difficulty=e.target.value;save(k);render()}
+  if(e.target.dataset.f==="note"){touch(k).note=e.target.value;save(k)}
+});
+$("#list").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.dataset.f==="edit")e.target.closest(".card").querySelector("[data-a=editok]").click()});
+for(const id of["#fq","#fc","#fd","#fs","#fo"])$(id).addEventListener("input",render);
+
+async function say(k,text){
+  const words=text.toLowerCase();
+  if(speaking===k){speaking=null;try{tts?tts.stop():speechSynthesis.cancel()}catch(e){}return render()}
+  speaking=k;render();
+  const done=()=>{if(speaking===k){speaking=null;render()}};
+  if(tts){try{await tts.speak(words,{rate:.9,language:"en"})}catch(e){}return done()}
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(words);u.lang="en-US";u.rate=.9;u.onend=u.onerror=done;speechSynthesis.speak(u)}catch(e){done()}
+}
+
+function exportRows(){
+  return items.map(it=>{const v=view(it),r=R(it)||{};return{id:it.id,puzzle:v.puzzle,answer:it.answer,category:it.category,difficulty:v.difficulty,qualityScore:v.qualityScore,scores:v.scores,puzzleWordCount:v.puzzle.split(" ").length,answerWordCount:it.answerWordCount,status:v.status,review:{reasons:v.reasons,note:v.note,editedByHand:v.edited,usedAlternative:v.alt,originalPuzzle:it.puzzle,reviewedAt:r.at||null}}});
+}
+const toJSON=()=>JSON.stringify({source:batchName,exportedAt:new Date().toISOString(),puzzles:exportRows()},null,2);
+function toCSV(){
+  const h=["id","puzzle","answer","category","difficulty","qualityScore",...SC.map(s=>s[0]),"status","reasons","note","editedByHand","originalPuzzle"];
+  const q=v=>{v=String(v??"");return/[",\n]/.test(v)?`"${v.replace(/"/g,'""')}"`:v};
+  return[h.join(","),...exportRows().map(r=>[r.id,r.puzzle,r.answer,r.category,r.difficulty,r.qualityScore,...SC.map(s=>r.scores?.[s[0]]),r.status,r.review.reasons.join("; "),r.review.note,r.review.editedByHand,r.review.originalPuzzle].map(q).join(","))].join("\n");
+}
+async function download(name,text,type){
+  if(dls){try{await dls.save({filename:name,data:text});return}catch(e){if(e&&e.code==="declined")return}}
+  if(window.top===window){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([text],{type}));a.download=name;a.click();return}
+  showCopy(text,"Downloads are not available here. Copy this text instead.");
+}
+function showCopy(text,msg){$("#dlgT").textContent=msg;$("#dlgX").value=text;$("#dlg").showModal();$("#dlgX").select()}
+async function copy(text,b){try{await navigator.clipboard.writeText(text);const t=b.textContent;b.textContent="Copied";setTimeout(()=>b.textContent=t,1500)}catch(e){showCopy(text,"Copy this text.")}}
+const base=()=>batchName.replace(/\.json$/i,"")+"-reviewed";
+$("#xj").onclick=()=>download(base()+".json",toJSON(),"application/json");
+$("#xc").onclick=()=>download(base()+".csv",toCSV(),"text/csv");
+$("#cj").onclick=e=>copy(toJSON(),e.currentTarget);
+$("#cc").onclick=e=>copy(toCSV(),e.currentTarget);
+$("#dlgC").onclick=()=>$("#dlg").close();
+$("#lb").onclick=()=>$("#lf").click();
+$("#lf").onchange=async e=>{const f=e.target.files[0];if(!f)return;try{setBatch(JSON.parse(await f.text()),f.name)}catch(err){$("#list").innerHTML=`<p class="empty">${esc(err.message)}</p>`}};
+
+(async()=>{
+  for(const u of["batch.json","../output/batch-001.json"]){
+    try{const r=await fetch(u);if(r.ok){setBatch(await r.json(),u.split("/").pop());break}}catch(e){}
+  }
+  if(!items.length)render();
+})();
+(async()=>{
+  const c=window.claude;if(!c||!c.use)return;
+  c.use("tts").then(t=>{tts=t}).catch(()=>{});
+  c.use("downloads").then(d=>{dls=d}).catch(()=>{});
+  try{
+    db=await c.use("db");if(!db)return;
+    col=db.collection("reviews");
+    const timer=setTimeout(()=>{$("#save").textContent="Reviews are saved in this browser; the artifact store did not answer."},10000);
+    col.onSnapshot(snap=>{
+      clearTimeout(timer);
+      for(const d of snap.docs){const x=d.data();if(!rev[d.id]||!rev[d.id].at||(x.at||"")>=rev[d.id].at)rev[d.id]={...x}}
+      keep();$("#save").textContent="Reviews are saved to this artifact, so Claude can read them.";
+      if(!editing.size&&!document.activeElement?.matches("textarea"))render();
+    },()=>{clearTimeout(timer);col=null;$("#save").textContent="Reviews are saved in this browser only."});
+  }catch(e){col=null}
+})();
+}
+</script>
+</body>
+</html>
