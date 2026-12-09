@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bubble Trouble</title>
+<meta name="claude:search" content="Bubble Trouble is a pass-and-play superhero party game for one shared phone: two Hero Leagues read scrambled sound-alike phrases aloud, like KNOW EYE DEER for NO IDEA, and race the timer to crack them. It has Classic Missions with Ambush steals and speed bonuses, a Rapid Fire mode, and random Superpower and Silencer encounters, styled as a vintage comic book with halftone dots, speech bubbles and a top-hatted villain. A phrase-guessing word game prototype.">
+<link rel="preload" as="image" href="silencer.jpg">
+<link rel="prefetch" href="silencer-ray.jpg">
+<link rel="prefetch" href="team-red.jpg">
+<link rel="prefetch" href="team-blue.jpg">
+<link rel="prefetch" href="silencer-shh.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a loud party game passed hand to hand
+   IDEA a vintage comic book page; each screen is one panel, each puzzle a speech bubble
+   PICTURE the scrambled phrase in a huge speech bubble under a bold timer bar; villain encounters turn the panel black and purple
+   COLOUR cream newsprint with halftone dots, red / royal blue / golden yellow buttons, ink outlines; Silencer black #19171F and purple #51277D
+   TYPE Bangers lettering + Comic Neue bold captions
+   LAYOUT one portrait column up to 520px: score strip, timer, bubble, thumb buttons pinned low */
+:root{color-scheme:light;--bg:#f3e6c6;--dot:#e6d3a6;--paper:#fffaf0;--k:#19171F;--red:#d7262e;--blue:#1f5fbf;--gold:#f6c026;--pur:#51277D;--crim:#A32D40;--cream:#EDE3CF}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);background-image:radial-gradient(var(--dot) 30%,transparent 32%);background-size:12px 12px;color:var(--k);font:700 17px/1.45 "Comic Neue","Comic Sans MS",system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,.bang{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.03em;line-height:1.05;margin:0}
+#app{max-width:520px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;padding:max(14px,env(safe-area-inset-top)) 16px max(18px,env(safe-area-inset-bottom))}
+.scr{flex:1;display:flex;flex-direction:column;gap:14px}
+.end{margin-top:auto;display:grid;gap:12px;padding-top:8px}
+.panel{background:var(--paper);border:4px solid var(--k);box-shadow:6px 6px 0 var(--k);padding:18px}
+.logo{font-family:Bangers,Impact,sans-serif;font-size:clamp(56px,17vw,84px);line-height:.9;color:var(--red);-webkit-text-stroke:2.5px var(--k);text-shadow:5px 5px 0 var(--k);transform:rotate(-4deg);text-align:center;margin:18px 0 6px}
+.logo span{display:block;color:var(--blue)}
+.tag{text-align:center;font-size:18px;background:var(--gold);border:3px solid var(--k);padding:6px 12px;align-self:center;transform:rotate(1.5deg)}
+h2{font-size:clamp(34px,9vw,44px)}
+h3{font-size:24px}
+p{margin:.4em 0}
+.cap{display:inline-block;align-self:flex-start;background:var(--gold);border:3px solid var(--k);padding:3px 10px;font-size:15px;transform:rotate(-1.5deg)}
+.btn{display:block;width:100%;font:400 26px/1 Bangers,Impact,sans-serif;letter-spacing:.06em;border:4px solid var(--k);box-shadow:5px 5px 0 var(--k);background:var(--paper);color:var(--k);padding:14px 16px;min-height:64px;cursor:pointer;text-align:center;touch-action:manipulation}
+.btn:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--k)}
+.btn:focus-visible,.opt:focus-visible,input:focus-visible,.icon:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+.btn.sm{font-size:21px;min-height:52px;padding:10px}
+.red{background:var(--red);color:#fff}.blue{background:var(--blue);color:#fff}.gold{background:var(--gold)}.ink{background:var(--k);color:var(--cream)}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+label{display:block;font-size:16px;margin:0 0 4px}
+input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px solid var(--k);background:#fff;color:var(--k);min-height:52px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px}
+.opt{font:400 20px/1 Bangers,Impact,sans-serif;letter-spacing:.04em;border:3px solid var(--k);background:#fff;color:var(--k);min-height:52px;padding:6px;cursor:pointer}
+.opt small{display:block;font:700 12px/1.2 "Comic Neue",sans-serif;letter-spacing:0;margin-top:3px}
+.opt[aria-pressed=true]{background:var(--gold);box-shadow:inset 0 0 0 3px var(--k)}
+.mode{display:grid;gap:14px}
+.mode .opt{text-align:left;padding:14px 16px;font-size:30px;box-shadow:5px 5px 0 var(--k);border-width:4px}
+.mode .opt small{font-size:15px;margin-top:6px}
+.field{display:grid;gap:8px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center}
+.sc{background:var(--tc);color:#fff;border:3px solid var(--k);padding:4px 8px;line-height:1.1}
+.sc b{display:block;font:400 28px/1 Bangers,Impact,sans-serif}
+.sc span{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sc.on{outline:4px solid var(--gold);outline-offset:-1px;box-shadow:4px 4px 0 var(--k)}
+.sc.on b::after{content:' ★';color:var(--gold)}
+.sc.r.on b::after{content:''}
+.sc.r.on b::before{content:'★ ';color:var(--gold)}
+.sc.r{text-align:right}
+.icon{width:52px;height:52px;border:3px solid var(--k);background:var(--paper);font:400 22px Bangers,Impact,sans-serif;cursor:pointer;box-shadow:3px 3px 0 var(--k)}
+.timer{display:flex;align-items:center;gap:10px}
+.timer .t{font:400 40px/1 Bangers,Impact,sans-serif;min-width:3.2ch;text-align:right;font-variant-numeric:tabular-nums}
+.bar{flex:1;height:26px;border:3px solid var(--k);background:#fff;position:relative;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;background:var(--blue);background-image:radial-gradient(rgba(255,255,255,.35) 30%,transparent 32%);background-size:8px 8px}
+.bar.warn i{background-color:var(--red)}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:15px;flex-wrap:wrap}
+.dots{display:flex;gap:6px}
+.dots i{width:20px;height:20px;border:3px solid var(--k);border-radius:50%;background:#fff}
+.dots .ok{background:var(--blue)}.dots .no{background:var(--crim)}.dots .cur{background:var(--gold)}
+.bubble{position:relative;background:#fff;border:4px solid var(--k);border-radius:50%/44%;min-height:min(46vh,330px);display:grid;place-items:center;text-align:center;padding:36px 10%;margin:4px 0 38px}
+.bubble::after{content:"";position:absolute;left:24%;bottom:-40px;width:54px;height:66px;background:var(--k);clip-path:polygon(0 0,100% 0,6% 100%)}
+.bubble::before{content:"";position:absolute;left:calc(24% + 6px);bottom:-29px;width:41px;height:55px;background:#fff;clip-path:polygon(0 0,100% 0,6% 100%);z-index:1}
+.gab{position:relative;z-index:2;font:400 clamp(40px,12vw,64px)/1.02 Bangers,Impact,sans-serif;letter-spacing:.04em;text-wrap:balance;overflow-wrap:anywhere}
+.ans{background:var(--blue);color:#fff;border:4px solid var(--k);box-shadow:5px 5px 0 var(--k);padding:12px 14px;text-align:center}
+.ans small{display:block;font-size:14px}
+.ans b{font:400 clamp(30px,9vw,44px)/1.05 Bangers,Impact,sans-serif;letter-spacing:.04em}
+.fx{background:var(--k);color:var(--cream);border:3px solid var(--pur);padding:8px 12px;font-size:15px}
+.fx b{font:400 19px Bangers,Impact,sans-serif;letter-spacing:.04em;color:#fff}
+.fx.good{background:var(--gold);color:var(--k);border-color:var(--k)}.fx.good b{color:var(--k)}
+.big{font:400 clamp(140px,48vw,220px)/1 Bangers,Impact,sans-serif;color:var(--gold);-webkit-text-stroke:5px var(--k);text-shadow:8px 8px 0 var(--k);text-align:center}
+.center{flex:1;display:grid;place-items:center;align-content:center;gap:10px;text-align:center}
+.enc{flex:1;display:flex;flex-direction:column;gap:14px;padding:22px 18px;border:4px solid var(--k);box-shadow:6px 6px 0 var(--k);text-align:center}
+.enc.vil{background:var(--k);color:var(--cream);border-color:var(--pur);box-shadow:6px 6px 0 var(--crim)}
+.enc.hero{background:var(--gold)}
+.enc h2{font-size:clamp(40px,12vw,58px)}
+.enc.vil h2{color:#fff}
+.enc p{font-size:20px}
+.shh{align-self:center;font:400 34px Bangers,Impact,sans-serif;background:var(--cream);color:var(--k);border:3px solid var(--pur);padding:4px 18px;transform:rotate(-5deg)}
+.burst{width:150px;height:110px;align-self:center}
+.list{display:grid;gap:8px}
+.line{display:flex;justify-content:space-between;gap:10px;border-top:2px solid var(--k);padding:8px 0}
+.line b{white-space:nowrap}
+.res{display:grid;gap:6px;font-size:15px}
+.res div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;background:#fff;border:2px solid var(--k);padding:6px 10px}
+.res em{font-style:normal;white-space:nowrap}
+.sil-art{margin:0;border:4px solid var(--k);box-shadow:6px 6px 0 var(--k);background:var(--pur);overflow:hidden}
+.sil-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.menu-art{position:relative}
+.menu-art .sil-art{height:min(40vh,360px)}
+.sil-cap{position:relative;margin:-26px 12px 0;background:var(--paper);border:3px solid var(--k);padding:8px 12px;font-size:15px;box-shadow:3px 3px 0 var(--k)}
+.enc-art{position:relative;align-self:center;width:min(100%,320px);margin-bottom:12px}
+.enc-art .sil-art{height:min(40vh,340px);border-color:var(--cream);box-shadow:5px 5px 0 var(--pur)}
+.enc-art.full{width:auto;margin-bottom:6px}
+.enc-art.full .sil-art{height:min(50vh,440px);aspect-ratio:2/3}
+.enc-art.full img{object-fit:cover;object-position:50% 0}
+.enc-art .shh{position:absolute;right:-8px;bottom:-14px}
+.team-art{margin:0;border:4px solid var(--k);box-shadow:5px 5px 0 var(--tc);overflow:hidden;background:var(--tc)}
+.team-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.pick .team-art{height:min(30vh,250px)}
+.pick .tl{display:inline-block;background:var(--tc);color:#fff;border:3px solid var(--k);font:400 20px Bangers,Impact,sans-serif;letter-spacing:.05em;padding:2px 10px;margin:10px 0 6px;transform:rotate(-2deg)}
+.pick input{border-color:var(--tc);border-width:4px}
+.pass{flex:1;display:flex;flex-direction:column;position:relative}
+.pass .team-art{flex:1;min-height:260px;box-shadow:6px 6px 0 var(--k);position:relative}
+.pass .team-art img{position:absolute;inset:0}
+.pass.slim .team-art{min-height:150px}
+.pass.won .team-art{min-height:min(40vh,340px)}
+.pass .say{position:relative;margin:-56px 10px 0;background:var(--paper);border:4px solid var(--k);box-shadow:5px 5px 0 var(--k);padding:12px 14px;z-index:2}
+.pass .say h2{color:var(--tc)}
+.pass .stamp{position:absolute;top:12px;left:12px;z-index:2}
+.pass .stamp .shh,.pass .stamp .burst{transform:rotate(-6deg)}
+.both{flex:1;min-height:240px;border:4px solid var(--k);box-shadow:6px 6px 0 var(--k);background:url(teams.jpg) center/cover}
+/* comic how-to */
+.comic{background:#fff;border:4px solid var(--k);box-shadow:7px 7px 0 var(--k);padding:10px}
+.cover{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;background:var(--red);color:#fff;border:3px solid var(--k);padding:10px 12px;margin-bottom:10px}
+.cover h2{font-size:clamp(34px,10vw,46px);-webkit-text-stroke:1.5px var(--k);text-shadow:3px 3px 0 var(--k)}
+.cvt,.cvs{margin:0;font-size:14px}
+.iss{background:var(--paper);color:var(--k);border:3px solid var(--k);font:400 16px/1.1 Bangers,Impact,sans-serif;text-align:center;padding:6px 8px;transform:rotate(-4deg)}
+.iss b{display:block;font-weight:400;font-size:28px;color:var(--red)}
+.pg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.pn{position:relative;border:3px solid var(--k);background:var(--paper);overflow:hidden;min-height:200px;padding:10px;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.pn.w{grid-column:1/-1}
+.pn.tall{min-height:280px}
+.pn .pa{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pn>*:not(.pa){position:relative;z-index:1}
+.pn p{margin:0}
+.night{background:var(--k);color:var(--cream)}
+.gold-bg{background:var(--gold)}
+.dots-b{background:#d9e6fb;background-image:radial-gradient(#9fbdf0 30%,transparent 32%);background-size:10px 10px}
+.dots-r{background:#fbe0dc;background-image:radial-gradient(#f2aaa1 30%,transparent 32%);background-size:10px 10px}
+.dots-y{background:#fdf1c4;background-image:radial-gradient(#f3d673 30%,transparent 32%);background-size:10px 10px}
+.cb{background:var(--gold);color:var(--k);border:3px solid var(--k);padding:6px 9px;font-size:14px;line-height:1.3;max-width:88%;box-shadow:2px 2px 0 var(--k)}
+.cb.tl{align-self:flex-start}.cb.br{align-self:flex-end}
+.cb.bl{position:absolute!important;left:8px;bottom:8px}
+.pn:has(.pa) .cb.tl{position:absolute!important;left:8px;top:8px}
+.cb.wide{grid-column:1/-1;max-width:none;text-align:center;margin:0}
+.sb{position:relative;display:inline-block;background:#fff;color:var(--k);border:3px solid var(--k);border-radius:50%/45%;padding:8px 14px;font:400 18px/1.05 Bangers,Impact,sans-serif;letter-spacing:.04em;text-align:center}
+.sb::after{content:"";position:absolute;left:22%;bottom:-14px;width:16px;height:16px;background:inherit;border:solid var(--k);border-width:0 3px 3px 0;transform:skewX(30deg) rotate(45deg) scale(.8,1.2)}
+.sb.dark{background:var(--k);color:#fff;border-color:#fff}.sb.dark::after{border-color:#fff}
+.sb.br{position:absolute!important;right:10px;bottom:16px;max-width:60%}
+.babble{flex:1;display:grid;align-content:center;gap:16px;padding-bottom:10px}
+.babble .s1{justify-self:start;transform:rotate(-4deg)}.babble .s2{justify-self:end;transform:rotate(3deg)}.babble .s3{justify-self:center;transform:rotate(-2deg)}
+.demo{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;padding:14px 0 18px}
+.sb.xl{font-size:clamp(22px,7vw,32px);padding:14px 18px}
+.sb.pow{background:var(--blue);color:#fff}
+.arrow{font-size:30px}
+.keys{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.keys div{display:grid;gap:4px}
+.k{display:block;border:3px solid var(--k);box-shadow:3px 3px 0 var(--k);background:var(--paper);font:400 20px/1 Bangers,Impact,sans-serif;letter-spacing:.05em;text-align:center;padding:10px 6px}
+.k.gold{background:var(--gold)}.k.blue{background:var(--blue);color:#fff}.k.ink{background:var(--k);color:var(--cream)}
+.keys small{font-size:13px;line-height:1.25}
+.pt{font-size:24px}
+.pn ul{margin:0;padding-left:18px}.pn li{margin:3px 0}
+.bonus{width:100%;border-collapse:collapse;font-size:13px}
+.bonus td{border-top:2px solid var(--k);padding:4px 2px}
+.bonus td:last-child{text-align:right;font:400 20px Bangers,Impact,sans-serif;white-space:nowrap}
+.sm{font-size:13px;margin-top:auto!important}
+.burst.tr{position:absolute!important;right:4px;top:6px;width:130px;transform:rotate(8deg)}
+.next{margin-top:10px;background:var(--blue);color:#fff;border:3px solid var(--k);padding:8px 12px;text-align:center;font:400 22px Bangers,Impact,sans-serif;letter-spacing:.04em}
+.next b{font-weight:400;color:var(--gold)}
+@media(max-width:380px){.pg{gap:8px}.pn{padding:8px}.pt{font-size:21px}}
+.hero-art img{object-position:50% 12%}
+.hero-enc .sil-art{border-color:var(--k);box-shadow:5px 5px 0 var(--k);background:var(--paper)}
+.enc-art.hero-enc{width:auto;max-width:100%}
+.hero-enc .sil-art{height:min(44vh,400px);max-width:100%}
+.hero-enc img{object-fit:cover;object-position:50% 0}
+.kab{position:absolute;right:-18px;bottom:-24px;transform:rotate(-8deg)}
+.kab .burst{width:130px;height:auto}
+.hide{background:var(--k);color:var(--cream);border:4px solid var(--k);box-shadow:6px 6px 0 var(--pur);padding:22px 18px;text-align:center}
+.hide h2{color:#fff}
+.note{font-size:13px;text-align:center}
+.ov{position:fixed;inset:0;background:rgba(25,23,31,.78);display:grid;place-items:center;padding:16px;z-index:9}
+.ov .panel{width:min(100%,420px);display:grid;gap:12px}
+.pop{animation:pop .3s cubic-bezier(.3,1.6,.6,1)}
+@keyframes pop{from{transform:scale(.7);opacity:0}to{transform:none;opacity:1}}
+/* --- Silencer takeover --- */
+#tk{position:fixed;inset:0;z-index:20;overflow:hidden;animation:tkbg 1.6s steps(1) both;touch-action:none}
+#tk .crt{position:absolute;inset:0;animation:crtoff 1.6s both}
+#tk .noise{position:absolute;inset:-40px;background-size:220px 220px;image-rendering:pixelated;animation:noisejit .14s steps(1) infinite,noiseop 1.6s steps(1) both}
+#tk .scan{position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.45) 0 2px,transparent 2px 4px);pointer-events:none}
+#tk .tear{position:absolute;left:0;right:0;height:18%;background:linear-gradient(transparent,rgba(81,39,125,.85) 40%,rgba(255,255,255,.5) 50%,rgba(163,45,64,.85) 60%,transparent);animation:tear .5s linear infinite,noiseop 1.6s steps(1) both}
+#tk .face{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;opacity:0;animation:face 1.6s steps(1) both}
+#tk .msg{position:absolute;left:0;right:0;padding:14px 16px 18px;background:rgba(25,23,31,.85);border-block:4px solid #51277D;top:50%;transform:translateY(-50%);text-align:center;color:#fff;font-family:Bangers,Impact,sans-serif;opacity:0;animation:msg 1.6s steps(1) both}
+#tk .msg span{display:block;font-size:clamp(22px,6vw,30px);letter-spacing:.08em}
+#tk .msg b{display:block;font-weight:400;font-size:clamp(64px,20vw,110px);line-height:.95;animation:rgb .18s steps(1) infinite}
+#app.glitch{animation:glitch .55s steps(1) both}
+@keyframes tkbg{0%{background:transparent}7%{background:#fff}10%{background:transparent}15%{background:#19171F}19%{background:transparent}24%,100%{background:#19171F}}
+@keyframes noiseop{0%{opacity:0}9%{opacity:.85}13%{opacity:0}17%{opacity:.9}22%{opacity:.35}36%{opacity:.6}40%{opacity:.25}62%{opacity:.5}66%{opacity:.2}84%{opacity:.9}100%{opacity:.9}}
+@keyframes noisejit{0%{transform:translate(0,0)}25%{transform:translate(-23px,11px)}50%{transform:translate(14px,-19px)}75%{transform:translate(-8px,-27px)}}
+@keyframes tear{from{top:-20%}to{top:110%}}
+@keyframes face{0%{opacity:0}38%{opacity:.75;transform:translateX(-6px)}41%{opacity:0}44%{opacity:.85;transform:none}52%{opacity:.2;transform:translateX(9px) scaleY(1.03)}55%{opacity:.8;transform:none}74%{opacity:0}77%{opacity:.6}82%{opacity:0}100%{opacity:0}}
+@keyframes msg{0%{opacity:0}50%{opacity:1}53%{opacity:0}56%{opacity:1}70%{opacity:.3}72%{opacity:1}86%{opacity:0}100%{opacity:0}}
+@keyframes rgb{0%{text-shadow:-4px 0 #ff2a4f,4px 0 #36e0ff;transform:none}33%{text-shadow:5px 1px #ff2a4f,-3px -1px #36e0ff;transform:translateX(3px) skewX(-6deg)}66%{text-shadow:-2px 0 #ff2a4f,6px 0 #36e0ff;transform:translateX(-4px)}}
+@keyframes crtoff{0%,86%{transform:none;filter:none}93%{transform:scale(1,.006);background:#fff}100%{transform:scale(0,.006);background:#fff}}
+@keyframes glitch{0%{transform:none}10%{transform:translate(-8px,2px) skewX(4deg)}20%{transform:translate(6px,-3px)}30%{transform:translate(-3px,0) skewX(-8deg) scaleY(1.02)}45%{transform:translate(10px,4px)}60%{transform:translate(-5px,-2px) skewX(3deg)}80%{transform:translate(2px,0)}100%{transform:none}}
+/* card opens */
+.crt-on{flex:1;display:flex;perspective:1400px;animation:crton .4s cubic-bezier(.2,.8,.3,1) both}
+.flip3d{flex:1;display:flex;position:relative;transform-style:preserve-3d;animation:flip .85s .6s cubic-bezier(.45,0,.25,1.25) both}
+.flip3d>.enc{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.cardback{position:absolute;inset:0;transform:rotateY(180deg);-webkit-backface-visibility:hidden;backface-visibility:hidden;background:var(--pur);background-image:radial-gradient(#19171F 32%,transparent 34%);background-size:14px 14px;border:4px solid var(--k);box-shadow:6px 6px 0 var(--crim);display:grid;place-items:center;align-content:center;gap:18px;padding:24px}
+.cardback .frame{border:4px solid var(--cream);background:var(--k);padding:22px 18px;text-align:center;display:grid;gap:10px;justify-items:center;width:min(100%,300px)}
+.cardback svg{width:min(60vw,180px)}
+.cardback b{font:400 40px/1 Bangers,Impact,sans-serif;color:#fff;letter-spacing:.06em}
+.cardback span{font-size:14px;color:var(--cream)}
+@keyframes crton{0%{transform:scale(0,.006);filter:brightness(4)}45%{transform:scale(1,.006);filter:brightness(4)}100%{transform:none;filter:none}}
+@keyframes flip{from{transform:rotateY(180deg)}to{transform:rotateY(0)}}
+@media(prefers-reduced-motion:reduce){.pop{animation:none}#tk,#tk *,#app.glitch{animation:none!important}#tk{background:#19171F}#tk .msg{opacity:1}#tk .noise,#tk .tear,#tk .face{display:none}.crt-on,.flip3d{animation:none}.cardback{display:none}}
+ul{margin:4px 0;padding-left:20px}li{margin:4px 0}
+</style>
+</head>
+<body>
+<div id="app"><div class="scr"><div class="logo">Bubble <span>Trouble</span></div><p class="tag">Crack the phrase. Save the day.</p></div></div>
+<div id="ov"></div>
+<div id="tkroot"></div>
+<script>
+{
+const P=[[1,'Know Eye Deer','No idea'],[2,'Peet Saw Par Tea','Pizza party'],[3,'Hap Peep Earth Day','Happy birthday'],[4,'Pee Nut Bud Hurt','Peanut butter'],[5,'Ray Nor Shine','Rain or shine'],[6,'Ice Gream Koan','Ice cream cone'],[7,'Pass Tah Sought','Pass the salt'],[8,'Hun Durth Uh Wet Her','Under the weather'],[9,'Pea Sove Kay K','Piece of cake'],[10,'Say Ved By Thub Ell','Saved by the bell'],[11,'Thane Queue Fairy Much','Thank you very much'],[12,'Tooth Uh Wrest Cue','To the rescue'],[13,'Up Pup Panda Way','Up, up and away'],[14,'Brake Thus Eye Lens','Break the silence'],[15,'Cat Got Chore Tung','Cat got your tongue'],[16,'Won Supper Knot I\'m','Once upon a time'],[17,'Deaf End Erup The Sit Tea','Defender of the city'],[18,'Sigh Lens Is Gold Hen','Silence is golden'],[19,'Hole Eek Walk A Mole Lee','Holy guacamole'],[20,'Bet Earl Ate Than Neigh Ver','Better late than never'],[21,'Ah Tull Owes Four Words','At a loss for words'],[22,'Fast Earth Anna Spee Ding Bull It','Faster than a speeding bullet'],[23,'Bee Kerr Full','Be careful'],[24,'Watt Tie Miss Sit','What time is it'],[25,'Sea Yule Ate Her','See you later'],[26,'Ware Dew Ewe Live','Where do you live'],[27,'Hoe Lee Cow','Holy cow'],[28,'Buy Thuh Weigh','By the way'],[29,'Gnome Adder Watt','No matter what'],[30,'Lick It Ease Plit','Lickety-split'],[31,'Ketchup Lay Tur','Catch you later'],[32,'Jest Kid Ding','Just kidding'],[33,'Oh Mike Awsh','Oh my gosh'],[34,'Pop Corn Hand Ah Moo Vee','Popcorn and a movie'],[35,'Sum Mare Vacuh Shun','Summer vacation'],[36,'Ann Apple Edda Day','An apple a day'],[37,'Ear Lee Tube Head','Early to bed'],[38,'Gnaw Pain Gnaw Gain','No pain, no gain'],[39,'Burr Din Thuh Hand','Bird in the hand'],[40,'Bat Turr Up','Batter up'],[41,'Chick In Nug It\'s','Chicken nuggets'],[42,'Spa Get Tea And Meat Balls','Spaghetti and meatballs'],[43,'Ham Burr Grr','Hamburger'],[44,'Sand Ah Claws','Santa Claus'],[45,'Sir Prize Par Tea','Surprise party'],[46,'Hymn Pawse Bull','Impossible'],[47,'Ape Hoe Lodge Eyes','Apologize'],[48,'Ink Red Dibble','Incredible'],[49,'Lay Dees And Jell Ten Men','Ladies and gentlemen'],[50,'Weigh Tuh Go','Way to go'],[51,'Let Free Dumb Ring','Let freedom ring'],[52,'Tie Mout','Time out'],[53,'Dote Wary Bee Happy','Don\'t worry, be happy'],[54,'Eye Spy Witch Mile Hit Tull Eye','I spy with my little eye'],[55,'Rock Kit Sigh Ants','Rocket science'],[56,'Mill Key Weigh','Milky Way'],[57,'Hall Low Wean','Halloween'],[58,'Goo Nite Sleep Tide','Good night, sleep tight'],[59,'Ack Shun Pack Tea Vent Your','Action-packed adventure'],[60,'Sue Purr Hear Oh','Superhero'],[61,'Sigh Dick Kick','Sidekick'],[62,'Ale Lee Ann Inn Vey Shun','Alien invasion'],[63,'Mon Stir May Hem','Monster mayhem'],[64,'Rough Leap Peek King','Roughly speaking'],[65,'Hot Ah Gg','Hot dog']];
+const PZ=Object.fromEntries(P.map(p=>[p[0],p]));
+const GOOD={speed:['SUPER SPEED!','15 seconds added to the clock.'],warp:['TIME WARP!','30 seconds added to the clock.'],boost:['HEROIC BOOST!','Your league gains 1 Hero Point right now.'],dbl:['DOUBLE TROUBLE!','The next puzzle is worth double if you crack it.']};
+const BAD={ray:['SILENCE RAY','The Silencer steals 15 seconds from your clock.'],cat:['CAT GOT YOUR TONGUE?','Whisper the next scrambled phrase.'],slow:['SLOW MOTION','Read the next scrambled phrase extremely slowly.'],broken:['BROKEN RECORD','Repeat the next phrase three times before anyone guesses.'],drain:['POWER DRAIN','Your league loses 1 Hero Point.'],solo:['SOLO MISSION','Only the Lead Hero may guess the next puzzle.']};
+const FREQ=[['Off',0],['Low',10],['Normal',20],['High',35],['Total Chaos',50]];
+const DEF={classic:{time:90,win:30},rapid:{time:60,win:50}};
+const TIMES=[30,45,60,90,120,180],WINS=[10,15,20,30,50,75];
+const KEY='bubble-trouble-v1';
+const $=s=>document.querySelector(s);
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const fmt=s=>{s=Math.ceil(Math.max(0,s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
+const fresh=()=>({scr:'menu',prev:null,names:['Crimson League','Azure League'],mode:'classic',time:90,win:30,freq:20,takeover:true,game:null});
+let S=fresh(),cdTimer=null,last=0;
+
+function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d&&d.scr)return d}catch(e){}return null}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+window.claude?.hot?.snapshot?.(()=>S);
+
+const TC=[{k:'red',hex:'#d7262e',img:'team-red.jpg',lab:'Red League',alt:'The red Hero League: caped heroes with starburst emblems'},{k:'blue',hex:'#1f5fbf',img:'team-blue.jpg',lab:'Blue League',alt:'The blue Hero League: caped heroes with lightning-bolt emblems'}];
+const H={
+ 'r-power':[0,640,960,'A red-suited hero standing tall on a rock, fists clenched'],
+ 'r-hands-hips':[0,640,960,'A red-caped heroine with hands on her hips above the city'],
+ 'r-hooded-crouch':[0,640,700,'A hooded red hero crouched low, ready to pounce'],
+ 'r-gadget':[0,640,960,'A red hero with round glasses, a tool belt and a ray gadget'],
+ 'r-aviator':[0,640,960,'A red aviator heroine in goggles and scarf, fist raised'],
+ 'b-flying-leader':[1,640,700,'The blue leader flying over the city, fist forward'],
+ 'b-blonde-flying':[1,640,960,'The blonde blue heroine leaping into the sky'],
+ 'b-winged-runner':[1,640,700,'The blue hero in a winged helmet running at top speed'],
+ 'b-goggles-reach':[1,640,700,'The blue hero in yellow goggles reaching out, powered up'],
+ 'b-dark-leap':[1,640,700,'The dark-haired blue heroine with goggles leaping through clouds'],
+ 'b-blonde-fist':[1,640,960,'The blonde blue heroine standing strong, fist raised'],
+ 'b-goggles-fist':[1,640,960,'The blue hero in yellow goggles standing on a rooftop, fist raised']};
+const ROLE={
+ brief:[['r-power','r-hands-hips','r-gadget','r-aviator'],['b-flying-leader','b-blonde-fist','b-goggles-fist','b-dark-leap']],
+ hand:[['r-hands-hips','r-aviator','r-power','r-gadget'],['b-goggles-reach','b-blonde-flying','b-flying-leader','b-winged-runner']],
+ amb:[['r-hooded-crouch'],['b-goggles-reach']],
+ win:[['r-power','r-hands-hips','r-aviator'],['b-goggles-fist','b-blonde-fist','b-flying-leader']],
+ speed:[['r-aviator'],['b-winged-runner']],warp:[['r-gadget'],['b-flying-leader']],boost:[['r-power'],['b-blonde-fist']],dbl:[['r-hands-hips'],['b-dark-leap']]};
+const heroOf=(role,i,n)=>{const l=ROLE[role][i];return l[((n|0)%l.length+l.length)%l.length]};
+const heroImg=k=>`<img src="h/${k}.jpg" alt="${H[k][3]}" width="${H[k][1]}" height="${H[k][2]}" loading="lazy">`;
+const heroArt=(role,i,n,cls)=>`<figure class="team-art hero-art ${cls||''}" style="--tc:${TC[i].hex}">${heroImg(heroOf(role,i,n))}</figure>`;
+const missions=()=>{const g=G();return g?g.played[0]+g.played[1]:0};
+const teamArt=(i,cls)=>`<figure class="team-art ${cls||''}" style="--tc:${TC[i].hex}"><img src="${TC[i].img}" alt="${TC[i].alt}" width="640" height="898"></figure>`;
+const G=()=>S.game, M=()=>S.game.m, team=i=>S.game.teams[i];
+function newGame(){
+  S.game={teams:S.names.map(n=>({n,s:0})),mode:S.mode,time:S.time,win:S.win,freq:S.freq,takeover:S.takeover,deck:shuffle(P.map(p=>p[0])),dp:0,reshuf:0,active:0,played:[0,0],m:null,amb:null,tb:null,winner:null,paused:false};
+  go('brief');
+}
+function draw(){const g=G();if(g.dp>=g.deck.length){g.deck=shuffle(g.deck);g.dp=0;g.reshuf++}return g.deck[g.dp++]}
+function go(scr){S.scr=scr;render()}
+
+function startMission(){
+  const g=G();
+  g.m={team:g.active,total:g.time,left:g.time,q:g.mode==='classic'?[draw(),draw(),draw()]:[draw()],i:0,ph:'puz',res:[],dbl:false,fx:null,enc:null,lastEnc:false,pts:0,enc_pts:0,bonus:0,steals:0,log:[]};
+  g.paused=false;countdown();
+}
+function countdown(){
+  S.scr='count';G().cd=3;render();clearInterval(cdTimer);
+  cdTimer=setInterval(()=>{const g=G();g.cd--;if(g.cd<=0){clearInterval(cdTimer);last=performance.now();go('play')}else render()},850);
+}
+
+function resolve(r){
+  const g=G(),m=M();m.res[m.i]=r;
+  if(r==='ok'){const p=m.dbl?2:1;team(m.team).s+=p;m.pts+=p}
+  m.log.push({id:m.q[m.i],r,dbl:m.dbl});
+  m.dbl=false;m.fx=null;m.i++;m.ph='puz';
+  if(g.mode==='classic'&&m.i>=m.q.length)return endMission();
+  if(g.mode==='rapid')m.q.push(draw());
+  if(g.freq>0&&!m.lastEnc&&Math.random()<g.freq/100){
+    const good=Math.random()<.5,k=pick(Object.keys(good?GOOD:BAD));const fx=!good&&g.takeover!==false;m.enc={good,k,fresh:fx};m.lastEnc=true;applyEnc(good,k);
+    if(fx)return takeover();
+  }else m.lastEnc=false;
+  render();
+}
+const EMBLEM=`<svg viewBox="0 0 120 100" aria-hidden="true"><path d="M14 8h92a10 10 0 0 1 10 10v44a10 10 0 0 1-10 10H50L28 92V72H14A10 10 0 0 1 4 62V18A10 10 0 0 1 14 8z" fill="#EDE3CF" stroke="#19171F" stroke-width="5"/><text x="60" y="52" text-anchor="middle" font-family="Bangers,Impact" font-size="30" fill="#19171F">BLAH</text><path d="M16 14 L104 70" stroke="#A32D40" stroke-width="10" stroke-linecap="round"/></svg>`;
+let noiseURL='',tkT=0;
+function makeNoise(){try{const c=document.createElement('canvas');c.width=c.height=110;const x=c.getContext('2d'),d=x.createImageData(110,110);
+  for(let i=0;i<d.data.length;i+=4){const v=Math.random()*255|0,p=Math.random()<.08;d.data[i]=p?v*.6+80:v;d.data[i+1]=p?v*.3:v;d.data[i+2]=p?v*.8+60:v;d.data[i+3]=255}
+  x.putImageData(d,0,0);return c.toDataURL()}catch(e){return ''}}
+let actx=null;
+function staticSound(){try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();actx.resume&&actx.resume();
+  const t=actx.currentTime,len=1.5,buf=actx.createBuffer(1,actx.sampleRate*len,actx.sampleRate),ch=buf.getChannelData(0);
+  for(let i=0;i<ch.length;i++)ch[i]=Math.random()*2-1;
+  const src=actx.createBufferSource();src.buffer=buf;const f=actx.createBiquadFilter();f.type='bandpass';f.frequency.value=2400;f.Q.value=.6;
+  const g=actx.createGain();g.gain.setValueAtTime(0,t);
+  [[0,.16],[.1,0],[.16,.18],[.3,.05],[.36,.14],[.6,.04],[.7,.12],[.95,.03],[1.3,.1],[1.5,0]].forEach(([d,v])=>g.gain.linearRampToValueAtTime(v,t+d));
+  src.connect(f).connect(g).connect(actx.destination);src.start(t);src.stop(t+len)}catch(e){}}
+function takeover(){
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!noiseURL)noiseURL=makeNoise();
+  try{navigator.vibrate&&navigator.vibrate([70,50,70,50,220])}catch(e){}
+  staticSound();
+  $('#app').classList.add('glitch');
+  $('#tkroot').innerHTML=`<div id="tk" role="alert" aria-label="The Silencer has taken over the device"><div class="crt"><div class="noise" style="background-image:url(${noiseURL})"></div><img class="face" src="silencer.jpg" alt=""><div class="tear"></div><div class="msg"><span>This device has been</span><b>SILENCED</b></div><div class="scan"></div></div></div>`;
+  clearTimeout(tkT);
+  tkT=setTimeout(()=>{$('#tkroot').innerHTML='';$('#app').classList.remove('glitch');render();
+    setTimeout(()=>{const m=S.game&&S.game.m;if(m&&m.enc)m.enc.fresh=false;save()},1600)},reduce?700:1600);
+}
+function applyEnc(good,k){
+  const m=M(),t=team(m.team);
+  if(k==='speed')m.left+=15;else if(k==='warp')m.left+=30;
+  else if(k==='boost'){t.s++;m.enc_pts++}
+  else if(k==='dbl')m.dbl=true;
+  else if(k==='ray')m.left=Math.max(1,m.left-15);
+  else if(k==='drain'){if(t.s>0){t.s--;m.enc_pts--}}
+  else m.fx=k;
+}
+function endMission(){
+  const g=G(),m=M();m.left=Math.max(0,m.left);m.enc=null;
+  if(g.mode==='classic'){
+    for(let j=m.i;j<m.q.length;j++){m.res[j]='left';m.log.push({id:m.q[j],r:'left'})}
+    if(m.res.length===3&&m.res.every(r=>r==='ok')){const f=m.left/m.total;m.bonus=f>=.5?3:f>=.25?2:1;team(m.team).s+=m.bonus}
+    const elig=m.q.filter((id,j)=>m.res[j]==='pass'||m.res[j]==='left');
+    g.played[m.team]++;
+    if(elig.length){g.amb={list:elig,k:0,ph:'puz',res:[]};return go('handAmb')}
+  }else{g.played[m.team]++}
+  go('results');
+}
+function afterResults(){
+  const g=G(),[a,b]=g.teams;
+  if(g.played[0]===g.played[1]&&(a.s>=g.win||b.s>=g.win)){
+    if(a.s===b.s){g.tb={turn:0,res:[null,null],ph:'puz',p:draw(),round:1};return go('handTb')}
+    g.winner=a.s>b.s?0:1;return go('victory');
+  }
+  g.active=1-g.active;go('handoff');
+}
+
+/* ---------- screens ---------- */
+const POSE={ray:['silencer-ray.jpg','The Silencer aiming his speech-scrambling ray gun',0],drain:['silencer-ray.jpg','The Silencer aiming his speech-scrambling ray gun',0]};
+const SHH=['silencer-shh.jpg','The Silencer, full length in top hat and caped trench coat, saying SHHH!',0];
+const fullIMG=k=>{const [src,alt,stamp]=POSE[k]||SHH;return `<div class="enc-art full"><figure class="sil-art"><img src="${src}" alt="${alt}" width="620" height="930"></figure>${stamp?'<div class="shh">SHHH!</div>':''}</div>`};
+const goodIMG=(k,i)=>{const h=heroOf(k,i,0);return `<div class="enc-art full hero-enc">${`<figure class="sil-art" style="aspect-ratio:${H[h][1]}/${H[h][2]}">${heroImg(h).replace(' loading="lazy"','')}</figure>`}<div class="kab">${burst('#d7262e','#fff','KABOOM!')}</div></div>`};
+const silIMG=cls=>`<figure class="sil-art ${cls||''}"><img src="silencer.jpg" alt="The Silencer in a top hat and purple coat, gloved finger to his lips" width="731" height="800"></figure>`;
+const burst=(w,col,txt)=>{let p=[];for(let i=0;i<24;i++){const r=i%2?38:58,a=Math.PI*i/12;p.push((75+r*Math.cos(a)).toFixed(1)+','+(55+r*Math.sin(a)*.8).toFixed(1))}return `<svg class="burst" viewBox="0 0 150 110" aria-hidden="true"><polygon points="${p.join(' ')}" fill="${col}" stroke="#19171F" stroke-width="3"/><text x="75" y="66" text-anchor="middle" font-family="Bangers,Impact" font-size="30" fill="${w}" stroke="#19171F" stroke-width="1.5">${txt}</text></svg>`};
+
+function scores(active){const g=G();return `<div class="top">${g.teams.map((t,i)=>`<div class="sc ${active===i?'on':''} ${i?'r':''}" style="order:${i?3:1};--tc:${TC[i].hex}"><b>${t.s}</b><span>${esc(t.n)}</span></div>`).join('')}<button class="icon" style="order:2" data-a="pause" aria-label="Pause">II</button></div>`}
+
+const V={
+menu(){const g=S.game&&!S.game.winner;return `<div class="scr pop"><div class="logo">Bubble <span>Trouble</span></div><p class="tag">Crack the phrase. Save the day.</p>
+ <div class="menu-art">${silIMG()}<p class="sil-cap">The Silencer has scrambled the city's speech. Read his nonsense aloud until the real words break through.</p></div>
+ <div class="end">${g?`<button class="btn red" data-a="continue">Continue game</button>`:''}<button class="btn ${g?'':'red'}" data-a="setup">${g?'New game':'Play'}</button><button class="btn gold sm" data-a="how">How to play</button></div></div>`},
+how(){const art=(src,pos,alt)=>`<img class="pa" src="${src}" style="object-position:${pos}" alt="${alt}">`;
+ return `<div class="scr pop"><article class="comic" aria-label="How to play, told as a comic">
+ <header class="cover"><div class="iss">Issue #1<b>10¢</b></div><div><p class="cvt">Bubble Trouble presents</p><h2>The Origin Story</h2><p class="cvs">How to play</p></div></header>
+ <div class="pg">
+ <section class="pn w night tall">${art('silencer.jpg','50% 34%','The Silencer, finger to his lips')}<p class="cb tl">Everything was peaceful in the city… until The Silencer unleashed his Speech Scrambler!</p><p class="sb br dark">Shhh… your time is up.</p></section>
+ <section class="pn dots-b"><p class="cb tl">Suddenly nobody could make sense of a single word!</p><div class="babble"><span class="sb s1">Know eye deer?</span><span class="sb s2">Hap peep earth day!</span><span class="sb s3">Pass tah sought?</span></div></section>
+ <section class="pn">${art('team-blue.jpg','50% 25%','The blue Hero League')}<p class="cb bl">Only YOU and your Hero League can crack the code!</p></section>
+ <section class="pn w dots-y"><p class="cb tl">Step 1: the <b>Lead Hero</b> holds the phone and reads the scrambled phrase OUT LOUD. Again. And again.</p>
+  <div class="demo"><span class="sb xl">KNOW EYE DEER</span><span class="arrow" aria-hidden="true">➜</span><span class="sb xl pow">NO IDEA!</span></div>
+  <p class="cb br">Step 2: the rest of the team, the <b>Sidekicks</b>, shout guesses until the real phrase pops out.</p></section>
+ <section class="pn w"><p class="cb tl">Step 3: the buttons. Honor system, heroes!</p>
+  <div class="keys"><div><span class="k gold">I GOT IT!</span><small>Final guess made? Show the answer.</small></div><div><span class="k blue">POW!</span><small>You said it first: 1 Hero Point.</small></div><div><span class="k ink">OOPS!</span><small>Wrong guess: no points.</small></div><div><span class="k">RETREAT!</span><small>Skip it. The answer stays secret.</small></div></div></section>
+ <section class="pn dots-r"><h3 class="pt">Classic Missions</h3><p>3 phrases, 90 seconds. Crack all 3 for a speed bonus:</p><table class="bonus"><tr><td>Half the clock or more left</td><td>+3</td></tr><tr><td>A quarter or more</td><td>+2</td></tr><tr><td>Less than that</td><td>+1</td></tr></table><p class="sm">First to 30.</p></section>
+ <section class="pn dots-b"><h3 class="pt">Rapid Fire</h3><p>60 seconds. Crack as many as you can, 1 point each. Retreat as often as you like.</p><p>No steals, no bonus.</p><p class="sm">First to 50.</p></section>
+ <section class="pn w">${art('team-red.jpg','50% 30%','The red Hero League')}${burst('#d7262e','#f6c026','AMBUSH!').replace('class="burst"','class="burst tr"')}<p class="cb bl">Classic only: phrases you Retreated from or ran out of time on go to the rival league. One guess each, 1 point per steal.</p></section>
+ <section class="pn gold-bg"><h3 class="pt">Superpowers!</h3><ul><li><b>Super Speed</b> +15 seconds</li><li><b>Time Warp</b> +30 seconds</li><li><b>Heroic Boost</b> +1 point</li><li><b>Double Trouble</b> next phrase ×2</li></ul></section>
+ <section class="pn night"><h3 class="pt" style="color:#fff">Silencer strikes!</h3><ul><li><b>Silence Ray</b> −15 seconds</li><li><b>Power Drain</b> −1 point</li><li><b>Cat Got Your Tongue?</b> whisper it</li><li><b>Slow Motion</b>, <b>Broken Record</b>, <b>Solo Mission</b></li></ul></section>
+ <p class="cb wide">Encounters can pop up between phrases. The clock stops while you read them.</p>
+ <section class="pn w tall">${art('teams.jpg','50% 40%','The red and blue Hero Leagues face off')}<p class="cb tl">Both leagues always play the same number of missions. Most Hero Points wins the city!</p><p class="sb br">A tie? Final Showdown: one phrase each until someone cracks it!</p></section>
+ </div>
+ <footer class="next">Next issue: <b>YOU save the city!</b></footer></article>
+ <div class="end"><button class="btn red" data-a="setup">Play now</button><button class="btn sm" data-a="back">Back to menu</button></div></div>`},
+teams(){return `<div class="scr pop"><span class="cap">Step 1 of 3</span><h2>Name your Hero Leagues</h2>
+ <div class="pick">${[0,1].map(i=>`<div style="--tc:${TC[i].hex}">${teamArt(i)}<span class="tl">${TC[i].lab}</span><label for="n${i}">${i?'League name':'Name (goes first)'}</label><input id="n${i}" maxlength="20" value="${esc(S.names[i])}" autocomplete="off"></div>`).join('')}</div>
+ <div class="end"><button class="btn red" data-a="toMode">Next</button><button class="btn sm" data-a="menu">Back</button></div></div>`},
+mode(){return `<div class="scr pop"><span class="cap">Step 2 of 3</span><h2>Choose a game mode</h2>
+ <div class="mode"><button class="opt" data-a="setMode" data-v="classic" aria-pressed="${S.mode==='classic'}">Classic Missions<small>3 puzzles per mission, 90 seconds, speed bonuses and Ambush steals. First to 30.</small></button>
+ <button class="opt" data-a="setMode" data-v="rapid" aria-pressed="${S.mode==='rapid'}">Rapid Fire<small>As many puzzles as you can in 60 seconds. Pass freely. First to 50.</small></button></div>
+ <div class="end"><button class="btn red" data-a="toSettings">Next</button><button class="btn sm" data-a="setup">Back</button></div></div>`},
+settings(){const o=(a,list,cur,lab)=>list.map(v=>{const [t,x]=Array.isArray(v)?v:[lab(v),v];return `<button class="opt" data-a="${a}" data-v="${x}" aria-pressed="${cur===x}">${t}</button>`}).join('');
+ return `<div class="scr pop"><span class="cap">Step 3 of 3 · ${S.mode==='classic'?'Classic Missions':'Rapid Fire'}</span><h2>Game settings</h2>
+ <div class="panel field"><h3>Mission time</h3><div class="opts">${o('setTime',TIMES,S.time,v=>fmt(v))}</div></div>
+ <div class="panel field"><h3>Winning score</h3><div class="opts">${o('setWin',WINS,S.win,v=>v)}</div></div>
+ <div class="panel field"><h3>Random encounters</h3><div class="opts">${FREQ.map(([t,x])=>`<button class="opt" data-a="setFreq" data-v="${x}" aria-pressed="${S.freq===x}">${t}<small>${x}%</small></button>`).join('')}</div></div>
+ <div class="panel field"><h3>Silencer takeover</h3><p style="margin:0;font-size:15px">Screen flicker, static and a card flip when The Silencer strikes. Turn off for flashing-sensitive players.</p><div class="opts"><button class="opt" data-a="setTk" data-v="1" aria-pressed="${S.takeover!==false}">On</button><button class="opt" data-a="setTk" data-v="0" aria-pressed="${S.takeover===false}">Off</button></div></div>
+ <div class="end"><button class="btn red" data-a="start">Start the game</button><button class="btn sm" data-a="toMode">Back</button></div></div>`},
+handoff(){const g=G(),i=g.active,t=team(i);return `<div class="scr pop"><div class="pass" style="--tc:${TC[i].hex}">${heroArt('hand',i,missions())}<div class="stamp"><div class="shh">PSST!</div></div><div class="say"><h2>Pass the phone to ${esc(t.n)}</h2><p>Rival league, no peeking. ${esc(t.n)}, pick your Lead Hero.</p></div></div>
+ <div class="end"><button class="btn ${TC[i].k}" data-a="toBrief">I'm the Lead Hero</button></div></div>`},
+brief(){const g=G(),t=team(g.active),n=g.played[g.active]+1;return `<div class="scr pop">${scores(g.active)}<span class="cap">Mission ${n} · ${esc(t.n)}</span>
+ <h2>${g.mode==='classic'?'Three scrambled phrases':'Rapid Fire'}</h2>
+ <div class="panel"><div class="line" style="border:0"><span>Mode</span><b>${g.mode==='classic'?'Classic Missions':'Rapid Fire'}</b></div><div class="line"><span>Clock</span><b>${fmt(g.time)}</b></div><div class="line"><span>Playing to</span><b>${g.win} points</b></div><div class="line"><span>Encounters</span><b>${FREQ.find(f=>f[1]===g.freq)[0]}</b></div></div>
+ <p>Lead Hero: read each phrase out loud. Make your final guess <b>before</b> you tap I GOT IT!</p>
+ <div class="pass slim" style="--tc:${TC[g.active].hex}">${heroArt('brief',g.active,g.played[g.active])}</div>
+ <div class="end"><button class="btn ${TC[g.active].k}" data-a="startMission">Start mission</button></div></div>`},
+count(){return `<div class="scr"><div class="center"><p class="bang" style="font-size:28px">${esc(team(G().active).n)}, get ready…</p><div class="big pop" aria-live="assertive">${G().cd}</div></div></div>`},
+play(){const g=G(),m=M();if(m.enc)return V.enc();
+ const id=m.q[m.i],p=PZ[id],f=Math.min(1,m.left/m.total);
+ const prog=g.mode==='classic'?`<div class="dots">${m.q.map((x,j)=>`<i class="${m.res[j]==='ok'?'ok':m.res[j]?'no':j===m.i?'cur':''}"></i>`).join('')}</div><span>Puzzle ${m.i+1} of 3</span>`:`<span>Puzzle ${m.i+1}</span><span>Cracked: ${m.res.filter(r=>r==='ok').length}</span>`;
+ const fx=[m.fx?`<div class="fx"><b>${BAD[m.fx][0]}</b> ${BAD[m.fx][1]}</div>`:'',m.dbl?`<div class="fx good"><b>DOUBLE TROUBLE</b> This puzzle is worth 2 points.</div>`:''].join('');
+ return `<div class="scr">${scores(m.team)}
+ <div class="timer"><div class="bar ${m.left<=10?'warn':''}" id="bar"><i style="width:${f*100}%"></i></div><span class="t" id="tm">${fmt(m.left)}</span></div>
+ <div class="meta">${prog}</div>${fx}
+ <div class="bubble pop"><div class="gab">${esc(p[1])}</div></div>
+ ${m.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div>
+ <div class="end"><div class="row2"><button class="btn blue" data-a="pow">POW!</button><button class="btn ink" data-a="oops">OOPS!</button></div><p class="note">POW! if your team said it before the reveal.</p></div>`
+ :`<div class="end"><button class="btn gold" data-a="got">I GOT IT!</button><button class="btn sm" data-a="retreat">RETREAT!</button></div>`}</div>`},
+enc(){const m=M(),e=m.enc,d=(e.good?GOOD:BAD)[e.k];
+ if(!e.good){const card=`<div class="enc vil ${e.fresh?'':'pop'}">${fullIMG(e.k)}
+ <p class="bang" style="font-size:22px">The Silencer strikes!</p><h2>${d[0]}</h2><p>${d[1]}</p><p style="font-size:14px">Clock paused at ${fmt(m.left)}</p>
+ <div class="end"><button class="btn gold" data-a="encOk">Continue</button></div></div>`;
+  if(!e.fresh)return `<div class="scr">${card}</div>`;
+  return `<div class="scr"><div class="crt-on"><div class="flip3d"><div class="cardback" aria-hidden="true"><div class="frame">${EMBLEM}<b>SILENCER CARD</b><span>Bubble Trouble</span></div></div>${card}</div></div></div>`}
+ return `<div class="scr"><div class="enc ${e.good?'hero':'vil'} pop">${e.good?goodIMG(e.k,M().team):fullIMG(e.k)}
+ <p class="bang" style="font-size:22px">${e.good?'Superpower!':'The Silencer strikes!'}</p><h2>${d[0]}</h2><p>${d[1]}</p><p style="font-size:14px">Clock paused at ${fmt(m.left)}</p>
+ <div class="end"><button class="btn ${e.good?'red':'gold'}" data-a="encOk">Continue</button></div></div></div>`},
+handAmb(){const g=G(),ri=1-M().team,r=team(ri);return `<div class="scr pop"><div class="pass" style="--tc:${TC[ri].hex}">${heroArt('amb',ri,0)}<div class="stamp">${burst('#d7262e','#f6c026','AMBUSH!')}</div><div class="say"><h2>${esc(r.n)}, it's your chance to steal</h2><p>${g.amb.list.length} puzzle${g.amb.list.length>1?'s':''} up for grabs, one guess each, 1 point per steal. Pass the phone to your Lead Hero.</p></div></div>
+ <div class="end"><button class="btn ${TC[ri].k}" data-a="toAmb">I'm the Lead Hero</button></div></div>`},
+amb(){const g=G(),a=g.amb,p=PZ[a.list[a.k]],r=1-M().team;return `<div class="scr">${scores(r)}<span class="cap">Ambush · steal ${a.k+1} of ${a.list.length}</span>
+ <div class="bubble pop"><div class="gab">${esc(p[1])}</div></div>
+ ${a.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div><div class="end"><div class="row2"><button class="btn blue" data-a="ambPow">POW!</button><button class="btn ink" data-a="ambOops">OOPS!</button></div></div>`
+ :`<div class="end"><button class="btn gold" data-a="ambGot">I GOT IT!</button><button class="btn sm" data-a="ambOops">RETREAT!</button></div>`}</div>`},
+results(){const g=G(),m=M(),t=team(m.team),r=team(1-m.team),ok=m.res.filter(x=>x==='ok').length;
+ const lab={ok:'POW!',no:'OOPS!',pass:'Retreated',left:'Out of time'};
+ return `<div class="scr pop">${scores(-1)}<span class="cap">Mission results</span><h2>${esc(t.n)} cracked ${ok} ${g.mode==='classic'?'of 3':'puzzle'+(ok===1?'':'s')}</h2>
+ <div class="panel"><div class="line" style="border:0"><span>Puzzle points</span><b>+${m.pts}</b></div>
+ ${g.mode==='classic'?`<div class="line"><span>Speed bonus</span><b>${m.bonus?'+'+m.bonus:'none'}</b></div>`:''}
+ ${m.enc_pts?`<div class="line"><span>Encounters</span><b>${m.enc_pts>0?'+':''}${m.enc_pts}</b></div>`:''}
+ ${g.mode==='classic'?`<div class="line"><span>Steals by ${esc(r.n)}</span><b>+${m.steals}</b></div>`:''}</div>
+ <div class="res">${m.log.map(l=>`<div><span>${esc(PZ[l.id][2])}</span><em>${lab[l.r]}${l.dbl&&l.r==='ok'?' ×2':''}</em></div>`).join('')}</div>
+ <div class="end"><button class="btn red" data-a="afterResults">Continue</button></div></div>`},
+handTb(){const g=G(),i=g.tb.turn,t=team(i);return `<div class="scr pop"><div class="pass" style="--tc:${TC[i].hex}"><div class="both" role="img" aria-label="The red and blue Hero Leagues face off"></div><div class="stamp"><div class="shh">TIE!</div></div><div class="say"><h2>Final Showdown, round ${g.tb.round}</h2><p>Dead even at ${team(0).s}. ${esc(t.n)}, pass the phone to your Lead Hero. One puzzle, no clock.</p></div></div>
+ <div class="end"><button class="btn ${TC[i].k}" data-a="toTb">I'm the Lead Hero</button></div></div>`},
+tb(){const g=G(),b=g.tb,p=PZ[b.p];return `<div class="scr">${scores(b.turn)}<span class="cap">Final Showdown · ${esc(team(b.turn).n)}</span>
+ <div class="bubble pop"><div class="gab">${esc(p[1])}</div></div>
+ ${b.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div><div class="end"><div class="row2"><button class="btn blue" data-a="tbRes" data-v="1">POW!</button><button class="btn ink" data-a="tbRes" data-v="0">OOPS!</button></div></div>`
+ :`<div class="end"><button class="btn gold" data-a="tbGot">I GOT IT!</button></div>`}</div>`},
+victory(){const g=G(),w=team(g.winner),l=team(1-g.winner);return `<div class="scr pop"><div class="pass won" style="--tc:${TC[g.winner].hex};flex:none">${heroArt('win',g.winner,g.teams[0].s+g.teams[1].s)}<div class="stamp">${burst('#d7262e','#f6c026','POW!')}</div><div class="say" style="text-align:center"><h2 style="font-size:clamp(40px,12vw,60px)">${esc(w.n)}</h2><p class="tag" style="display:inline-block">Defenders of the City!</p></div></div><div class="center">
+ <div class="panel" style="width:100%"><div class="line" style="border:0"><span>${esc(w.n)}</span><b>${w.s}</b></div><div class="line"><span>${esc(l.n)}</span><b>${l.s}</b></div><div class="line"><span>Missions each</span><b>${g.played[0]}</b></div></div>
+ <p>The Silencer slinks back into the shadows… for now.</p></div>
+ <div class="end"><button class="btn red" data-a="rematch">Rematch</button><button class="btn sm" data-a="setup">New game</button><button class="btn sm" data-a="menu">Main menu</button></div></div>`}
+};
+
+function overlay(){
+  const g=S.game,el=$('#ov');
+  if(!g||!g.paused||!['play','count'].includes(S.scr)){el.innerHTML='';return}
+  el.innerHTML=`<div class="ov"><div class="panel pop" role="dialog" aria-modal="true" aria-labelledby="ph"><h2 id="ph">Paused</h2><p>The clock is stopped at ${fmt(M().left)}.</p>
+  ${g.confirm?`<p><b>Restart from scratch?</b> Scores go back to zero.</p><button class="btn red" data-a="rematch">Yes, restart</button><button class="btn sm" data-a="noConfirm">No, go back</button>`
+  :`<button class="btn red" data-a="resume">Resume</button><button class="btn sm" data-a="toggleTk">Silencer takeover: ${g.takeover!==false?'On':'Off'}</button><button class="btn sm" data-a="askRestart">Restart game</button><button class="btn sm" data-a="exit">Exit to main menu</button>`}</div></div>`;
+  el.querySelector('.btn')?.focus();
+}
+function render(){$('#app').innerHTML=V[S.scr]();overlay();save()}
+
+function readNames(){const a=$('#n0'),b=$('#n1');if(a)S.names=[a.value.trim()||'Crimson League',b.value.trim()||'Azure League']}
+const A={
+  setup(){S.prev=null;go('teams')},how(){S.prev=S.scr;go('how')},back(){go('menu')},menu(){readNames();go('menu')},
+  continue(){const g=G();if(g.m&&(S.prev==='play'||S.prev==='count')){g.paused=true;S.scr='play'}else S.scr=S.prev||'brief';render()},
+  toMode(){readNames();go('mode')},
+  setMode(e){S.mode=e.dataset.v;S.time=DEF[S.mode].time;S.win=DEF[S.mode].win;render()},
+  toSettings(){go('settings')},
+  setTime(e){S.time=+e.dataset.v;render()},setWin(e){S.win=+e.dataset.v;render()},setFreq(e){S.freq=+e.dataset.v;render()},
+  setTk(e){S.takeover=e.dataset.v==='1';render()},
+  toggleTk(){const g=G();g.takeover=g.takeover===false;S.takeover=g.takeover;render()},
+  start(){newGame()},toBrief(){go('brief')},startMission(){startMission()},
+  got(){M().ph='rev';render()},pow(){resolve('ok')},oops(){resolve('no')},retreat(){resolve('pass')},
+  encOk(){M().enc=null;last=performance.now();render()},
+  pause(){if(S.scr==='count'){clearInterval(cdTimer);S.scr='play'}G().paused=true;G().confirm=false;render()},
+  resume(){G().paused=false;last=performance.now();render()},
+  askRestart(){G().confirm=true;render()},noConfirm(){G().confirm=false;render()},
+  exit(){S.prev='play';go('menu')},
+  rematch(){clearInterval(cdTimer);newGame()},
+  toAmb(){go('amb')},ambGot(){G().amb.ph='rev';render()},
+  ambPow(){const g=G();team(1-M().team).s++;M().steals++;ambNext()},ambOops(){ambNext()},
+  afterResults(){afterResults()},
+  toTb(){go('tb')},tbGot(){G().tb.ph='rev';render()},
+  tbRes(e){const g=G(),b=g.tb;b.res[b.turn]=e.dataset.v==='1';
+    if(b.turn===0){b.turn=1;b.ph='puz';b.p=draw();return go('handTb')}
+    if(b.res[0]!==b.res[1]){g.winner=b.res[0]?0:1;team(g.winner).s++;return go('victory')}
+    b.round++;b.turn=0;b.ph='puz';b.res=[null,null];b.p=draw();go('handTb')}
+};
+function ambNext(){const a=G().amb;a.k++;a.ph='puz';if(a.k>=a.list.length)return go('results');render()}
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=A[b.dataset.a];if(f)f(b)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.scr==='play'&&S.game&&!S.game.paused)A.pause()});
+
+const loop=()=>{
+  const now=performance.now(),g=S.game;
+  if(S.scr==='play'&&g&&g.m&&!g.paused&&!g.m.enc){
+    const m=g.m;m.left-=(now-last)/1000;
+    if(m.left<=0){m.left=0;endMission()}
+    else{const t=$('#tm'),b=$('#bar');if(t){t.textContent=fmt(m.left);b.firstChild.style.width=Math.min(100,m.left/m.total*100)+'%';b.classList.toggle('warn',m.left<=10)}}
+  }
+  last=now;requestAnimationFrame(loop);
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&S.scr==='play'&&S.game&&!S.game.paused){A.pause()}});
+
+const start=d=>{
+  const s=(d&&d.scr)?d:load();
+  if(s){S=Object.assign(fresh(),s);if(S.game&&S.game.m&&S.game.m.enc)S.game.m.enc.fresh=false;if(S.game&&S.game.m&&(S.scr==='count'||S.scr==='play')){S.scr='play';S.game.paused=true}}
+  render();last=performance.now();requestAnimationFrame(loop);
+};
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
