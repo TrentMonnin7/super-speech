@@ -120,7 +120,7 @@ const miss = async p => { await A(p, 'got'); await A(p, 'oops'); };
     await solve(p); assert.equal(await score(p), 4);
   });
 
-  await t('No Escape: RETREAT! locked, I GOT IT! / OOPS! still work, unlocked next puzzle', async p => {
+  await t('No Escape: RETREAT! locked, REVEAL / OOPS! still work, unlocked next puzzle', async p => {
     await startGame(p, { mode: 'rapid' });
     await force(p, 'noescape'); await miss(p); await A(p, 'encOk');
     assert.equal(await p.locator('[data-a="retreat"]').count(), 0);

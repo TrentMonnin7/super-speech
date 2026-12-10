@@ -38,9 +38,8 @@ p{margin:.4em 0}
 .btn.sm{font-size:21px;min-height:52px;padding:10px}
 .red{background:var(--red);color:#fff}.blue{background:var(--blue);color:#fff}.gold{background:var(--gold)}.ink{background:var(--k);color:var(--cream)}
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
-.row2.gr{grid-template-columns:minmax(0,1fr)}
-/* shorter screens: RETREAT! beside I GOT IT! so both stay on screen */
-@media(max-height:760px){.row2.gr{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:14px}.row2.gr .btn.sm{min-height:64px}}
+/* RETREAT! on the left, REVEAL on the right */
+.row2.gr{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:14px}.row2.gr .btn.sm{min-height:64px}
 label{display:block;font-size:16px;margin:0 0 4px}
 input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px solid var(--k);background:#fff;color:var(--k);min-height:52px}
 .opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px}
@@ -72,7 +71,7 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .dots i{width:20px;height:20px;border:3px solid var(--k);border-radius:50%;background:#fff}
 .dots .ok{background:var(--blue)}.dots .no{background:var(--crim)}.dots .cur{background:var(--gold)}
 .bubble{position:relative;background:#fff;border:4px solid var(--k);border-radius:50%/44%;min-height:min(40vh,330px);display:grid;place-items:center;text-align:center;padding:36px 10%;margin:4px 0 38px}
-/* short phones (iPhone SE): keep I GOT IT! and RETREAT! on screen without scrolling */
+/* short phones (iPhone SE): keep REVEAL and RETREAT! on screen without scrolling */
 @media(max-height:700px){.bubble{min-height:30vh;padding:26px 9%;margin-bottom:32px}.bubble::after{bottom:-32px;height:54px}.bubble::before{bottom:-23px;height:45px}}
 /* landscape phones: puzzle bubble on the left, scores, clock and buttons on the right, so nothing needs scrolling mid-mission */
 @media(orientation:landscape) and (max-height:520px){
@@ -84,7 +83,7 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .scr:has(>.bubble)>.end{margin-top:0;align-self:end;padding-top:0}
 .scr:has(>.bubble) .ans{padding:6px 10px}.scr:has(>.bubble) .ans b{font-size:clamp(22px,3.6vw,32px)}
 .scr:has(>.bubble) .btn{min-height:52px;padding:8px 10px;font-size:22px}
-.scr:has(>.bubble) .row2.gr{grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.scr:has(>.bubble) .row2.gr{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr)}
 .scr:has(>.bubble) .note{display:none}
 .scr:has(>.bubble) .row2.gr .btn.sm{font-size:19px;letter-spacing:.02em;padding:8px 4px}
 .land{flex-direction:row;align-items:center;gap:22px}
@@ -460,7 +459,7 @@ how(){const art=(src,pos,alt)=>`<img class="pa" src="${src}" style="object-posit
   <div class="demo"><span class="sb xl">KNOW EYE DEER</span><span class="arrow" aria-hidden="true">➜</span><span class="sb xl pow">NO IDEA!</span></div>
   <p class="cb br">Step 2: the rest of the team, the <b>Sidekicks</b>, shout guesses until the real phrase pops out.</p></section>
  <section class="pn w"><p class="cb tl">Step 3: the buttons. Honor system, heroes!</p>
-  <div class="keys"><div><span class="k gold">I GOT IT!</span><small>Final guess made? Show the answer.</small></div><div><span class="k blue">POW!</span><small>You said it first: 1 Hero Point.</small></div><div><span class="k ink">OOPS!</span><small>Wrong guess: no points.</small></div><div><span class="k">RETREAT!</span><small>Skip it. The answer stays secret.</small></div></div></section>
+  <div class="keys"><div><span class="k gold">REVEAL</span><small>Final guess made? Show the answer.</small></div><div><span class="k blue">POW!</span><small>You said it first: 1 Hero Point.</small></div><div><span class="k ink">OOPS!</span><small>Wrong guess: no points.</small></div><div><span class="k">RETREAT!</span><small>Skip it. The answer stays secret.</small></div></div></section>
  <section class="pn dots-r"><h3 class="pt">Classic Missions</h3><p>3 phrases, 90 seconds. Crack all 3 for a speed bonus:</p><table class="bonus"><tr><td>Half the clock or more left</td><td>+3</td></tr><tr><td>A quarter or more</td><td>+2</td></tr><tr><td>Less than that</td><td>+1</td></tr></table><p class="sm">First to 30.</p></section>
  <section class="pn dots-b"><h3 class="pt">Rapid Fire</h3><p>60 seconds. Crack as many as you can, 1 point each. Retreat as often as you like.</p><p>No steals, no bonus.</p><p class="sm">First to 50.</p></section>
  <section class="pn w">${art('team-red.jpg','50% 30%','The red Hero League')}${burst('#d7262e','#f6c026','AMBUSH!').replace('class="burst"','class="burst tr"')}<p class="cb bl">Classic only: phrases you Retreated from or ran out of time on go to the rival league. One guess each, 1 point per steal.</p></section>
@@ -494,7 +493,7 @@ handoff(){const g=G(),i=g.active,t=team(i);return `<div class="scr pop"><div cla
 brief(){const g=G(),t=team(g.active),n=g.played[g.active]+1;return `<div class="scr pop">${scores(g.active)}<span class="cap">Mission ${n} · ${esc(t.n)}</span>
  <h2>${g.mode==='classic'?'Three scrambled phrases':'Rapid Fire'}</h2>
  <div class="panel"><div class="line" style="border:0"><span>Mode</span><b>${g.mode==='classic'?'Classic Missions':'Rapid Fire'}</b></div><div class="line"><span>Clock</span><b>${fmt(g.time)}</b></div><div class="line"><span>Playing to</span><b>${g.win} points</b></div><div class="line"><span>Encounters</span><b>${(FREQ.find(f=>f[1]===g.freq)||[g.freq+'%'])[0]}</b></div><div class="line"><span>Puzzles</span><b>${mixLabel(g)}</b></div></div>
- <p>Lead Hero: read each phrase out loud. Make your final guess <b>before</b> you tap I GOT IT!</p>
+ <p>Lead Hero: read each phrase out loud. Make your final guess <b>before</b> you tap REVEAL.</p>
  <div class="pass slim" style="--tc:${TC[g.active].hex}">${heroArt('brief',g.active,g.played[g.active])}</div>
  <div class="end"><button class="btn ${TC[g.active].k}" data-a="startMission">Start mission</button></div></div>`},
 count(){return `<div class="scr"><div class="center"><p class="bang" style="font-size:28px">${esc(team(G().active).n)}, get ready…</p><div class="big pop" aria-live="assertive">${G().cd}</div></div></div>`},
@@ -507,8 +506,8 @@ play(){const g=G(),m=M();if(m.enc&&ENC)return V.enc();
  <div class="meta">${prog}</div>${fx}
  <div class="bubble ${m.ph==='rev'?'rev':'pop'}"><div class="gab">${esc(p[1])}</div></div>
  ${m.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div>
- <div class="end"><div class="row2"><button class="btn blue" data-a="pow">POW!</button><button class="btn ink" data-a="oops">OOPS!</button></div><p class="note">POW! if your team said it before the reveal.</p></div>`
- :`<div class="end"><div class="row2 gr"><button class="btn gold" data-a="got">I GOT IT!</button>${locked?`<button class="btn sm" disabled aria-disabled="true">🔒 NO ESCAPE</button>`:`<button class="btn sm" data-a="retreat">RETREAT!</button>`}</div></div>`}</div>`},
+ <div class="end"><div class="row2"><button class="btn ink" data-a="oops">OOPS!</button><button class="btn blue" data-a="pow">POW!</button></div><p class="note">POW! if your team said it before the reveal.</p></div>`
+ :`<div class="end"><div class="row2 gr">${locked?`<button class="btn sm" disabled aria-disabled="true">🔒 NO ESCAPE</button>`:`<button class="btn sm" data-a="retreat">RETREAT!</button>`}<button class="btn gold" data-a="got">REVEAL</button></div></div>`}</div>`},
 enc(){const m=M(),e=m.enc,c=ENC.card(e.card),ti=m.team;
  if(c.type==='silencer'){const card=`<div class="enc vil ${e.fresh?'':'pop'}">${fullIMG(c.art)}
  <p class="bang strike">THE SILENCER STRIKES!</p><h2><span class="ico" aria-hidden="true">${c.icon}</span> ${esc(c.name)}</h2><p>${esc(c.description)}</p><p class="enc-note">${c.enforcement==='honor'?'Honor system, heroes.':'The game enforces this one.'} Clock paused at ${fmt(m.left)}.</p>
@@ -522,8 +521,8 @@ handAmb(){const g=G(),ri=1-M().team,r=team(ri);return `<div class="scr pop"><div
  <div class="end"><button class="btn ${TC[ri].k}" data-a="toAmb">I'm the Lead Hero</button></div></div>`},
 amb(){const g=G(),a=g.amb,p=PZ[a.list[a.k]],r=1-M().team;seen.mark(a.list[a.k],g.deck);return `<div class="scr">${scores(r)}<span class="cap">Ambush · steal ${a.k+1} of ${a.list.length}</span>
  <div class="bubble ${a.ph==='rev'?'rev':'pop'}"><div class="gab">${esc(p[1])}</div></div>
- ${a.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div><div class="end"><div class="row2"><button class="btn blue" data-a="ambPow">POW!</button><button class="btn ink" data-a="ambOops">OOPS!</button></div></div>`
- :`<div class="end"><button class="btn gold" data-a="ambGot">I GOT IT!</button><button class="btn sm" data-a="ambOops">RETREAT!</button></div>`}</div>`},
+ ${a.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div><div class="end"><div class="row2"><button class="btn ink" data-a="ambOops">OOPS!</button><button class="btn blue" data-a="ambPow">POW!</button></div></div>`
+ :`<div class="end"><div class="row2 gr"><button class="btn sm" data-a="ambOops">RETREAT!</button><button class="btn gold" data-a="ambGot">REVEAL</button></div></div>`}</div>`},
 results(){const g=G(),m=M(),t=team(m.team),r=team(1-m.team),ok=m.res.filter(x=>x==='ok').length;
  const lab={ok:'POW!',no:'OOPS!',pass:'Retreated',left:'Out of time',bomb:'Bomb went off'};
  return `<div class="scr pop">${scores(-1)}<span class="cap">Mission results</span><h2>${esc(t.n)} cracked ${ok} ${g.mode==='classic'?'of 3':'puzzle'+(ok===1?'':'s')}</h2>
@@ -537,8 +536,8 @@ handTb(){const g=G(),i=g.tb.turn,t=team(i);return `<div class="scr pop"><div cla
  <div class="end"><button class="btn ${TC[i].k}" data-a="toTb">I'm the Lead Hero</button></div></div>`},
 tb(){const g=G(),b=g.tb,p=PZ[b.p];seen.mark(b.p,g.deck);return `<div class="scr">${scores(b.turn)}<span class="cap">Final Showdown · ${esc(team(b.turn).n)}</span>
  <div class="bubble ${b.ph==='rev'?'rev':'pop'}"><div class="gab">${esc(p[1])}</div></div>
- ${b.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div><div class="end"><div class="row2"><button class="btn blue" data-a="tbRes" data-v="1">POW!</button><button class="btn ink" data-a="tbRes" data-v="0">OOPS!</button></div></div>`
- :`<div class="end"><button class="btn gold" data-a="tbGot">I GOT IT!</button></div>`}</div>`},
+ ${b.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div><div class="end"><div class="row2"><button class="btn ink" data-a="tbRes" data-v="0">OOPS!</button><button class="btn blue" data-a="tbRes" data-v="1">POW!</button></div></div>`
+ :`<div class="end"><button class="btn gold" data-a="tbGot">REVEAL</button></div>`}</div>`},
 victory(){const g=G(),w=team(g.winner),l=team(1-g.winner);return `<div class="scr pop"><div class="pass won" style="--tc:${TC[g.winner].hex};flex:none">${heroArt('win',g.winner,g.teams[0].s+g.teams[1].s)}<div class="stamp">${burst('#d7262e','#f6c026','POW!')}</div><div class="say" style="text-align:center"><h2 style="font-size:clamp(40px,12vw,60px)">${esc(w.n)}</h2><p class="tag" style="display:inline-block">Defenders of the City!</p></div></div><div class="center">
  <div class="panel" style="width:100%"><div class="line" style="border:0"><span>${esc(w.n)}</span><b>${w.s}</b></div><div class="line"><span>${esc(l.n)}</span><b>${l.s}</b></div><div class="line"><span>Missions each</span><b>${g.played[0]}</b></div></div>
  <p>The Silencer slinks back into the shadows… for now.</p></div>
@@ -666,7 +665,7 @@ function intro(){
   if(S.scr!=='menu'||!window.SSFlip)return;
   try{if(sessionStorage.getItem('ss-intro'))return;sessionStorage.setItem('ss-intro','1')}catch(e){return}
   music.intro=true;music.sync();
-  window.SSFlip.play({onDone(){music.intro=false;music.sync();$('[data-a="setup"]')?.focus({preventScroll:true})}});
+  window.SSFlip.play({finale:false,onDone(){music.intro=false;music.sync();$('[data-a="setup"]')?.focus({preventScroll:true})}});
 }
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }

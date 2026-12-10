@@ -71,7 +71,7 @@ puzzle, including in the Ambush steal phase, which never carries an effect.
 | Telepathy | The first word (multi-word answers only) |
 | Super Scanner | First and last letter of each word (`W__H G___T`) |
 | Double Impact | Puzzle points ×2 if cracked |
-| Super Speed | +2 if I GOT IT! is tapped within 5 seconds and the answer is right |
+| Super Speed | +2 if REVEAL is tapped within 5 seconds and the answer is right |
 
 The Silencer's "device takeover" glitch effect can be switched off in settings or from the pause
 menu. It is shorter with reduced motion, and you can tap it to skip it.

@@ -1,5 +1,5 @@
 // Layout: on every phone/tablet, portrait and landscape, each screen's main buttons are
-// on screen without scrolling (menu, brief, I GOT IT!/RETREAT!, POW!/OOPS!, Ambush, results, handoff).
+// on screen without scrolling (menu, brief, REVEAL/RETREAT!, POW!/OOPS!, Ambush, results, handoff).
 // Needs: python3 -m http.server 8766.  Run: node tests/layout.e2e.js
 const { chromium, devices } = require('playwright');
 const BASE = process.env.BASE || 'http://localhost:8766/';
