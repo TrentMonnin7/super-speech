@@ -236,16 +236,19 @@
   }
 
   /* ---------- asset build (once) ---------- */
-  let built = null;
-  function loadImg(src) {
-    return new Promise(res => { const i = new Image(); i.decoding = 'async'; i.onload = () => res(i); i.onerror = () => res(null); i.src = src; });
+  let built = null, readyNow = false;
+  // Pages are only 640x960, so the intro uses lighter copies in intro/ (h/x.jpg -> intro/h-x.jpg)
+  // and falls back to the full-size art if a copy is missing.
+  function loadImg(src, full) {
+    return new Promise(res => { const i = new Image(); i.decoding = 'async'; i.onload = () => res(i);
+      i.onerror = () => full ? res(null) : loadImg(src, true).then(res); i.src = full ? src : 'intro/' + src.replace(/\//g, '-'); });
   }
   const toURL = c => new Promise((res, rej) => { try { c.toBlob(b => b ? res(URL.createObjectURL(b)) : rej(new Error('blob')), 'image/jpeg', .86); } catch (e) { rej(e); } });
   function preload() {
     if (built) return built;
     built = (async () => {
       const fonts = doc.fonts ? Promise.race([Promise.all(['64px Bangers', '700 20px "Comic Neue"'].map(f => doc.fonts.load(f))), new Promise(r => setTimeout(r, 1200))]) : null;
-      const list = images(), loaded = await Promise.all(list.map(loadImg));
+      const list = images(), loaded = await Promise.all(list.map(s => loadImg(s)));
       await fonts;
       const imgs = {}; list.forEach((s, i) => { if (loaded[i]) imgs[s] = loaded[i]; });
       const make = fn => { const c = doc.createElement('canvas'); c.width = PW; c.height = PH; fn(c.getContext('2d')); return toURL(c); };
@@ -254,7 +257,7 @@
       await Promise.all([urls.cover, urls.inside, ...urls.pages].map(u => { const i = new Image(); i.src = u; return i.decode ? i.decode().catch(() => {}) : null; }));
       return urls;
     })();
-    built.catch(() => { built = null; });
+    built.then(() => { readyNow = true; }, () => { built = null; });
     return built;
   }
 
@@ -373,7 +376,8 @@
     function layout() {
       const vw = innerWidth, vh = innerHeight, portrait = vw < vh * 1.05;
       H = portrait ? Math.min(vh * .74, vw * .84 * 1.5) : Math.min(vh * .82, vw * .42 * 1.5);
-      W = H / 1.5;
+      // whole-pixel strips: fractional strip widths leave hairline seams between 3D layers
+      W = Math.floor(H / 1.5 / STRIPS) * STRIPS; H = W * 1.5;
       const x = portrait ? (vw - W) / 2 : vw / 2;
       const s = el.style;
       s.setProperty('--w', W + 'px'); s.setProperty('--h', H + 'px'); s.setProperty('--sw', (W / STRIPS) + 'px');
@@ -465,6 +469,7 @@
     return { skip: () => exit(true), el };
   }
 
-  const api = { play, preload, PAGES, THEMES, images };
+  // isReady(): pages are built, so a riffle can start at once with no loading pause
+  const api = { play, preload, isReady: () => readyNow, PAGES, THEMES, images };
   root.SSFlip = api;
 })(window);
