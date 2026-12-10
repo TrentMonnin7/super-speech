@@ -26,19 +26,50 @@ Game progress and settings are saved in the browser's local storage.
 
 Both leagues always play the same number of missions. Ties go to a Final Showdown.
 
-**Random encounters** (Off / 10 / 20 / 35 / 50%) can trigger between phrases:
+### Encounters
 
-- Superpowers: Super Speed, Time Warp, Heroic Boost, Double Trouble
-- Silencer encounters: Silence Ray, Power Drain, Cat Got Your Tongue?, Slow Motion,
-  Broken Record, Solo Mission
+Between puzzles (never during one) there is a chance of an encounter: Off 0%, Rare 10% (default),
+Occasional 20%, Frequent 35% or Chaotic 50%. An encounter is a 50/50 coin flip between a
+Silencer card and a Powerup card. A card that can't apply to the next puzzle is redrawn from the
+same side, and if none fits, the encounter is skipped. There are never two encounters in a row. The
+clock stops while the card is on screen. The effect starts when the puzzle appears and lasts that one
+puzzle, including in the Ambush steal phase, which never carries an effect.
 
-The Silencer's "device takeover" glitch effect can be switched off in settings or from the pause menu.
+| Silencer (9) | Rule | Enforced by |
+|---|---|---|
+| Silent Treatment | Whisper the puzzle | Honor |
+| Broken Record | Read it 3 times before any guesses | Honor |
+| One and Done | Read it aloud only once | Honor |
+| Tongue Tied | Teeth together (gently) while reading | Honor |
+| Sound Barrier | One hand over your mouth | Honor |
+| Lone Hero | Only the Lead Hero guesses | Honor |
+| Muted Hero | Lead Hero reads, Sidekicks guess | Honor |
+| No Escape | RETREAT! is locked | Game |
+| Time Bomb | 10-second countdown; if it runs out the puzzle is lost (steal-eligible in Classic) | Game |
+
+| Powerup (7) | Effect |
+|---|---|
+| X-Ray Vision | First letter of each word (`A • B • I • D`) |
+| Mind Reader | One non-filler word of the answer |
+| Super Intelligence | The answer's category |
+| Telepathy | The first word (multi-word answers only) |
+| Super Scanner | First and last letter of each word (`W__H G___T`) |
+| Double Impact | Puzzle points ×2 if cracked |
+| Super Speed | +2 if I GOT IT! is tapped within 5 seconds and the answer is right |
+
+The Silencer's "device takeover" glitch effect can be switched off in settings or from the pause
+menu. It is shorter with reduced motion, and you can tap it to skip it.
+
+To add or remove a card, edit `CARDS` in `encounters.js`. Each card has an id, name, type,
+description, effect, params, eligibility rule, enforcement, art and icon.
 
 ## Files
 
 | Path | What it is |
 |---|---|
-| `index.html` | The whole game: markup, styles, logic and the puzzle deck |
+| `index.html` | The game: markup, styles, logic and the puzzle deck |
+| `encounters.js` | Encounter engine: the 16 cards, roll, eligibility, hints, timers, scoring (no DOM) |
+| `tests/` | `node --test tests/encounters.test.js` (engine) and `node tests/e2e.js` (browser, needs `python3 -m http.server 8766`) |
 | `silencer.jpg`, `silencer-ray.jpg`, `silencer-shh.jpg` | The Silencer: menu portrait and encounter poses |
 | `team-red.jpg`, `team-blue.jpg`, `teams.jpg` | League art from the red-vs-blue group illustration |
 | `h/` | Individual hero poses (`r-` red league, `b-` blue league) |
@@ -46,10 +77,13 @@ The Silencer's "device takeover" glitch effect can be switched off in settings o
 ## Editing puzzles
 
 The deck is the `P` array near the top of the script in `index.html`. Each entry is
-`[id, 'Scrambled phrase', 'Answer']`, for example:
+`[id, 'Scrambled phrase', 'Answer', 'Category']`, for example:
 
 ```js
-[106,'Pee Suck Ache','Piece of cake'],
+[106,'Pee Suck Ache','Piece of cake','Food'],
 ```
+
+The category comes from the generator's metadata and feeds Super Intelligence (display names are in
+`CATEGORY_NAMES` in `encounters.js`). A puzzle with no category is simply never given that card.
 
 IDs must be unique and never reused. A saved game that points to a puzzle no longer in the deck is discarded on load. The deck holds 279 puzzles, all made by the generator in `generator/` and approved by hand (see `generator/data/approved.json`), and reshuffles if a game runs through all of them.
