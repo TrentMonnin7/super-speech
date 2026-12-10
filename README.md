@@ -68,8 +68,9 @@ description, effect, params, eligibility rule, enforcement, art and icon.
 | Path | What it is |
 |---|---|
 | `index.html` | The game: markup, styles, logic and the puzzle deck |
+| `flipbook.js` | Comic-book page-flip component: the intro (once per browser session, skippable, reduced-motion aware) and short riffles for transitions, e.g. `SSFlip.play({count:4, duration:650, cover:false, finale:false})` |
 | `encounters.js` | Encounter engine: the 16 cards, roll, eligibility, hints, timers, scoring (no DOM) |
-| `tests/` | `node --test tests/encounters.test.js` (engine) and `node tests/e2e.js` (browser, needs `python3 -m http.server 8766`) |
+| `tests/` | `node --test tests/encounters.test.js` (engine) and `node tests/e2e.js` and `node tests/intro.e2e.js` (browser, need `python3 -m http.server 8766`) |
 | `landing.jpg` | Landing-page art (title, both Hero Leagues and The Silencer) |
 | `silencer.jpg`, `silencer-ray.jpg`, `silencer-shh.jpg` | The Silencer: portrait and encounter poses |
 | `team-red.jpg`, `team-blue.jpg`, `teams.jpg` | League art from the red-vs-blue group illustration |
