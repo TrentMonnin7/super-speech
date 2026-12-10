@@ -285,7 +285,7 @@ const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const fmt=s=>{s=Math.ceil(Math.max(0,s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-const fresh=()=>({scr:'menu',prev:null,names:['Crimson League','Azure League'],mode:'classic',time:90,win:30,freq:10,takeover:true,music:true,diff:'mix',cats:null,game:null});
+const fresh=()=>({scr:'menu',prev:null,names:['Crimson League','Azure League'],mode:'classic',time:90,win:30,freq:10,takeover:true,music:true,riffle:true,diff:'mix',cats:null,game:null});
 let S=fresh(),cdTimer=null,last=0;
 
 function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d&&d.scr)return d}catch(e){}return null}
@@ -401,7 +401,7 @@ function afterResults(){
     if(a.s===b.s){g.tb={turn:0,res:[null,null],ph:'puz',p:draw(),round:1};return go('handTb')}
     g.winner=a.s>b.s?0:1;return go('victory');
   }
-  g.active=1-g.active;go('handoff');
+  g.active=1-g.active;go('handoff');riffle();
 }
 
 /* ---------- screens ---------- */
@@ -456,6 +456,7 @@ settings(){const o=(a,list,cur,lab)=>list.map(v=>{const [t,x]=Array.isArray(v)?v
  <h3 style="margin-top:14px">Categories</h3><div class="opts cats">${CATG.map(([k,t])=>`<button class="opt" data-a="togCat" data-v="${k}" aria-pressed="${!S.cats||S.cats.includes(k)}">${t}<small>${pool(S.diff,[k]).length}</small></button>`).join('')}</div>
  <p class="note" style="margin:10px 0 0;text-align:left">${pool(S.diff,S.cats).length} puzzles in this mix.${pool(S.diff,S.cats).length<MIN_POOL?` <b>Pick more categories or another difficulty: a game needs at least ${MIN_POOL}.</b>`:''}</p></div>
  <div class="panel field"><h3>Random encounters</h3><div class="opts">${FREQ.map(([t,x])=>`<button class="opt" data-a="setFreq" data-v="${x}" aria-pressed="${S.freq===x}">${t}<small>${x}%</small></button>`).join('')}</div></div>
+ <div class="panel field"><h3>Page-turn transitions</h3><p style="margin:0;font-size:15px">A quick comic-book page riffle when the game starts and when the phone is passed.</p><div class="opts"><button class="opt" data-a="setRiffle" data-v="1" aria-pressed="${S.riffle!==false}">On</button><button class="opt" data-a="setRiffle" data-v="0" aria-pressed="${S.riffle===false}">Off</button></div></div>
  <div class="panel field"><h3>Silencer takeover</h3><p style="margin:0;font-size:15px">Screen flicker, static and a card flip when The Silencer strikes. Turn off for flashing-sensitive players.</p><div class="opts"><button class="opt" data-a="setTk" data-v="1" aria-pressed="${S.takeover!==false}">On</button><button class="opt" data-a="setTk" data-v="0" aria-pressed="${S.takeover===false}">Off</button></div></div>
  <div class="end"><button class="btn red" data-a="start" ${pool(S.diff,S.cats).length<MIN_POOL?'disabled aria-disabled="true"':''}>Start the game</button><button class="btn sm" data-a="toMode">Back</button></div></div>`},
 handoff(){const g=G(),i=g.active,t=team(i);return `<div class="scr pop"><div class="pass" style="--tc:${TC[i].hex}">${heroArt('hand',i,missions())}<div class="stamp"><div class="shh">PSST!</div></div><div class="say"><h2>Pass the phone to ${esc(t.n)}</h2><p>Rival league, no peeking. ${esc(t.n)}, pick your Lead Hero.</p></div></div>
@@ -559,10 +560,17 @@ addEventListener('keydown',()=>{if(music.want()&&(!music.el||music.el.paused))mu
 document.addEventListener('visibilitychange',()=>music.sync());
 function render(){$('#app').innerHTML=V[S.scr]();overlay();save();music.sync()}
 
+// Quick silent page riffle between screens (a prototype: on/off in settings). The next
+// screen is drawn underneath at once; the riffle plays over it and fades away. Skipped
+// with reduced motion, when turned off, or if the comic pages aren't built yet.
+function riffle(){
+  if(S.riffle===false||!window.SSFlip||!SSFlip.isReady()||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  SSFlip.play({count:4,duration:650,cover:false,finale:false,skippable:false});
+}
 function mixLabel(g){const d=(DIFFS.find(x=>x[0]===(g.diff||'mix'))||DIFFS[0])[1],c=g.cats&&g.cats.length<CATG.length?(g.cats.length===1?CATG.find(x=>x[0]===g.cats[0])[1]:g.cats.length+' categories'):'All categories';return d+' · '+c}
 function readNames(){const a=$('#n0'),b=$('#n1');if(a)S.names=[a.value.trim()||'Crimson League',b.value.trim()||'Azure League']}
 const A={
-  setup(){S.prev=null;go('teams')},how(){S.prev=S.scr;go('how')},back(){go('menu')},menu(){readNames();go('menu')},
+  setup(){S.prev=null;go('teams');if(window.SSFlip&&S.riffle!==false&&!matchMedia('(prefers-reduced-motion: reduce)').matches)setTimeout(()=>SSFlip.preload().catch(()=>{}),300)},how(){S.prev=S.scr;go('how')},back(){go('menu')},menu(){readNames();go('menu')},
   continue(){const g=G();if(g.m&&(S.prev==='play'||S.prev==='count')){g.paused=true;S.scr='play'}else S.scr=S.prev||'brief';render()},
   toMode(){readNames();go('mode')},
   setMode(e){S.mode=e.dataset.v;S.time=DEF[S.mode].time;S.win=DEF[S.mode].win;render()},
@@ -572,7 +580,8 @@ const A={
   togCat(e){const k=e.dataset.v,all=CATG.map(c=>c[0]);let c=S.cats?S.cats.slice():all.slice();
     if(c.includes(k)){if(c.length>1)c=c.filter(x=>x!==k)}else c.push(k);
     S.cats=c.length===all.length?null:all.filter(x=>c.includes(x));render()},
-  start(){if(pool(S.diff,S.cats).length<MIN_POOL)return;newGame()},
+  start(){if(pool(S.diff,S.cats).length<MIN_POOL)return;newGame();riffle()},
+  setRiffle(e){S.riffle=e.dataset.v==='1';render()},
   setTk(e){S.takeover=e.dataset.v==='1';render()},
   toggleTk(){const g=G();g.takeover=g.takeover===false;S.takeover=g.takeover;render()},
   toBrief(){go('brief')},startMission(){startMission()},

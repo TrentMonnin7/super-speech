@@ -236,7 +236,7 @@
   }
 
   /* ---------- asset build (once) ---------- */
-  let built = null;
+  let built = null, readyNow = false;
   // Pages are only 640x960, so the intro uses lighter copies in intro/ (h/x.jpg -> intro/h-x.jpg)
   // and falls back to the full-size art if a copy is missing.
   function loadImg(src, full) {
@@ -257,7 +257,7 @@
       await Promise.all([urls.cover, urls.inside, ...urls.pages].map(u => { const i = new Image(); i.src = u; return i.decode ? i.decode().catch(() => {}) : null; }));
       return urls;
     })();
-    built.catch(() => { built = null; });
+    built.then(() => { readyNow = true; }, () => { built = null; });
     return built;
   }
 
@@ -468,6 +468,7 @@
     return { skip: () => exit(true), el };
   }
 
-  const api = { play, preload, PAGES, THEMES, images };
+  // isReady(): pages are built, so a riffle can start at once with no loading pause
+  const api = { play, preload, isReady: () => readyNow, PAGES, THEMES, images };
   root.SSFlip = api;
 })(window);
