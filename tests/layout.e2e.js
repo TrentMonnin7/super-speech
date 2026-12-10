@@ -10,7 +10,7 @@ const DEV = ['iPhone SE', 'iPhone 14', 'iPhone 14 Pro Max', 'Pixel 7', 'Galaxy S
     const c = await b.newContext({ ...devices[dev] }); const p = await c.newPage(); const out = {};
     await p.addInitScript(() => sessionStorage.setItem('ss-intro', '1')); await p.clock.install();
     await p.goto(BASE);
-    const bot = async (sel, k) => { const r = await p.evaluate(s => { const e = document.querySelector(s); return e ? [e.getBoundingClientRect().bottom, innerHeight] : null; }, sel);
+    const bot = async (sel, k) => { await p.evaluate(() => Promise.all(document.getAnimations().map(a => a.finished.catch(() => {})))); const r = await p.evaluate(s => { const e = document.querySelector(s); return e ? [e.getBoundingClientRect().bottom, innerHeight] : null; }, sel);
       if (r) out[k] = Math.max(out[k] ?? -1e9, Math.round(r[0] - r[1])); };
     await bot('[data-a="how"]', 'menu');
     for (const a of ['setup', 'toMode']) await p.click(`[data-a="${a}"]`);

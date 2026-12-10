@@ -136,6 +136,13 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .res{display:grid;gap:6px;font-size:15px}
 .res div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;background:#fff;border:2px solid var(--k);padding:6px 10px}
 .res em{font-style:normal;white-space:nowrap}
+.res div{grid-template-columns:minmax(0,1fr) auto auto;align-items:center}
+.flag{font:700 15px/1 inherit;font-family:inherit;min-width:44px;min-height:40px;margin:-4px -6px -4px 0;padding:0 8px;background:none;border:2px solid transparent;color:#6b6470;cursor:pointer;white-space:nowrap}
+.flag.on{background:var(--gold);border-color:var(--k);color:var(--k)}
+.flag:focus-visible{outline:3px solid var(--blue)}
+.flagq{margin:0;font-size:17px;line-height:1.35}
+/* results can run long (flag hint, steals): Continue stays pinned in view */
+.scr:has(>.res)>.end{position:sticky;bottom:0;z-index:5;background:var(--paper);margin:0 -16px;padding:8px 16px max(8px,env(safe-area-inset-bottom));box-shadow:0 -6px 12px -8px rgba(0,0,0,.35)}
 .sil-art{margin:0;border:4px solid var(--k);box-shadow:6px 6px 0 var(--k);background:var(--pur);overflow:hidden}
 .sil-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .menu-art{position:relative}
@@ -530,7 +537,8 @@ results(){const g=G(),m=M(),t=team(m.team),r=team(1-m.team),ok=m.res.filter(x=>x
  ${g.mode==='classic'?`<div class="line"><span>Speed bonus</span><b>${m.bonus?'+'+m.bonus:'none'}</b></div>`:''}
  ${m.enc_pts?`<div class="line"><span>Super Speed bonus</span><b>+${m.enc_pts}</b></div>`:''}
  ${g.mode==='classic'?`<div class="line"><span>Steals by ${esc(r.n)}</span><b>+${m.steals}</b></div>`:''}</div>
- <div class="res">${m.log.map(l=>`<div><span>${esc(PZ[l.id][2])}</span><em>${lab[l.r]}${l.x&&l.r==='ok'?' ×2':''}${l.bonus?' +'+l.bonus:''}</em></div>`).join('')}</div>
+ <div class="res">${m.log.map(l=>{const f=flags.get()[l.id];return `<div><span>${esc(PZ[l.id][2])}</span><em>${lab[l.r]}${l.x&&l.r==='ok'?' ×2':''}${l.bonus?' +'+l.bonus:''}</em><button class="flag${f?' on':''}" data-a="flag" data-v="${l.id}" aria-label="${f?'Flagged as '+FLAG_WHY[f.r].toLowerCase()+'. Change or remove the flag':'Flag this puzzle'}">${f?'⚑ '+FLAG_WHY[f.r]:'⚑'}</button></div>`}).join('')}</div>
+ ${m.log.length?'<p class="note">Bad puzzle or too easy? Tap ⚑ to flag it for review.</p>':''}
  <div class="end"><button class="btn red" data-a="afterResults">Continue</button></div></div>`},
 handTb(){const g=G(),i=g.tb.turn,t=team(i);return `<div class="scr pop"><div class="pass" style="--tc:${TC[i].hex}"><div class="both" role="img" aria-label="The red and blue Hero Leagues face off"></div><div class="stamp"><div class="shh">TIE!</div></div><div class="say"><h2>Final Showdown, round ${g.tb.round}</h2><p>Dead even at ${team(0).s}. ${esc(t.n)}, pass the phone to your Lead Hero. One puzzle, no clock.</p></div></div>
  <div class="end"><button class="btn ${TC[i].k}" data-a="toTb">I'm the Lead Hero</button></div></div>`},
@@ -546,6 +554,13 @@ victory(){const g=G(),w=team(g.winner),l=team(1-g.winner);return `<div class="sc
 
 function overlay(){
   const g=S.game,el=$('#ov');
+  if(flagFor!=null&&S.scr==='results'&&PZ[flagFor]){const p=PZ[flagFor],f=flags.get()[flagFor];
+    el.innerHTML=`<div class="ov"><div class="panel pop" role="dialog" aria-modal="true" aria-labelledby="fh"><h2 id="fh">Flag this puzzle</h2>
+    <p class="flagq"><b>${esc(p[1])}</b><br>${esc(p[2])}</p>
+    ${Object.entries(FLAG_WHY).map(([k,t])=>`<button class="btn ${f&&f.r===k?'gold':'sm'}" data-a="flagSet" data-v="${k}" aria-pressed="${!!f&&f.r===k}">${t}</button>`).join('')}
+    ${f?'<button class="btn sm" data-a="flagSet" data-v="">Remove flag</button>':''}<button class="btn sm" data-a="flagClose">Cancel</button>
+    <p class="note" style="margin:0">Flags go to the game's owner for review. Nothing changes in the deck by itself.</p></div></div>`;
+    el.querySelector('.btn')?.focus();return}
   if(!g||!g.paused||!['play','count'].includes(S.scr)){el.innerHTML='';return}
   el.innerHTML=`<div class="ov"><div class="panel pop" role="dialog" aria-modal="true" aria-labelledby="ph"><h2 id="ph">Paused</h2><p>The clock is stopped at ${fmt(M().left)}.</p>
   ${g.confirm?`<p><b>Restart from scratch?</b> Scores go back to zero.</p><button class="btn red" data-a="rematch">Yes, restart</button><button class="btn sm" data-a="noConfirm">No, go back</button>`
@@ -601,6 +616,34 @@ function riffle(){
   if(S.riffle===false||!window.SSFlip||!SSFlip.isReady()||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   SSFlip.play({count:4,duration:650,cover:false,finale:false,skippable:false});
 }
+// Puzzle flags: players mark a puzzle as bad or too easy on the results screen. Each phone
+// remembers its own flags (ss-flags) and sends them to the artifact's db, collection "flags",
+// one document per flag, readable only by the owner. Flags waiting to be sent are retried on
+// every start. Nothing in the deck changes because of a flag.
+const FLAG_WHY={bad:'Bad puzzle',easy:'Too easy'};
+let flagFor=null,flagDb;
+const flags={
+  get(){try{return JSON.parse(localStorage.getItem('ss-flags')||'{}')}catch(e){return{}}},
+  put(o){try{localStorage.setItem('ss-flags',JSON.stringify(o))}catch(e){}},
+  set(id,r){const o=this.get(),old=o[id];
+    if(old&&old.doc)(o._del=o._del||[]).push(old.doc);
+    if(r)o[id]={r,at:new Date().toISOString(),doc:null};else delete o[id];
+    this.put(o);this.sync()},
+  db(){return flagDb||(flagDb=window.claude?.use?window.claude.use('db').catch(()=>null):Promise.resolve(null))},
+  async sync(){
+    if(this.busy)return;this.busy=true;
+    try{const db=await this.db();if(!db)return;
+      let o=this.get();
+      for(const d of o._del||[]){try{await db.doc('flags/'+d).delete()}catch(e){}o=this.get();o._del=(o._del||[]).filter(x=>x!==d);this.put(o)}
+      for(const [id,f] of Object.entries(this.get())){
+        if(id==='_del'||f.doc||!PZ[id])continue;
+        const doc=id+'-'+Math.random().toString(36).slice(2,10),p=PZ[id];
+        await db.doc('flags/'+doc).set({puzzle:+id,text:p[1],answer:p[2],category:p[3]||'',difficulty:p[4]||'',reason:f.r,at:f.at});
+        o=this.get();if(o[id]&&o[id].at===f.at){o[id].doc=doc;this.put(o)}else{(o._del=o._del||[]).push(doc);this.put(o)}
+      }
+    }catch(e){}finally{this.busy=false}
+  }
+};
 function mixLabel(g){const d=(DIFFS.find(x=>x[0]===(g.diff||'mix'))||DIFFS[0])[1],c=g.cats&&g.cats.length<CATG.length?(g.cats.length===1?CATG.find(x=>x[0]===g.cats[0])[1]:g.cats.length+' categories'):'All categories';return d+' · '+c}
 function readNames(){const a=$('#n0'),b=$('#n1');if(a)S.names=[a.value.trim()||'Crimson League',b.value.trim()||'Azure League']}
 const A={
@@ -616,6 +659,8 @@ const A={
     S.cats=c.length===all.length?null:all.filter(x=>c.includes(x));render()},
   start(){if(pool(S.diff,S.cats).length<MIN_POOL)return;newGame();riffle()},
   setRiffle(e){S.riffle=e.dataset.v==='1';render()},
+  flag(e){flagFor=+e.dataset.v;render()},flagClose(){const id=flagFor;flagFor=null;render();$(`[data-a="flag"][data-v="${id}"]`)?.focus()},
+  flagSet(e){const id=flagFor;flags.set(id,e.dataset.v||null);flagFor=null;render();$(`[data-a="flag"][data-v="${id}"]`)?.focus()},
   setTk(e){S.takeover=e.dataset.v==='1';render()},
   toggleTk(){const g=G();g.takeover=g.takeover===false;S.takeover=g.takeover;render()},
   toBrief(){go('brief')},startMission(){startMission()},
@@ -659,6 +704,7 @@ const start=d=>{
   const s=(d&&d.scr)?d:load();
   if(s){S=Object.assign(fresh(),s);if(S.game&&!(S.game.deck||[]).every(id=>PZ[id])){S.game=null;S.scr='menu'}if(S.game&&S.game.m){const m=S.game.m;if(m.enc&&!(ENC&&ENC.card(m.enc.card)))m.enc=null;if(m.fx&&!(ENC&&ENC.card(m.fx.id)))m.fx=null;if(m.enc)m.enc.fresh=false}if(S.game&&S.game.m&&(S.scr==='count'||S.scr==='play')){S.scr='play';S.game.paused=true}}
   intro();render();last=performance.now();requestAnimationFrame(loop);
+  setTimeout(()=>flags.sync(),1500);
 };
 // Comic-book intro: once per browser session, only when the game opens on the landing page.
 function intro(){

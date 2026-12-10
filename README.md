@@ -36,6 +36,15 @@ and Jobs, School & Fun. Each choice shows how many puzzles it holds. A mix needs
 **No repeats:** the browser remembers which puzzles have been shown (`ss-seen` in local storage).
 New games deal unseen puzzles first, and the memory resets once every puzzle in the mix has been seen.
 
+### Flagging puzzles
+
+After each mission the results screen lists every puzzle played, each with a ⚑ button. Tapping it
+asks for a reason: **Bad puzzle** or **Too easy** (the flag can be changed or removed later from the
+same screen). Each phone remembers its own flags (`ss-flags` in local storage) and sends them to the
+artifact's database, collection `flags`, one document per flag:
+`{puzzle, text, answer, category, difficulty, reason, at}`. Flags made offline are sent the next time
+the game opens. Flags are for review only: nothing in the deck changes because of one.
+
 ### Page-turn transitions (prototype)
 
 A quick, silent comic-book page riffle plays when a game starts and when the phone is passed between

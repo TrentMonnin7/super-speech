@@ -216,6 +216,43 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     assert.equal(await q.getAttribute('[data-a="setTime"][data-v="60"]', 'aria-pressed'), 'true', 'mission time kept');
   });
 
+  await t('Flags: flag a puzzle on the results screen, change it, remove it; sent to the artifact db', async p => {
+    await p.evaluate(() => { window.__db = {}; window.__ops = [];      // stand-in for the artifact db
+      window.claude = { use: async n => n !== 'db' ? null : { doc: path => ({
+        set: async d => { window.__ops.push('set'); window.__db[path] = d; },
+        delete: async () => { window.__ops.push('del'); delete window.__db[path]; } }) } }; });
+    await setup(p); await mission(p); await pow(p); await oops(p); await pow(p);
+    const first = await p.getAttribute('[data-a="flag"]', 'data-v');
+    await p.click(`[data-a="flag"][data-v="${first}"]`);
+    assert.match(await p.innerText('#ov'), /Flag this puzzle/);
+    await A(p, 'flagSet', 'easy');
+    assert.equal(await p.innerText(`[data-a="flag"][data-v="${first}"]`), '⚑ Too easy');
+    await p.waitForFunction(() => Object.keys(window.__db).length === 1);
+    let docs = Object.values(await p.evaluate(() => window.__db));
+    assert.equal(docs[0].reason, 'easy'); assert.equal(docs[0].puzzle, +first); assert.ok(docs[0].text && docs[0].answer);
+    await p.click(`[data-a="flag"][data-v="${first}"]`); await A(p, 'flagSet', 'bad');     // change the reason
+    await p.waitForFunction(() => Object.values(window.__db).length === 1 && Object.values(window.__db)[0].reason === 'bad');
+    await p.click(`[data-a="flag"][data-v="${first}"]`); await A(p, 'flagSet', '');        // remove it
+    await p.waitForFunction(() => Object.keys(window.__db).length === 0);
+    assert.equal(await p.innerText(`[data-a="flag"][data-v="${first}"]`), '⚑');
+    await p.click(`[data-a="flag"][data-v="${first}"]`); await A(p, 'flagClose');           // cancel changes nothing
+    assert.equal(await p.innerText('#ov'), '');
+  });
+
+  await t('Flags made with no connection are kept on the phone and sent on the next start', async p => {
+    await setup(p); await mission(p); await pow(p); await pow(p); await pow(p);
+    const id = await p.getAttribute('[data-a="flag"]', 'data-v');
+    await p.click(`[data-a="flag"][data-v="${id}"]`); await A(p, 'flagSet', 'bad');           // no window.claude here
+    assert.equal(JSON.parse(await p.evaluate(() => localStorage.getItem('ss-flags')))[id].doc, null);
+    const q = await p.context().newPage();
+    await q.addInitScript(() => { window.__db = {}; window.claude = { use: async n => n !== 'db' ? null : { doc: path => ({
+      set: async d => { window.__db[path] = d; }, delete: async () => {} }) } }; });
+    await q.clock.install(); await q.goto(BASE); await q.clock.runFor(2000);
+    await q.waitForFunction(() => Object.keys(window.__db).length === 1);
+    assert.equal(Object.values(await q.evaluate(() => window.__db))[0].reason, 'bad');
+    assert.ok(JSON.parse(await q.evaluate(() => localStorage.getItem('ss-flags')))[id].doc, 'marked as sent');
+  });
+
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);
 })();
