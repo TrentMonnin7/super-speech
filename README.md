@@ -26,6 +26,22 @@ Game progress and settings are saved in the browser's local storage.
 
 Both leagues always play the same number of missions. Ties go to a Final Showdown.
 
+### Puzzle mix
+
+In settings, players pick a **difficulty** (Mixed, Easy, Medium, Hard or Expert) and any number of
+**categories**. The categories are grouped as Heroes & Pop Culture, Food & Drink, Sayings, Around the House, Places & Nature,
+and Jobs, School & Fun. Each choice shows how many puzzles it holds. A mix needs at least 12 puzzles
+(`MIN_POOL`), so Start is disabled below that. Puzzles without a rating only appear in Mixed.
+
+**No repeats:** the browser remembers which puzzles have been shown (`ss-seen` in local storage).
+New games deal unseen puzzles first, and the memory resets once every puzzle in the mix has been seen.
+
+### Page-turn transitions (prototype)
+
+A quick, silent comic-book page riffle plays when a game starts and when the phone is passed between
+missions. It can be turned On/Off in settings, is skipped under reduced motion, and only plays once the
+pages are already built, so it never waits on loading.
+
 ### Encounters
 
 Between puzzles (never during one) there is a chance of an encounter: Off 0%, Rare 10% (default),
@@ -71,8 +87,9 @@ description, effect, params, eligibility rule, enforcement, art and icon.
 | `flipbook.js` | Comic-book page-flip component: the intro (once per browser session, skippable, reduced-motion aware) and short riffles for transitions, e.g. `SSFlip.play({count:4, duration:650, cover:false, finale:false})` |
 | `sfx/heroic-arrival.mp3` | Theme music "Heroic Arrival" (made with Suno, supplied by the game's owner). Loops on the landing, How to play, setup and victory screens, never during a game; toggle top right, remembered |
 | `encounters.js` | Encounter engine: the 16 cards, roll, eligibility, hints, timers, scoring (no DOM) |
-| `tests/` | `node --test tests/encounters.test.js` (engine) and `node tests/e2e.js`, `node tests/intro.e2e.js` and `node tests/music.e2e.js` (browser, need `python3 -m http.server 8766`) |
-| `landing.jpg` | Landing-page art (title, both Hero Leagues and The Silencer) |
+| `tests/` | `tests/run-all.sh` runs everything: the engine tests (`node --test`), then the browser suites `game.e2e.js` (scoring, steals, modes, puzzle mix), `e2e.js` (encounters), `intro.e2e.js`, `music.e2e.js`, `riffle.e2e.js` and `layout.e2e.js` (every screen's buttons fit on 9 phones/tablets, portrait and landscape). `loadtime.js` measures a first visit on throttled 4G and slow networks |
+| `landing.jpg`, `landing-1024.jpg` | Landing-page art (title, both Hero Leagues and The Silencer); the 1024px copy is served to phones |
+| `intro/` | Lighter copies of the art used by the intro, so it starts sooner |
 | `silencer.jpg`, `silencer-ray.jpg`, `silencer-shh.jpg` | The Silencer: portrait and encounter poses |
 | `team-red.jpg`, `team-blue.jpg`, `teams.jpg` | League art from the red-vs-blue group illustration |
 | `h/` | Individual hero poses (`r-` red league, `b-` blue league) |
@@ -80,10 +97,10 @@ description, effect, params, eligibility rule, enforcement, art and icon.
 ## Editing puzzles
 
 The deck is the `P` array near the top of the script in `index.html`. Each entry is
-`[id, 'Scrambled phrase', 'Answer', 'Category']`, for example:
+`[id, 'Scrambled phrase', 'Answer', 'Category', 'Difficulty']`, where difficulty is `E`, `M`, `H`, `X` (Expert) or `''` for unrated, for example:
 
 ```js
-[106,'Pee Suck Ache','Piece of cake','Food'],
+[106,'Pee Suck Ache','Piece of cake','Expression','X'],
 ```
 
 The category comes from the generator's metadata and feeds Super Intelligence (display names are in

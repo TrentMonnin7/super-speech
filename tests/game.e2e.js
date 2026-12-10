@@ -205,6 +205,17 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     assert.equal(new Set(third.map(d => d[0])).size, 12);
   });
 
+  await t('A saved game the code cannot draw opens the menu (settings kept), not a blank page', async p => {
+    await setup(p, { time: 60 });
+    await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('bubble-trouble-v1'));
+      s.scr = 'victory'; delete s.game.winner; s.game.teams = []; localStorage.setItem('bubble-trouble-v1', JSON.stringify(s)); });
+    const q = await p.context().newPage();             // a fresh tab, as after the browser was closed
+    await q.goto(BASE);
+    assert.equal(await q.locator('[data-a="setup"]').count(), 1, 'menu shown');
+    await q.click('[data-a="setup"]'); await q.click('[data-a="toMode"]'); await q.click('[data-a="toSettings"]');
+    assert.equal(await q.getAttribute('[data-a="setTime"][data-v="60"]', 'aria-pressed'), 'true', 'mission time kept');
+  });
+
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);
 })();
