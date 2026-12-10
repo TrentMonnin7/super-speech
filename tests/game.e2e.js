@@ -73,7 +73,7 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     await A(p, 'ambGot'); await A(p, 'ambPow');  // steal one
     await A(p, 'ambGot'); await A(p, 'ambOops'); // miss one
     const r = await text(p);
-    assert.match(r, /Steals by Azure League\s*\+1/); assert.match(r, /Retreated/); assert.match(r, /Out of time/);
+    assert.match(r, /Steals by Crimson League\s*\+1/); assert.match(r, /Retreated/); assert.match(r, /Out of time/);
     assert.deepEqual(await scores(p), [1, 1]);
   });
 
@@ -99,12 +99,12 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     await setup(p, { win: 10 });
     const perfect = async () => { await mission(p); await pow(p); await pow(p); await pow(p); await A(p, 'afterResults'); };
     const blank = async () => { await mission(p); await oops(p); await oops(p); await oops(p); await A(p, 'afterResults'); };
-    await perfect();  // red 6
-    await blank();    // blue 0
-    await perfect();  // red 12, already past 10 ... but blue still owed a mission
-    assert.match(await text(p), /Pass the phone to Azure League/);
+    await perfect();  // blue 6
+    await blank();    // red 0
+    await perfect();  // blue 12, already past 10 ... but red still owed a mission
+    assert.match(await text(p), /Pass the phone to Crimson League/);
     await blank();
-    assert.match(await text(p), /Crimson League[\s\S]*Defenders of the City/);
+    assert.match(await text(p), /Azure League[\s\S]*Defenders of the City/);
     assert.match(await text(p), /Missions each\s*2/);
   });
 
@@ -120,7 +120,7 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     await A(p, 'toTb'); await A(p, 'tbGot'); await A(p, 'tbRes', 0);
     await A(p, 'toTb'); await A(p, 'tbGot'); await A(p, 'tbRes', 1);
     const r = await text(p);
-    assert.match(r, /Azure League[\s\S]*Defenders of the City/); assert.match(r, /Azure League\s*13/);
+    assert.match(r, /Crimson League[\s\S]*Defenders of the City/); assert.match(r, /Crimson League\s*13/);
   });
 
   await t('Pause stops the clock; reload mid-mission comes back paused at the same time', async p => {

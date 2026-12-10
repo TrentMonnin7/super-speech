@@ -146,10 +146,19 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .sil-art{margin:0;border:4px solid var(--k);box-shadow:6px 6px 0 var(--k);background:var(--pur);overflow:hidden}
 .sil-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .menu-art{position:relative}
-.mus{position:absolute;z-index:50;right:max(10px,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top));font:400 18px/1 Bangers,Impact,sans-serif;letter-spacing:.05em;background:var(--gold);color:var(--k);border:3px solid var(--k);box-shadow:3px 3px 0 var(--k);padding:8px 10px 6px;cursor:pointer;transform:rotate(-2deg);touch-action:manipulation}
-.mus[aria-pressed=false]{background:var(--paper);color:#6b6470}
-.mus:active{transform:rotate(-2deg) translate(2px,2px);box-shadow:1px 1px 0 var(--k)}
-.mus:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+.mus{position:absolute;z-index:50;right:max(10px,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top));display:flex;align-items:center;gap:6px;background:var(--gold);color:var(--k);border:3px solid var(--k);box-shadow:3px 3px 0 var(--k);padding:0 10px 0 2px;transform:rotate(-2deg)}
+.mus[hidden]{display:none}
+.mus.off{background:var(--paper);color:#6b6470}
+.mus button{font:400 18px/1 Bangers,Impact,sans-serif;letter-spacing:.05em;color:inherit;background:none;border:0;padding:8px 6px 6px 8px;min-width:52px;text-align:left;cursor:pointer;touch-action:manipulation}
+.mus button:active{transform:translate(1px,1px)}
+.mus button:focus-visible,.mus input:focus-visible{outline:4px solid var(--blue);outline-offset:2px}
+.mus input{-webkit-appearance:none;appearance:none;width:88px;height:24px;min-height:0;padding:0;border:0;margin:0;background:transparent;cursor:pointer;touch-action:none}
+.mus input::-webkit-slider-runnable-track{height:8px;border:2px solid var(--k);background:linear-gradient(90deg,var(--k) var(--v,70%),#fff8e6 0)}
+.mus input::-moz-range-track{height:4px;border:2px solid var(--k);background:#fff8e6}
+.mus input::-moz-range-progress{height:4px;background:var(--k)}
+.mus input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;margin-top:-8px;border-radius:50%;background:var(--red);border:3px solid var(--k)}
+.mus input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--red);border:3px solid var(--k)}
+.mus.off input::-webkit-slider-thumb{background:#bdb6a8}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .land{justify-content:center;gap:clamp(16px,4vh,30px)}
 .land-art{margin:0 -16px;line-height:0}.land-art img{display:block;width:100%;height:auto}
@@ -173,8 +182,8 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .team-art{margin:0;border:4px solid var(--k);box-shadow:5px 5px 0 var(--tc);overflow:hidden;background:var(--tc)}
 .team-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
-.pick .team-art{height:auto;aspect-ratio:1/1;max-height:min(30vh,250px);width:100%}
-.pick .team-art img{object-position:50% 30%}
+.pick .team-art{height:auto;aspect-ratio:3/2;width:100%}
+.pick .team-art img{object-position:50% 50%}
 .pick .tl{display:inline-block;background:var(--tc);color:#fff;border:3px solid var(--k);font:400 20px Bangers,Impact,sans-serif;letter-spacing:.05em;padding:2px 10px;margin:10px 0 6px;transform:rotate(-2deg)}
 .pick input{border-color:var(--tc);border-width:4px}
 .pass{flex:1;display:flex;flex-direction:column;position:relative}
@@ -289,7 +298,7 @@ ul{margin:4px 0;padding-left:20px}li{margin:4px 0}
 <div id="app"><div class="scr"><div class="logo">Super <span>Speech</span></div><p class="tag">Crack the phrase. Save the day.</p></div></div>
 <div id="ov"></div>
 <div id="tkroot"></div>
-<button id="mus" class="mus" type="button" data-a="toggleMusic" hidden></button>
+<div id="mus" class="mus" role="group" aria-label="Theme music" hidden><button type="button" data-a="toggleMusic">♪ On</button><input id="vol" type="range" min="0" max="100" step="5" aria-label="Music volume"></div>
 <script src="encounters.js"></script>
 <script src="flipbook.js"></script>
 <script>
@@ -322,34 +331,34 @@ const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const fmt=s=>{s=Math.ceil(Math.max(0,s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-const fresh=()=>({scr:'menu',prev:null,names:['Crimson League','Azure League'],mode:'classic',time:90,win:30,freq:10,takeover:true,music:true,riffle:true,diff:'mix',cats:null,game:null});
+const fresh=()=>({scr:'menu',prev:null,names:['Azure League','Crimson League'],mode:'classic',time:90,win:30,freq:10,takeover:true,music:true,vol:70,riffle:true,diff:'mix',cats:null,game:null,bf:1});
 let S=fresh(),cdTimer=null,last=0;
 
 function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d&&d.scr)return d}catch(e){}return null}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 window.claude?.hot?.snapshot?.(()=>S);
 
-const TC=[{k:'red',hex:'#d7262e',img:'team-red.jpg',league:'league-red.jpg',lab:'Red League',alt:'The red Hero League: caped heroes with starburst emblems'},{k:'blue',hex:'#1f5fbf',img:'team-blue.jpg',league:'league-blue.jpg',lab:'Blue League',alt:'The blue Hero League: caped heroes with lightning-bolt emblems'}];
+const TC=[{k:'blue',hex:'#1f5fbf',img:'team-blue.jpg',league:'league-blue.jpg',lab:'Blue League',alt:'The blue Hero League: caped heroes with lightning-bolt emblems'},{k:'red',hex:'#d7262e',img:'team-red.jpg',league:'league-red.jpg',lab:'Red League',alt:'The red Hero League: caped heroes with starburst emblems'}];
 const H={
- 'r-power':[0,640,960,'A red-suited hero standing tall on a rock, fists clenched'],
- 'r-hands-hips':[0,640,960,'A red-caped heroine with hands on her hips above the city'],
- 'r-hooded-crouch':[0,640,700,'A hooded red hero crouched low, ready to pounce'],
- 'r-gadget':[0,640,960,'A red hero with round glasses, a tool belt and a ray gadget'],
- 'r-aviator':[0,640,960,'A red aviator heroine in goggles and scarf, fist raised'],
- 'b-flying-leader':[1,640,700,'The blue leader flying over the city, fist forward'],
- 'b-blonde-flying':[1,640,960,'The blonde blue heroine leaping into the sky'],
- 'b-winged-runner':[1,640,700,'The blue hero in a winged helmet running at top speed'],
- 'b-goggles-reach':[1,640,700,'The blue hero in yellow goggles reaching out, powered up'],
- 'b-dark-leap':[1,640,700,'The dark-haired blue heroine with goggles leaping through clouds'],
- 'b-blonde-fist':[1,640,960,'The blonde blue heroine standing strong, fist raised'],
- 'b-goggles-fist':[1,640,960,'The blue hero in yellow goggles standing on a rooftop, fist raised']};
+ 'r-power':[1,640,960,'A red-suited hero standing tall on a rock, fists clenched'],
+ 'r-hands-hips':[1,640,960,'A red-caped heroine with hands on her hips above the city'],
+ 'r-hooded-crouch':[1,640,700,'A hooded red hero crouched low, ready to pounce'],
+ 'r-gadget':[1,640,960,'A red hero with round glasses, a tool belt and a ray gadget'],
+ 'r-aviator':[1,640,960,'A red aviator heroine in goggles and scarf, fist raised'],
+ 'b-flying-leader':[0,640,700,'The blue leader flying over the city, fist forward'],
+ 'b-blonde-flying':[0,640,960,'The blonde blue heroine leaping into the sky'],
+ 'b-winged-runner':[0,640,700,'The blue hero in a winged helmet running at top speed'],
+ 'b-goggles-reach':[0,640,700,'The blue hero in yellow goggles reaching out, powered up'],
+ 'b-dark-leap':[0,640,700,'The dark-haired blue heroine with goggles leaping through clouds'],
+ 'b-blonde-fist':[0,640,960,'The blonde blue heroine standing strong, fist raised'],
+ 'b-goggles-fist':[0,640,960,'The blue hero in yellow goggles standing on a rooftop, fist raised']};
 const ROLE={
- brief:[['r-power','r-hands-hips','r-gadget','r-aviator'],['b-flying-leader','b-blonde-fist','b-goggles-fist','b-dark-leap']],
- hand:[['r-hands-hips','r-aviator','r-power','r-gadget'],['b-goggles-reach','b-blonde-flying','b-flying-leader','b-winged-runner']],
- amb:[['r-hooded-crouch'],['b-goggles-reach']],
- win:[['r-power','r-hands-hips','r-aviator'],['b-goggles-fist','b-blonde-fist','b-flying-leader']],
- speed:[['r-aviator'],['b-winged-runner']],dbl:[['r-power'],['b-blonde-fist']],xray:[['r-gadget'],['b-goggles-reach']],mind:[['r-hands-hips'],['b-dark-leap']],
- intel:[['r-gadget'],['b-goggles-fist']],tele:[['r-aviator'],['b-blonde-flying']],scan:[['r-hooded-crouch'],['b-goggles-reach']]};
+ brief:[['b-flying-leader','b-blonde-fist','b-goggles-fist','b-dark-leap'],['r-power','r-hands-hips','r-gadget','r-aviator']],
+ hand:[['b-goggles-reach','b-blonde-flying','b-flying-leader','b-winged-runner'],['r-hands-hips','r-aviator','r-power','r-gadget']],
+ amb:[['b-goggles-reach'],['r-hooded-crouch']],
+ win:[['b-goggles-fist','b-blonde-fist','b-flying-leader'],['r-power','r-hands-hips','r-aviator']],
+ speed:[['b-winged-runner'],['r-aviator']],dbl:[['b-blonde-fist'],['r-power']],xray:[['b-goggles-reach'],['r-gadget']],mind:[['b-dark-leap'],['r-hands-hips']],
+ intel:[['b-goggles-fist'],['r-gadget']],tele:[['b-blonde-flying'],['r-aviator']],scan:[['b-goggles-reach'],['r-hooded-crouch']]};
 const heroOf=(role,i,n)=>{const l=ROLE[role][i];return l[((n|0)%l.length+l.length)%l.length]};
 const heroImg=k=>`<img src="h/${k}.jpg" alt="${H[k][3]}" width="${H[k][1]}" height="${H[k][2]}" loading="lazy">`;
 const heroArt=(role,i,n,cls)=>`<figure class="team-art hero-art ${cls||''}" style="--tc:${TC[i].hex}">${heroImg(heroOf(role,i,n))}</figure>`;
@@ -479,7 +488,7 @@ how(){const art=(src,pos,alt)=>`<img class="pa" src="${src}" style="object-posit
  <footer class="next">Next issue: <b>YOU save the city!</b></footer></article>
  <div class="end"><button class="btn red" data-a="setup">Play now</button><button class="btn sm" data-a="back">Back to menu</button></div></div>`},
 teams(){return `<div class="scr pop"><span class="cap">Step 1 of 3</span><h2>Name your Hero Leagues</h2>
- <div class="pick">${[1,0].map(i=>`<div style="--tc:${TC[i].hex}"><figure class="team-art" style="--tc:${TC[i].hex}"><img src="${TC[i].league}" alt="${TC[i].alt}" width="768" height="512"></figure><span class="tl">${TC[i].lab}</span><label for="n${i}">${i?'League name':'Name (goes first)'}</label><input id="n${i}" maxlength="20" value="${esc(S.names[i])}" autocomplete="off"></div>`).join('')}</div>
+ <div class="pick">${[0,1].map(i=>`<div style="--tc:${TC[i].hex}"><figure class="team-art" style="--tc:${TC[i].hex}"><img src="${TC[i].league}" alt="${TC[i].alt}" width="768" height="512"></figure><span class="tl">${TC[i].lab}</span><label for="n${i}">${i?'League name':'Name (goes first)'}</label><input id="n${i}" maxlength="20" value="${esc(S.names[i])}" autocomplete="off"></div>`).join('')}</div>
  <div class="end"><button class="btn red" data-a="toMode">Next</button><button class="btn sm" data-a="menu">Back</button></div></div>`},
 mode(){return `<div class="scr pop"><span class="cap">Step 2 of 3</span><h2>Choose a game mode</h2>
  <div class="mode"><button class="opt" data-a="setMode" data-v="classic" aria-pressed="${S.mode==='classic'}">Classic Missions<small>3 puzzles per mission, 90 seconds, speed bonuses and Ambush steals. First to 30.</small></button>
@@ -583,31 +592,54 @@ function fxTick(m){const el=$('#fxcd');if(!el||!m.fx)return;const t=fxCd(m);if(t
    starts or resumes and fades back in after it. Browsers only allow sound
    after a tap or key press, so on a fresh visit it starts with the first tap. */
 const MUSIC_SCR=['menu','how','teams','mode','settings','victory'];
-const music={el:null,fade:0,intro:false,
-  get(){if(!this.el){const a=new Audio('sfx/heroic-arrival.mp3');a.loop=true;a.preload='none';a.volume=0;this.el=a}return this.el},
-  want(){return S.music!==false&&!this.intro&&!document.hidden&&MUSIC_SCR.includes(S.scr)},
+const music={el:null,ctx:null,g:null,fade:0,dir:0,intro:false,
+  // The song plays through a Web Audio gain node: iPhone Safari ignores <audio>.volume,
+  // so without it there could be no fade and no volume slider there.
+  get(){if(!this.el){const a=new Audio('sfx/heroic-arrival.mp3');a.loop=true;a.preload='none';this.el=a;
+      try{const C=window.AudioContext||window.webkitAudioContext;if(C){
+        if(navigator.audioSession)navigator.audioSession.type='playback';
+        this.ctx=new C();this.g=this.ctx.createGain();this.g.gain.value=0;
+        this.ctx.createMediaElementSource(a).connect(this.g);this.g.connect(this.ctx.destination)}}catch(e){this.ctx=this.g=null}
+      if(!this.g)try{a.volume=0}catch(e){}}
+    return this.el},
+  vol(){const v=+S.vol;return isFinite(v)?Math.max(0,Math.min(100,v)):70},
+  target(){return .65*this.vol()/100},
+  level(){try{return this.g?this.g.gain.value:this.el.volume}catch(e){return 0}},
+  set(v){try{if(this.g)this.g.gain.value=v;else this.el.volume=v}catch(e){}},
+  ramp(to,ms,done){clearInterval(this.fade);const v0=this.level(),n=Math.max(1,Math.round(ms/40));let k=0;
+    this.fade=setInterval(()=>{k++;this.set(v0+(to-v0)*Math.min(1,k/n));if(k>=n){clearInterval(this.fade);this.fade=0;if(done)done()}},40)},
+  on(){return S.music!==false&&this.vol()>0},
+  want(){return this.on()&&!this.intro&&!document.hidden&&MUSIC_SCR.includes(S.scr)},
+  ui(){const m=$('#mus');if(!m)return;m.hidden=!MUSIC_SCR.includes(S.scr)||this.intro;m.classList.toggle('off',!this.on());
+    const b=m.querySelector('button');b.textContent=this.on()?'♪ On':'♪ Off';b.setAttribute('aria-pressed',this.on());b.setAttribute('aria-label',this.on()?'Music on: tap to mute':'Music off: tap to play');
+    const r=$('#vol');if(document.activeElement!==r)r.value=this.vol();r.style.setProperty('--v',this.vol()+'%')},
   sync(){
-    const b=$('#mus');if(b){b.hidden=!MUSIC_SCR.includes(S.scr)||this.intro;b.setAttribute('aria-pressed',S.music!==false);b.textContent=S.music!==false?'♪ Music on':'♪ Music off';b.setAttribute('aria-label','Theme music');}
-    const want=this.want();if(!want&&!this.el)return;
-    const a=this.get();clearInterval(this.fade);
-    if(!want){ // fade for a fixed time, then pause no matter what: iPhone Safari ignores volume changes
-      if(a.paused)return;const v0=a.volume;let k=0;
-      this.fade=setInterval(()=>{k++;try{a.volume=Math.max(0,v0*(1-k/8))}catch(e){}if(k>=8){clearInterval(this.fade);a.pause()}},40);return}
-    if(a.paused){try{a.volume=0}catch(e){}const p=a.play();
+    this.ui();const want=this.want();if(!want&&!this.el)return;
+    const a=this.get();
+    if(!want){ // fade, then pause no matter what
+      if(a.paused||this.dir<0)return;this.dir=-1;
+      // a slow fade when the game takes over; quick when muted or the tab is hidden
+      const ms=!this.on()?300:document.hidden?150:1500;
+      this.ramp(0,ms,()=>{a.pause();this.dir=0});return}
+    if(this.ctx&&this.ctx.state!=='running')this.ctx.resume().catch(()=>{});
+    if(a.paused){this.set(0);const p=a.play();
       // a play that resolves after the player has moved into a game must not keep going
       if(p&&p.then)p.then(()=>{if(!music.want())a.pause()},()=>{})}
-    const v0=a.volume;let k=0;
-    this.fade=setInterval(()=>{k++;try{a.volume=Math.min(.45,v0+(.45-v0)*k/12)}catch(e){}if(k>=12)clearInterval(this.fade)},40);
-  }};
+    if(this.dir===1&&!this.fade&&Math.abs(this.level()-this.target())<.01)return;
+    this.dir=1;this.ramp(this.target(),480);
+  },
+  // the slider: follow the finger without a fade
+  setVol(v){S.vol=v;if(v>0)S.music=true;save();if(this.want()&&this.el&&!this.el.paused&&this.dir>=0){clearInterval(this.fade);this.fade=0;this.dir=1;this.set(this.target());this.ui()}else this.sync()}};
 // the first tap anywhere may be what the browser needs before sound can start
-addEventListener('pointerdown',()=>{if(music.want()&&(!music.el||music.el.paused))music.sync()},true);
-addEventListener('keydown',()=>{if(music.want()&&(!music.el||music.el.paused))music.sync()},true);
+addEventListener('pointerdown',()=>{if(music.want()&&(!music.el||music.el.paused||(music.ctx&&music.ctx.state!=='running')))music.sync()},true);
+document.addEventListener('input',e=>{if(e.target.id==='vol')music.setVol(+e.target.value)});
+addEventListener('keydown',()=>{if(music.want()&&(!music.el||music.el.paused||(music.ctx&&music.ctx.state!=='running')))music.sync()},true);
 document.addEventListener('visibilitychange',()=>music.sync());
 function render(){
   let html;
   // A saved game the current code can't draw (an older save, a damaged one) must never
   // leave a blank page: keep the player's settings, drop the game, go to the menu.
-  try{html=(V[S.scr]||V.menu)()}catch(e){console.error(e);S={...fresh(),names:S.names,mode:S.mode,time:S.time,win:S.win,freq:S.freq,takeover:S.takeover,music:S.music,riffle:S.riffle,diff:S.diff,cats:S.cats};html=V.menu()}
+  try{html=(V[S.scr]||V.menu)()}catch(e){console.error(e);S={...fresh(),names:S.names,mode:S.mode,time:S.time,win:S.win,freq:S.freq,takeover:S.takeover,music:S.music,vol:S.vol,riffle:S.riffle,diff:S.diff,cats:S.cats};html=V.menu()}
   $('#app').innerHTML=html;overlay();save();music.sync()}
 
 // Quick silent page riffle between screens (a prototype: on/off in settings). The next
@@ -652,7 +684,7 @@ const flags={
   }
 };
 function mixLabel(g){const d=(DIFFS.find(x=>x[0]===(g.diff||'mix'))||DIFFS[0])[1],c=g.cats&&g.cats.length<CATG.length?(g.cats.length===1?CATG.find(x=>x[0]===g.cats[0])[1]:g.cats.length+' categories'):'All categories';return d+' · '+c}
-function readNames(){const a=$('#n0'),b=$('#n1');if(a)S.names=[a.value.trim()||'Crimson League',b.value.trim()||'Azure League']}
+function readNames(){const a=$('#n0'),b=$('#n1');if(a)S.names=[a.value.trim()||'Azure League',b.value.trim()||'Crimson League']}
 const A={
   setup(){S.prev=null;go('teams');if(window.SSFlip&&S.riffle!==false&&!matchMedia('(prefers-reduced-motion: reduce)').matches)setTimeout(()=>SSFlip.preload().catch(()=>{}),300)},how(){S.prev=S.scr;go('how')},back(){go('menu')},menu(){readNames();go('menu')},
   continue(){const g=G();if(g.m&&(S.prev==='play'||S.prev==='count')){g.paused=true;S.scr='play'}else S.scr=S.prev||'brief';render()},
@@ -678,7 +710,7 @@ const A={
   pause(){if(S.scr==='count'){clearInterval(cdTimer);S.scr='play'}G().paused=true;G().confirm=false;render()},
   resume(){G().paused=false;last=performance.now();render()},
   askRestart(){G().confirm=true;render()},noConfirm(){G().confirm=false;render()},
-  toggleMusic(){S.music=S.music===false;save();music.sync()},
+  toggleMusic(){if(music.on())S.music=false;else{S.music=true;if(!(music.vol()>0))S.vol=70}save();music.sync()},
   exit(){const g=G();if(g&&g.m)clearFx(g.m);S.prev='play';go('menu')},
   rematch(){clearInterval(cdTimer);newGame()},
   toAmb(){go('amb')},ambGot(){G().amb.ph='rev';render()},
@@ -709,7 +741,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&S.scr==='p
 
 const start=d=>{
   const s=(d&&d.scr)?d:load();
-  if(s){S=Object.assign(fresh(),s);if(S.game&&!(S.game.deck||[]).every(id=>PZ[id])){S.game=null;S.scr='menu'}if(S.game&&S.game.m){const m=S.game.m;if(m.enc&&!(ENC&&ENC.card(m.enc.card)))m.enc=null;if(m.fx&&!(ENC&&ENC.card(m.fx.id)))m.fx=null;if(m.enc)m.enc.fresh=false}if(S.game&&S.game.m&&(S.scr==='count'||S.scr==='play')){S.scr='play';S.game.paused=true}}
+  if(s){if(!s.bf){if(Array.isArray(s.names))s.names=[s.names[1],s.names[0]];s.game=null;s.scr='menu';s.bf=1}S=Object.assign(fresh(),s);if(S.game&&!(S.game.deck||[]).every(id=>PZ[id])){S.game=null;S.scr='menu'}if(S.game&&S.game.m){const m=S.game.m;if(m.enc&&!(ENC&&ENC.card(m.enc.card)))m.enc=null;if(m.fx&&!(ENC&&ENC.card(m.fx.id)))m.fx=null;if(m.enc)m.enc.fresh=false}if(S.game&&S.game.m&&(S.scr==='count'||S.scr==='play')){S.scr='play';S.game.paused=true}}
   intro();render();last=performance.now();requestAnimationFrame(loop);
   setTimeout(()=>flags.sync(),1500);
 };

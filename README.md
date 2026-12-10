@@ -102,7 +102,7 @@ description, effect, params, eligibility rule, enforcement, art and icon.
 |---|---|
 | `index.html` | The game: markup, styles, logic and the puzzle deck |
 | `flipbook.js` | Comic-book page-flip component: the intro (once per browser session, skippable, reduced-motion aware) and short riffles for transitions, e.g. `SSFlip.play({count:4, duration:650, cover:false, finale:false})` |
-| `sfx/heroic-arrival.mp3` | Theme music "Heroic Arrival" (made with Suno, supplied by the game's owner). Loops on the landing, How to play, setup and victory screens, never during a game; toggle top right, remembered |
+| `sfx/heroic-arrival.mp3` | Theme music "Heroic Arrival" (made with Suno, supplied by the game's owner). Loops on the landing, How to play, setup and victory screens, never during a game. Top right: tap ♪ to mute, slide to set the volume (both remembered). Fades out over 1.5 s when a game starts. Plays through a Web Audio gain node, since iPhone Safari ignores `audio.volume` |
 | `api/flags.js` | Vercel serverless function: stores puzzle flags in Upstash Redis |
 | `encounters.js` | Encounter engine: the 16 cards, roll, eligibility, hints, timers, scoring (no DOM) |
 | `tests/` | `tests/run-all.sh` runs everything: the engine tests (`node --test`), then the browser suites `game.e2e.js` (scoring, steals, modes, puzzle mix), `e2e.js` (encounters), `intro.e2e.js`, `music.e2e.js`, `riffle.e2e.js` and `layout.e2e.js` (every screen's buttons fit on 9 phones/tablets, portrait and landscape). `loadtime.js` measures a first visit on throttled 4G and slow networks |
@@ -111,6 +111,7 @@ description, effect, params, eligibility rule, enforcement, art and icon.
 | `silencer.jpg`, `silencer-ray.jpg`, `silencer-shh.jpg` | The Silencer: portrait and encounter poses |
 | `team-red.jpg`, `team-blue.jpg`, `teams.jpg` | League art from the red-vs-blue group illustration |
 | `h/` | Individual hero poses (`r-` red league, `b-` blue league) |
+| `league-blue.jpg`, `league-red.jpg` | Group art on the Name your Hero Leagues screen. The Blue League (team 1) is on the left and goes first |
 
 ## Editing puzzles
 
