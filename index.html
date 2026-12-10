@@ -112,6 +112,10 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .sil-art{margin:0;border:4px solid var(--k);box-shadow:6px 6px 0 var(--k);background:var(--pur);overflow:hidden}
 .sil-art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
 .menu-art{position:relative}
+.mus{position:fixed;z-index:50;right:max(10px,env(safe-area-inset-right));top:max(10px,env(safe-area-inset-top));font:400 18px/1 Bangers,Impact,sans-serif;letter-spacing:.05em;background:var(--gold);color:var(--k);border:3px solid var(--k);box-shadow:3px 3px 0 var(--k);padding:8px 10px 6px;cursor:pointer;transform:rotate(-2deg);touch-action:manipulation}
+.mus[aria-pressed=false]{background:var(--paper);color:#6b6470}
+.mus:active{transform:rotate(-2deg) translate(2px,2px);box-shadow:1px 1px 0 var(--k)}
+.mus:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .land{justify-content:center;gap:clamp(16px,4vh,30px)}
 .land-art{margin:0 -16px;line-height:0}.land-art img{display:block;width:100%;height:auto}
@@ -250,6 +254,7 @@ ul{margin:4px 0;padding-left:20px}li{margin:4px 0}
 <div id="app"><div class="scr"><div class="logo">Super <span>Speech</span></div><p class="tag">Crack the phrase. Save the day.</p></div></div>
 <div id="ov"></div>
 <div id="tkroot"></div>
+<button id="mus" class="mus" type="button" data-a="toggleMusic" hidden></button>
 <script src="encounters.js"></script>
 <script src="flipbook.js"></script>
 <script>
@@ -266,7 +271,7 @@ const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const fmt=s=>{s=Math.ceil(Math.max(0,s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-const fresh=()=>({scr:'menu',prev:null,names:['Crimson League','Azure League'],mode:'classic',time:90,win:30,freq:10,takeover:true,game:null});
+const fresh=()=>({scr:'menu',prev:null,names:['Crimson League','Azure League'],mode:'classic',time:90,win:30,freq:10,takeover:true,music:true,game:null});
 let S=fresh(),cdTimer=null,last=0;
 
 function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d&&d.scr)return d}catch(e){}return null}
@@ -509,7 +514,28 @@ function fxBadge(m){const c=m.fx&&ENC&&ENC.card(m.fx.id);if(!c)return '';const c
   return `<div class="fx ${c.type==='powerup'?'good':''}" role="status"><div class="fx-h"><span class="ico" aria-hidden="true">${c.icon}</span><b>${esc(c.name)}</b>${cd!=null?`<span class="fxcd" id="fxcd">${cd}</span>`:''}</div><div>${esc(c.short)}${m.fx.hint?`<br><span class="hint">${esc(m.fx.hint)}</span>`:''}</div></div>`}
 function fxTick(m){const el=$('#fxcd');if(!el||!m.fx)return;const t=fxCd(m);if(t!=null&&el.textContent!==t)el.textContent=t;
   const c=ENC.card(m.fx.id);el.classList.toggle('hot',c.effect==='bomb'&&ENC.countdown(m.fx,m.left)<=3)}
-function render(){$('#app').innerHTML=V[S.scr]();overlay();save()}
+/* ---------- theme music ----------
+   "Heroic Arrival" loops on the screens outside an actual game: the landing
+   page, How to play, setup and the victory screen. It fades out when a game
+   starts or resumes and fades back in after it. Browsers only allow sound
+   after a tap or key press, so on a fresh visit it starts with the first tap. */
+const MUSIC_SCR=['menu','how','teams','mode','settings','victory'];
+const music={el:null,fade:0,intro:false,
+  get(){if(!this.el){const a=new Audio('sfx/heroic-arrival.mp3');a.loop=true;a.preload='auto';a.volume=0;this.el=a}return this.el},
+  want(){return S.music!==false&&!this.intro&&!document.hidden&&MUSIC_SCR.includes(S.scr)},
+  sync(){
+    const b=$('#mus');if(b){b.hidden=!MUSIC_SCR.includes(S.scr)||this.intro;b.setAttribute('aria-pressed',S.music!==false);b.textContent=S.music!==false?'♪ Music on':'♪ Music off';b.setAttribute('aria-label','Theme music');}
+    const want=this.want();if(!want&&!this.el)return;
+    const a=this.get(),target=want?.45:0;clearInterval(this.fade);
+    if(want&&a.paused){const p=a.play();if(p&&p.catch)p.catch(()=>{})}
+    this.fade=setInterval(()=>{const v=a.volume+(target>a.volume?.03:-.05);
+      if(Math.abs(target-a.volume)<=.05){a.volume=target;clearInterval(this.fade);if(!target)a.pause()}else a.volume=Math.max(0,Math.min(1,v))},40);
+  }};
+// the first tap anywhere may be what the browser needs before sound can start
+addEventListener('pointerdown',()=>{if(music.want()&&(!music.el||music.el.paused))music.sync()},true);
+addEventListener('keydown',()=>{if(music.want()&&(!music.el||music.el.paused))music.sync()},true);
+document.addEventListener('visibilitychange',()=>music.sync());
+function render(){$('#app').innerHTML=V[S.scr]();overlay();save();music.sync()}
 
 function readNames(){const a=$('#n0'),b=$('#n1');if(a)S.names=[a.value.trim()||'Crimson League',b.value.trim()||'Azure League']}
 const A={
@@ -529,6 +555,7 @@ const A={
   pause(){if(S.scr==='count'){clearInterval(cdTimer);S.scr='play'}G().paused=true;G().confirm=false;render()},
   resume(){G().paused=false;last=performance.now();render()},
   askRestart(){G().confirm=true;render()},noConfirm(){G().confirm=false;render()},
+  toggleMusic(){S.music=S.music===false;save();music.sync()},
   exit(){const g=G();if(g&&g.m)clearFx(g.m);S.prev='play';go('menu')},
   rematch(){clearInterval(cdTimer);newGame()},
   toAmb(){go('amb')},ambGot(){G().amb.ph='rev';render()},
@@ -560,14 +587,14 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&S.scr==='p
 const start=d=>{
   const s=(d&&d.scr)?d:load();
   if(s){S=Object.assign(fresh(),s);if(S.game&&!(S.game.deck||[]).every(id=>PZ[id])){S.game=null;S.scr='menu'}if(S.game&&S.game.m){const m=S.game.m;if(m.enc&&!(ENC&&ENC.card(m.enc.card)))m.enc=null;if(m.fx&&!(ENC&&ENC.card(m.fx.id)))m.fx=null;if(m.enc)m.enc.fresh=false}if(S.game&&S.game.m&&(S.scr==='count'||S.scr==='play')){S.scr='play';S.game.paused=true}}
-  render();last=performance.now();requestAnimationFrame(loop);
-  intro();
+  intro();render();last=performance.now();requestAnimationFrame(loop);
 };
 // Comic-book intro: once per browser session, only when the game opens on the landing page.
 function intro(){
   if(S.scr!=='menu'||!window.SSFlip)return;
   try{if(sessionStorage.getItem('ss-intro'))return;sessionStorage.setItem('ss-intro','1')}catch(e){return}
-  window.SSFlip.play({onDone(){$('[data-a="setup"]')?.focus({preventScroll:true})}});
+  music.intro=true;music.sync();
+  window.SSFlip.play({onDone(){music.intro=false;music.sync();$('[data-a="setup"]')?.focus({preventScroll:true})}});
 }
 window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
 }

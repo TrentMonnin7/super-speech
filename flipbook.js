@@ -83,6 +83,29 @@
       words: [{ c: [.5, .58], size: 110, text: 'POW!', rot: -6 }] }
   ];
   const COVER = { img: 'silencer.jpg', insets: ['h/b-goggles-reach.jpg', 'h/r-aviator.jpg'] };
+
+  /* ---------- sound ----------
+     One small sprite of real page sounds: a heavier swish for the stiff cover
+     and six single-page flicks, rotated and slightly re-pitched so a fast
+     riffle never sounds like one sample on repeat. Offsets are [start, length]
+     in seconds. Each flick is scheduled on the audio clock at its page turn,
+     so it stays in sync however fast the pages go. Browsers block sound until
+     the player has tapped or pressed a key, so a first visit may be silent;
+     any tap during the riffle switches the sound on for the rest of it. */
+  const SOUND = { src: 'sfx/page-flip.mp3', cover: [0, .7], flips: [[.75, .32], [1.12, .3], [1.47, .28], [1.8, .26], [2.11, .27], [2.43, .27]] };
+  let actx = null, sfxBuf = null, sfxLoad = null;
+  function audio() {
+    if (!actx) { const C = root.AudioContext || root.webkitAudioContext; if (!C) return null; try { actx = new C(); } catch (e) { return null; } }
+    return actx;
+  }
+  function loadSound() {
+    if (sfxLoad) return sfxLoad;
+    const ctx = audio(); if (!ctx || !root.fetch) return (sfxLoad = Promise.resolve(null));
+    sfxLoad = fetch(SOUND.src).then(r => r.ok ? r.arrayBuffer() : null)
+      .then(b => b && new Promise((res, rej) => { const p = ctx.decodeAudioData(b, res, rej); if (p && p.then) p.then(res, rej); }))
+      .then(buf => (sfxBuf = buf), () => null);
+    return sfxLoad;
+  }
   const images = () => [...new Set([...PAGES.flatMap(p => p.panels.map(x => x.img).filter(Boolean)), COVER.img, ...COVER.insets])];
 
   /* ---------- canvas drawing ---------- */
@@ -245,6 +268,7 @@
     if (built) return built;
     built = (async () => {
       const fonts = doc.fonts ? Promise.race([Promise.all(['64px Bangers', '700 20px "Comic Neue"'].map(f => doc.fonts.load(f))), new Promise(r => setTimeout(r, 1200))]) : null;
+      loadSound();
       const list = images(), loaded = await Promise.all(list.map(loadImg));
       await fonts;
       const imgs = {}; list.forEach((s, i) => { if (loaded[i]) imgs[s] = loaded[i]; });
@@ -333,7 +357,7 @@
 
   function play(opts) {
     const o = Object.assign({ count: PAGES.length - 1, duration: 1570, cover: true, finale: true, tagline: 'Crack the phrase. Save the day.',
-      skippable: true, reducedMotion: null, parent: doc.body, loadTimeout: 2600, hold: 1150, onDone: null }, opts || {});
+      skippable: true, sound: true, volume: .8, reducedMotion: null, parent: doc.body, loadTimeout: 2600, hold: 1150, onDone: null }, opts || {});
     const reduced = o.reducedMotion != null ? o.reducedMotion : !!(root.matchMedia && root.matchMedia('(prefers-reduced-motion: reduce)').matches);
     injectCSS();
     const el = doc.createElement('div');
@@ -347,13 +371,23 @@
     const book = el.querySelector('.ssf-book'), cam = el.querySelector('.ssf-cam');
     let over = false, raf = 0, timers = [];
     const later = (f, ms) => timers.push(setTimeout(f, ms));
+    let bus = null, voices = [];
+    function hush() { // stop anything still scheduled, with a short fade so it never clicks
+      if (!bus) return; const t = actx.currentTime;
+      try { bus.gain.cancelScheduledValues(t); bus.gain.setValueAtTime(bus.gain.value, t); bus.gain.linearRampToValueAtTime(0, t + .08); } catch (e) {}
+      voices.forEach(v => { try { v.stop(t + .1); } catch (e) {} }); voices = [];
+    }
+    let soundFrom = null; // set once the riffle starts: schedules the flicks still to come
+    function unlock() { if (actx && actx.state !== 'running') actx.resume().then(() => soundFrom && soundFrom(), () => {}); }
+    if (o.sound) { addEventListener('pointerdown', unlock, true); addEventListener('keydown', unlock, true); }
     function finish() {
       if (over === 'done') return; over = 'done';
       cancelAnimationFrame(raf); timers.forEach(clearTimeout); removeEventListener('keydown', key); removeEventListener('resize', layout);
+      removeEventListener('pointerdown', unlock, true); removeEventListener('keydown', unlock, true);
       el.remove(); if (o.onDone) o.onDone();
     }
     function exit(fast) {
-      if (over) return; over = true; cancelAnimationFrame(raf);
+      if (over) return; over = true; cancelAnimationFrame(raf); hush();
       el.classList.add('out'); if (fast) el.classList.add('skip');
       later(finish, fast ? 220 : 400);
     }
@@ -431,7 +465,26 @@
       sched.forEach(x => { x.s *= k; x.d *= k; });
       const total = o.duration, thick = Math.min(10, fronts.length * 1.1);
       const portrait = () => el.dataset.portrait === '1';
-      const t0 = performance.now();
+      // sound: one flick per turn, landing just after the page lifts. Scheduled
+      // only once audio is running; turns already past are left silent.
+      let t0 = 0, sounded = false;
+      soundFrom = () => {
+        if (sounded || over || !o.sound || !sfxBuf || !actx || actx.state !== 'running') return;
+        sounded = true;
+        const T = t0 ? performance.now() - t0 : 0, R = rnd(7);
+        bus = actx.createGain(); bus.gain.value = o.volume; bus.connect(actx.destination);
+        sched.forEach((x, i) => {
+          const isCover = o.cover && i === 0, seg = isCover ? SOUND.cover : SOUND.flips[i % SOUND.flips.length];
+          const when = x.s + (isCover ? 0 : x.d * .15), rate = isCover ? 1 : .94 + R() * .16 + Math.min(.12, i * .012), vol = isCover ? 1 : .62 + R() * .2;
+          if (when < T - 30) return;
+          const src = actx.createBufferSource(), g = actx.createGain();
+          src.buffer = sfxBuf; src.playbackRate.value = rate; g.gain.value = vol;  // pages get a touch brighter as they speed up
+          src.connect(g).connect(bus);
+          try { src.start(actx.currentTime + .02 + Math.max(0, when - T) / 1000, seg[0], seg[1]); voices.push(src); } catch (e) {}
+        });
+      };
+      if (o.sound && sfxBuf && audio()) { if (actx.state === 'running') soundFrom(); else unlock(); }
+      t0 = performance.now();
       let finaleAt = o.finale ? total - 70 : Infinity;
       function frame(now) {
         const T = now - t0; let landed = 0, active = null;
@@ -465,6 +518,6 @@
     return { skip: () => exit(true), el };
   }
 
-  const api = { play, preload, PAGES, THEMES, images };
+  const api = { play, preload, PAGES, THEMES, SOUND, images };
   root.SSFlip = api;
 })(window);

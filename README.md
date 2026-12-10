@@ -69,8 +69,10 @@ description, effect, params, eligibility rule, enforcement, art and icon.
 |---|---|
 | `index.html` | The game: markup, styles, logic and the puzzle deck |
 | `flipbook.js` | Comic-book page-flip component: the intro (once per browser session, skippable, reduced-motion aware) and short riffles for transitions, e.g. `SSFlip.play({count:4, duration:650, cover:false, finale:false})` |
+| `sfx/page-flip.mp3` | Page-flip sound sprite for the intro (cover swish + six page flicks), cut from "Flipping pages of a book" by freesound_community (Pixabay) |
+| `sfx/heroic-arrival.mp3` | Theme music "Heroic Arrival" (made with Suno, supplied by the game's owner). Loops on the landing, How to play, setup and victory screens, never during a game; toggle top right, remembered |
 | `encounters.js` | Encounter engine: the 16 cards, roll, eligibility, hints, timers, scoring (no DOM) |
-| `tests/` | `node --test tests/encounters.test.js` (engine) and `node tests/e2e.js` and `node tests/intro.e2e.js` (browser, need `python3 -m http.server 8766`) |
+| `tests/` | `node --test tests/encounters.test.js` (engine) and `node tests/e2e.js`, `node tests/intro.e2e.js` and `node tests/music.e2e.js` (browser, need `python3 -m http.server 8766`) |
 | `landing.jpg` | Landing-page art (title, both Hero Leagues and The Silencer) |
 | `silencer.jpg`, `silencer-ray.jpg`, `silencer-shh.jpg` | The Silencer: portrait and encounter poses |
 | `team-red.jpg`, `team-blue.jpg`, `teams.jpg` | League art from the red-vs-blue group illustration |
