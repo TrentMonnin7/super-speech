@@ -169,6 +169,23 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     assert.match(await (async () => { await A(p, 'pause'); await A(p, 'exit'); await A(p, 'continue'); await A(p, 'resume'); return 'ok'; })(), /ok/);
   });
 
+  await t('Pause works on the brief and results screens: resume, or exit to the menu and continue', async p => {
+    const ov = () => p.innerText('#ov');
+    await setup(p); await A(p, 'pause');
+    assert.match(await ov(), /Paused[\s\S]*on hold/);
+    await A(p, 'resume'); assert.equal((await ov()).trim(), ''); assert.ok(await has(p, 'startMission'));
+    await A(p, 'pause'); await A(p, 'exit');
+    assert.ok(await has(p, 'continue'), 'main menu'); assert.equal((await ov()).trim(), '');
+    await A(p, 'continue'); assert.ok(await has(p, 'startMission'), 'back on the brief'); assert.equal((await ov()).trim(), '');
+    await mission(p); await pow(p); await oops(p); await pow(p);
+    assert.match(await text(p), /cracked 2 of 3/);
+    await A(p, 'pause'); assert.match(await ov(), /Exit to main menu/);
+    await A(p, 'exit'); await A(p, 'continue');
+    assert.match(await text(p), /cracked 2 of 3/, 'back on the results'); assert.equal((await ov()).trim(), '');
+    await A(p, 'pause'); await A(p, 'askRestart'); await A(p, 'rematch');
+    assert.deepEqual(await scores(p), [0, 0]);
+  });
+
   await t('Categories: only the chosen groups; the brief names the mix; settings show counts', async p => {
     await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings');
     assert.match(await text(p), /307 puzzles in this mix/);

@@ -570,8 +570,9 @@ function overlay(){
     ${f?'<button class="btn sm" data-a="flagSet" data-v="">Remove flag</button>':''}<button class="btn sm" data-a="flagClose">Cancel</button>
     <p class="note" style="margin:0">Flags go to the game's owner for review. Nothing changes in the deck by itself.</p></div></div>`;
     el.querySelector('.btn')?.focus();return}
-  if(!g||!g.paused||!['play','count'].includes(S.scr)){el.innerHTML='';return}
-  el.innerHTML=`<div class="ov"><div class="panel pop" role="dialog" aria-modal="true" aria-labelledby="ph"><h2 id="ph">Paused</h2><p>The clock is stopped at ${fmt(M().left)}.</p>
+  if(!g||!g.paused||MUSIC_SCR.includes(S.scr)){el.innerHTML='';return}
+  const live=['play','count'].includes(S.scr)&&g.m;
+  el.innerHTML=`<div class="ov"><div class="panel pop" role="dialog" aria-modal="true" aria-labelledby="ph"><h2 id="ph">Paused</h2><p>${live?`The clock is stopped at ${fmt(M().left)}.`:'The game is on hold.'}</p>
   ${g.confirm?`<p><b>Restart from scratch?</b> Scores go back to zero.</p><button class="btn red" data-a="rematch">Yes, restart</button><button class="btn sm" data-a="noConfirm">No, go back</button>`
   :`<button class="btn red" data-a="resume">Resume</button><button class="btn sm" data-a="toggleTk">Silencer takeover: ${g.takeover!==false?'On':'Off'}</button><button class="btn sm" data-a="askRestart">Restart game</button><button class="btn sm" data-a="exit">Exit to main menu</button>`}</div></div>`;
   el.querySelector('.btn')?.focus();
@@ -686,7 +687,7 @@ function mixLabel(g){const d=(DIFFS.find(x=>x[0]===(g.diff||'mix'))||DIFFS[0])[1
 function readNames(){const a=$('#n0'),b=$('#n1');if(a)S.names=[a.value.trim()||'Azure League',b.value.trim()||'Crimson League']}
 const A={
   setup(){S.prev=null;go('teams');if(window.SSFlip&&S.riffle!==false&&!matchMedia('(prefers-reduced-motion: reduce)').matches)setTimeout(()=>SSFlip.preload().catch(()=>{}),300)},how(){S.prev=S.scr;go('how')},back(){go('menu')},menu(){readNames();go('menu')},
-  continue(){const g=G();if(g.m&&(S.prev==='play'||S.prev==='count')){g.paused=true;S.scr='play'}else S.scr=S.prev||'brief';render()},
+  continue(){const g=G();if(g.m&&(S.prev==='play'||S.prev==='count')){g.paused=true;S.scr='play'}else{g.paused=false;S.scr=S.prev||'brief'}render()},
   toMode(){readNames();go('mode')},
   setMode(e){S.mode=e.dataset.v;S.time=DEF[S.mode].time;S.win=DEF[S.mode].win;render()},
   toSettings(){go('settings')},
@@ -710,7 +711,7 @@ const A={
   resume(){G().paused=false;last=performance.now();render()},
   askRestart(){G().confirm=true;render()},noConfirm(){G().confirm=false;render()},
   toggleMusic(){if(music.on())S.music=false;else{S.music=true;if(!(music.vol()>0))S.vol=70}save();music.sync()},
-  exit(){const g=G();if(g&&g.m)clearFx(g.m);S.prev='play';go('menu')},
+  exit(){const g=G();if(g&&g.m&&['play','count'].includes(S.scr))clearFx(g.m);S.prev=['play','count'].includes(S.scr)?'play':S.scr;go('menu')},
   rematch(){clearInterval(cdTimer);newGame()},
   toAmb(){go('amb')},ambGot(){G().amb.ph='rev';render()},
   ambPow(){const g=G();team(1-M().team).s++;M().steals++;ambNext()},ambOops(){ambNext()},
