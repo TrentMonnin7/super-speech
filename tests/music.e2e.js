@@ -51,5 +51,22 @@ async function t(name, fn, args = ['--autoplay-policy=no-user-gesture-required']
     await A(p, 'setup'); await wait(500);
     assert.ok((await state(p)).playing);
   }, []);
+  // iPhone Safari: audio volume is read-only. The music must still stop in a game.
+  const iosHook = () => { Object.defineProperty(HTMLMediaElement.prototype, 'volume', { get() { return 1; }, set() {}, configurable: true }); };
+  await t('iPhone-style fixed volume: still stops when a game starts and stays stopped', async p => {
+    await p.addInitScript(iosHook);
+    await p.goto(BASE); await p.click('.ssf-skip'); await wait(600);
+    assert.ok((await state(p)).playing);
+    for (const a of ['setup', 'toMode', 'toSettings', 'start']) await A(p, a);
+    await wait(600); assert.equal((await state(p)).playing, false, 'brief');
+    await A(p, 'startMission'); await p.waitForSelector('[data-a="got"]'); await A(p, 'got'); await A(p, 'pow'); await wait(500);
+    assert.equal((await state(p)).playing, false, 'mid-mission, after taps');
+  });
+  await t('starting a game straight after the first tap: a late play does not leak into the game', async p => {
+    await p.addInitScript(() => { const P = HTMLMediaElement.prototype, play = P.play; P.play = function () { const r = play.apply(this, arguments); return new Promise(res => setTimeout(() => r.then(res, res), 700)); }; });
+    await p.goto(BASE); await p.click('.ssf-skip');
+    for (const a of ['setup', 'toMode', 'toSettings', 'start', 'startMission']) await A(p, a);
+    await wait(1500); const s = await state(p); assert.ok(!s || !s.playing, JSON.stringify(s));
+  });
   console.log(`\n${ok} of ${n}`); process.exit(ok === n ? 0 : 1);
 })();

@@ -526,10 +526,15 @@ const music={el:null,fade:0,intro:false,
   sync(){
     const b=$('#mus');if(b){b.hidden=!MUSIC_SCR.includes(S.scr)||this.intro;b.setAttribute('aria-pressed',S.music!==false);b.textContent=S.music!==false?'♪ Music on':'♪ Music off';b.setAttribute('aria-label','Theme music');}
     const want=this.want();if(!want&&!this.el)return;
-    const a=this.get(),target=want?.45:0;clearInterval(this.fade);
-    if(want&&a.paused){const p=a.play();if(p&&p.catch)p.catch(()=>{})}
-    this.fade=setInterval(()=>{const v=a.volume+(target>a.volume?.03:-.05);
-      if(Math.abs(target-a.volume)<=.05){a.volume=target;clearInterval(this.fade);if(!target)a.pause()}else a.volume=Math.max(0,Math.min(1,v))},40);
+    const a=this.get();clearInterval(this.fade);
+    if(!want){ // fade for a fixed time, then pause no matter what: iPhone Safari ignores volume changes
+      if(a.paused)return;const v0=a.volume;let k=0;
+      this.fade=setInterval(()=>{k++;try{a.volume=Math.max(0,v0*(1-k/8))}catch(e){}if(k>=8){clearInterval(this.fade);a.pause()}},40);return}
+    if(a.paused){try{a.volume=0}catch(e){}const p=a.play();
+      // a play that resolves after the player has moved into a game must not keep going
+      if(p&&p.then)p.then(()=>{if(!music.want())a.pause()},()=>{})}
+    const v0=a.volume;let k=0;
+    this.fade=setInterval(()=>{k++;try{a.volume=Math.min(.45,v0+(.45-v0)*k/12)}catch(e){}if(k>=12)clearInterval(this.fade)},40);
   }};
 // the first tap anywhere may be what the browser needs before sound can start
 addEventListener('pointerdown',()=>{if(music.want()&&(!music.el||music.el.paused))music.sync()},true);
