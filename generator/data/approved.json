@@ -4826,6 +4826,445 @@
    "answerWordCount": 3,
    "status": "approved",
    "batch": "batch-004"
+  },
+  {
+   "id": "RV-0001",
+   "puzzle": "SUE PURSE PEED",
+   "answer": "Super speed",
+   "category": "Superhero",
+   "difficulty": "Easy",
+   "qualityScore": 84.4,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0003",
+   "puzzle": "KAPT A NUMB AIR UCK A",
+   "answer": "Captain America",
+   "category": "Superhero",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0004",
+   "puzzle": "CAR PUNT ARE",
+   "answer": "Carpenter",
+   "category": "Occupation",
+   "difficulty": "Medium",
+   "qualityScore": 83.6,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0008",
+   "puzzle": "FLY TO TENDON",
+   "answer": "Flight attendant",
+   "category": "Occupation",
+   "difficulty": "Medium",
+   "qualityScore": 88.3,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 13.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0017",
+   "puzzle": "SEAL I AN",
+   "answer": "Sea lion",
+   "category": "Animal",
+   "difficulty": "Easy",
+   "qualityScore": 83.1,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0018",
+   "puzzle": "SANDY EGGO",
+   "answer": "San Diego",
+   "category": "Place",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 2,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0019",
+   "puzzle": "HER MY O KNEE",
+   "answer": "Hermione",
+   "category": "Person",
+   "difficulty": "Medium",
+   "qualityScore": 82.8,
+   "scores": {
+    "phoneticAccuracy": 38.7,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 8.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0020",
+   "puzzle": "BALL ACE LIP HERS",
+   "answer": "Ballet slippers",
+   "category": "Clothing",
+   "difficulty": "Easy",
+   "qualityScore": 67.6,
+   "scores": {
+    "phoneticAccuracy": 28.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 1.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0021",
+   "puzzle": "SUE PURSUIT",
+   "answer": "Super suit",
+   "category": "Superhero",
+   "difficulty": "Easy",
+   "qualityScore": 80.8,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 7.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 2,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0022",
+   "puzzle": "PAY NONE THAN HECK",
+   "answer": "Pain in the neck",
+   "category": "Expression",
+   "difficulty": "Medium",
+   "qualityScore": 80.4,
+   "scores": {
+    "phoneticAccuracy": 37.1,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 13.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 4,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0023",
+   "puzzle": "GILL AGAIN SILENT",
+   "answer": "Gilligan's Island",
+   "category": "Television",
+   "difficulty": "Medium",
+   "qualityScore": 80.3,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0024",
+   "puzzle": "IN DIRK OF ARE",
+   "answer": "Under cover",
+   "category": "Superhero",
+   "difficulty": "Hard",
+   "qualityScore": 94.2,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0025",
+   "puzzle": "TIRT ILL NEXT WET ARE",
+   "answer": "Turtleneck sweater",
+   "category": "Clothing",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0027",
+   "puzzle": "SOME BUD EAT ILL OF",
+   "answer": "Somebody to Love",
+   "category": "Song",
+   "difficulty": "Expert",
+   "qualityScore": 88.0,
+   "scores": {
+    "phoneticAccuracy": 39.1,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 10.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0028",
+   "puzzle": "TACK SKULL HECTOR",
+   "answer": "Tax collector",
+   "category": "Occupation",
+   "difficulty": "Hard",
+   "qualityScore": 87.0,
+   "scores": {
+    "phoneticAccuracy": 37.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 12.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0029",
+   "puzzle": "PATTY OFER NICHE ARE",
+   "answer": "Patio furniture",
+   "category": "Household",
+   "difficulty": "Expert",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 38.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 2.2
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0030",
+   "puzzle": "PORK SON TRAY CREE A SHUN",
+   "answer": "Parks and Recreation",
+   "category": "Television",
+   "difficulty": "Expert",
+   "qualityScore": 90.8,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.3
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0031",
+   "puzzle": "FURTHER A CARD",
+   "answer": "For the record",
+   "category": "Expression",
+   "difficulty": "Hard",
+   "qualityScore": 86.9,
+   "scores": {
+    "phoneticAccuracy": 38.6,
+    "wordBoundaryDisruption": 17.5,
+    "visualDeception": 15.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0032",
+   "puzzle": "FIN A SIN STRICT ARE",
+   "answer": "Fitness instructor",
+   "category": "Occupation",
+   "difficulty": "Hard",
+   "qualityScore": 90.0,
+   "scores": {
+    "phoneticAccuracy": 36.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0033",
+   "puzzle": "SEE CHRIS AN TAW",
+   "answer": "Secret Santa",
+   "category": "Culture",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0035",
+   "puzzle": "HAD NUMB AUNT AN UH",
+   "answer": "Hannah Montana",
+   "category": "Television",
+   "difficulty": "Expert",
+   "qualityScore": 88.5,
+   "scores": {
+    "phoneticAccuracy": 34.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.2
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0037",
+   "puzzle": "FOR THE JEWEL HYPER AID",
+   "answer": "Fourth of July parade",
+   "category": "Culture",
+   "difficulty": "Expert",
+   "qualityScore": 83.7,
+   "scores": {
+    "phoneticAccuracy": 37.6,
+    "wordBoundaryDisruption": 16.7,
+    "visualDeception": 14.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 4,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0038",
+   "puzzle": "BIT WIENER AWR CAN DAY HARP LESS",
+   "answer": "Between a rock and a hard place",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 7,
+   "answerWordCount": 7,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0039",
+   "puzzle": "MA CA ROW NICE ELLE ED",
+   "answer": "Macaroni salad",
+   "category": "Food",
+   "difficulty": "Expert",
+   "qualityScore": 84.8,
+   "scores": {
+    "phoneticAccuracy": 31.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.0
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
+  },
+  {
+   "id": "RV-0040",
+   "puzzle": "SPOR SON OUNCE ARE",
+   "answer": "Sports announcer",
+   "category": "Occupation",
+   "difficulty": "Medium",
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "revisions-combined"
   }
  ]
 }
