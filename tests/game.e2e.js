@@ -147,6 +147,64 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     assert.deepEqual(await scores(p), [0, 0]);
   });
 
+  // deck metadata for checking what the game serves
+  const DECK = (() => { const src = require('fs').readFileSync(require('path').join(__dirname, '..', 'index.html'), 'utf8');
+    return Function('return ' + src.split('\n').find(l => l.startsWith('const P=')).slice(8).replace(/;$/, ''))(); })();
+  const byText = Object.fromEntries(DECK.map(d => [d[1].toUpperCase(), d]));
+  const shown = async p => byText[(await p.innerText('.gab')).trim().toUpperCase()];
+  async function rapidPlay(p, n) { const out = []; for (let i = 0; i < n; i++) { out.push(await shown(p)); await A(p, 'retreat'); } return out; }
+  async function setupMix(p, { diff, cats } = {}) {
+    await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'setMode', 'rapid'); await A(p, 'toSettings'); await A(p, 'setTime', 180);
+    if (diff) await A(p, 'setDiff', diff);
+    if (cats) for (const k of ['pop', 'food', 'say', 'home', 'out', 'life']) if (!cats.includes(k)) await A(p, 'togCat', k);
+    await A(p, 'setFreq', 0); await A(p, 'start'); await mission(p);
+  }
+
+  await t('Difficulty: Easy serves only Easy puzzles; Expert only Expert', async p => {
+    await setupMix(p, { diff: 'E' });
+    const a = await rapidPlay(p, 25); assert.ok(a.every(d => d && d[4] === 'E'), a.map(d => d && d[4]).join(''));
+    await A(p, 'pause'); await A(p, 'exit'); await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings');
+    await A(p, 'setDiff', 'X'); await A(p, 'start'); await mission(p);
+    const b = await rapidPlay(p, 25); assert.ok(b.every(d => d && d[4] === 'X'));
+    assert.match(await (async () => { await A(p, 'pause'); await A(p, 'exit'); await A(p, 'continue'); await A(p, 'resume'); return 'ok'; })(), /ok/);
+  });
+
+  await t('Categories: only the chosen groups; the brief names the mix; settings show counts', async p => {
+    await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings');
+    assert.match(await text(p), /279 puzzles in this mix/);
+    await A(p, 'setMode', 'rapid').catch(() => {});
+    for (const k of ['pop', 'say', 'home', 'out', 'life']) await A(p, 'togCat', k);
+    assert.match(await text(p), /37 puzzles in this mix/);
+    await A(p, 'togCat', 'food');                       // can't switch off the last one
+    assert.match(await text(p), /37 puzzles in this mix/);
+    await A(p, 'setFreq', 0); await A(p, 'start');
+    assert.match(await text(p), /Puzzles\s*Mixed · Food & Drink/);
+    await mission(p);
+    const a = []; for (let i = 0; i < 3; i++) { a.push(await shown(p)); await pow(p); }
+    assert.ok(a.every(d => d[3] === 'Food'));
+  });
+
+  await t('Too small a mix (Easy + Sayings = 1 puzzle): warning shown and Start disabled', async p => {
+    await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings'); await A(p, 'setDiff', 'E');
+    for (const k of ['pop', 'food', 'home', 'out', 'life']) await A(p, 'togCat', k);
+    assert.match(await text(p), /1 puzzles in this mix[\s\S]*at least 12/);
+    assert.ok(await p.locator('[data-a="start"]').isDisabled());
+  });
+
+  await t('No repeats: unseen puzzles come first across games, until the whole mix has been seen', async p => {
+    await setupMix(p, { diff: 'X', cats: ['life'] });   // 12 puzzles
+    const first = await rapidPlay(p, 8); first.push(await shown(p));   // 9 seen: the 9th is on screen now
+    await A(p, 'pause'); await A(p, 'askRestart'); await A(p, 'rematch'); await mission(p);
+    const second = await rapidPlay(p, 3);
+    const ids = new Set(first.map(d => d[0]));
+    assert.ok(second.every(d => !ids.has(d[0])), 'new game started with puzzles already seen');
+    assert.equal(new Set([...first, ...second].map(d => d[0])).size, 12, 'all 12 different');
+    // the mix is now fully seen: the next game starts a fresh cycle, so all 12 are available again
+    await A(p, 'pause'); await A(p, 'askRestart'); await A(p, 'rematch'); await mission(p);
+    const third = await rapidPlay(p, 12);
+    assert.equal(new Set(third.map(d => d[0])).size, 12);
+  });
+
   console.log(`\n${pass} passed, ${fail} failed`);
   process.exit(fail ? 1 : 0);
 })();
