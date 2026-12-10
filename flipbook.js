@@ -376,7 +376,8 @@
     function layout() {
       const vw = innerWidth, vh = innerHeight, portrait = vw < vh * 1.05;
       H = portrait ? Math.min(vh * .74, vw * .84 * 1.5) : Math.min(vh * .82, vw * .42 * 1.5);
-      W = H / 1.5;
+      // whole-pixel strips: fractional strip widths leave hairline seams between 3D layers
+      W = Math.floor(H / 1.5 / STRIPS) * STRIPS; H = W * 1.5;
       const x = portrait ? (vw - W) / 2 : vw / 2;
       const s = el.style;
       s.setProperty('--w', W + 'px'); s.setProperty('--h', H + 'px'); s.setProperty('--sw', (W / STRIPS) + 'px');

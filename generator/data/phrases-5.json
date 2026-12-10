@@ -1,0 +1,1515 @@
+{
+"_note": "Batch 5 phrases (overnight Expert run): familiar answers not in any earlier set or the deck.",
+"phrases": [
+{
+"answer": "Vanilla frosting",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Avocado toast",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Buttermilk biscuit",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Cornbread muffin",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Cherry cobbler",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Lemon meringue",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Angel food cake",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Devil's food cake",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Pineapple upside-down cake",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Ice cream cone",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Caramel popcorn",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Kettle corn",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Pretzel bites",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Chicken tenders",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Tuna sandwich",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Shepherd's pie",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Hash browns",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Waffle iron",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Iced coffee",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Vanilla milkshake",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Cantaloupe",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Honeydew melon",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Pomegranate",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Clementine",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Blueberry",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Blackberry",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Broccoli",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Asparagus",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Artichoke",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Eggplant parmesan",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Celery stick",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Zucchini bread",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Spinach dip",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Salsa verde",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Burrito bowl",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Enchilada",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Nachos supreme",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Sesame chicken",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Egg roll",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Fried rice",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Sushi roll",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Ramen noodles",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Spaghetti squash",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Fettuccine alfredo",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Parmesan cheese",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Swiss cheese",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Bagel and cream cheese",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Gummy bears",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Oatmeal cookie",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Marshmallow",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "S'mores",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Licorice",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Popsicle",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Chocolate bar",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Cheesecake",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Doughnut hole",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Muffin top",
+"category": "Food",
+"familiarity": 5
+},
+{
+"answer": "Orangutan",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Jaguar",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Hyena",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Opossum",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Beaver dam",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Platypus",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Seahorse",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Hammerhead shark",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Stingray",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Centipede",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Iguana",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Chameleon",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Salamander",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Parakeet",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Cockatoo",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Blue jay",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Robin redbreast",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Turkey vulture",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Chihuahua",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Beagle",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Hamster wheel",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Goldfish bowl",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Buffalo",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Reindeer",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Caribou",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Antelope",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Gazelle",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Llama",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Alpaca",
+"category": "Animal",
+"familiarity": 5
+},
+{
+"answer": "Empire State Building",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Sacramento",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Mississippi",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Missouri",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Oklahoma",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Nevada",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Idaho",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Wyoming",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Nebraska",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Iowa",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Wisconsin",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Michigan",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Illinois",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Indiana",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Pennsylvania",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Connecticut",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Massachusetts",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Vermont",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Maryland",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Virginia",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Carolina",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Georgia",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Alabama",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Louisiana",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Arkansas",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Argentina",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Peru",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Colombia",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Venezuela",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Morocco",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Kenya",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Korea",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Indonesia",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Philippines",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Vietnam",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Thailand",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Denmark",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Finland",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Ukraine",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Poland",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Amsterdam",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Berlin",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Indian Ocean",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Pentagon",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Alcatraz",
+"category": "Place",
+"familiarity": 5
+},
+{
+"answer": "Toothbrush holder",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Dental floss",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Clothes dryer",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Feather duster",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Dustpan",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Recycling bin",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Freezer burn",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Blender",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Bottle opener",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Cookie sheet",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Mixing bowl",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Dish towel",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Colander",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Silverware",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Placemat",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Candlestick",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Closet door",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Bedroom slippers",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Comforter",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Space heater",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Watering can",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Hammock",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Barbecue grill",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Recliner",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Love seat",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Ottoman",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Chimney",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Basement",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Attic",
+"category": "Household",
+"familiarity": 5
+},
+{
+"answer": "Telephone",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Computer",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Microscope",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Highlighter",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Postage stamp",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Frisbee",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Golf club",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Suitcase",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Briefcase",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Bracelet",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Lottery ticket",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Parking meter",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Mailman's bag",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Lunchbox",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Thermos",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Lemon squeezer",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Guitar",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Piano",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Trumpet",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Saxophone",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Harmonica",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Accordion",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Tambourine",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Xylophone",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Drum set",
+"category": "Object",
+"familiarity": 5
+},
+{
+"answer": "Sombrero",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Bandana",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Turtleneck",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Sweatshirt",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Suspenders",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Cardigan",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Sweater vest",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Swimsuit",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Bikini",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Ball gown",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Superhero cape",
+"category": "Clothing",
+"familiarity": 5
+},
+{
+"answer": "Collarbone",
+"category": "Body",
+"familiarity": 5
+},
+{
+"answer": "Toenail",
+"category": "Body",
+"familiarity": 5
+},
+{
+"answer": "Adam's apple",
+"category": "Body",
+"familiarity": 5
+},
+{
+"answer": "Cheekbone",
+"category": "Body",
+"familiarity": 5
+},
+{
+"answer": "Thumbnail",
+"category": "Body",
+"familiarity": 5
+},
+{
+"answer": "Easy as pie",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Best of both worlds",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Are you kidding me",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "See you later",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "On your mark",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Abracadabra",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Peekaboo",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Cock-a-doodle-doo",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Knock knock",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Holy cow",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Easy peasy",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Hunky-dory",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Fiddlesticks",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Gobbledygook",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Hullabaloo",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Higgledy-piggledy",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Topsy-turvy",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Wishy-washy",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Helter-skelter",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Hanky-panky",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Hodgepodge",
+"category": "Expression",
+"familiarity": 5
+},
+{
+"answer": "Green Arrow",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Cyclops",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Storm",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Deadpool",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Loki",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Scarlet Witch",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Silver Surfer",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Batcave",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Metropolis",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Venom",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Thanos",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Ultron",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Holy smokes Batman",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Able to leap tall buildings",
+"category": "Superhero",
+"familiarity": 5
+},
+{
+"answer": "Encanto",
+"category": "Movie",
+"familiarity": 5
+},
+{
+"answer": "Karate Kid",
+"category": "Movie",
+"familiarity": 5
+},
+{
+"answer": "Ghost",
+"category": "Movie",
+"familiarity": 5
+},
+{
+"answer": "Avatar",
+"category": "Movie",
+"familiarity": 5
+},
+{
+"answer": "Inception",
+"category": "Movie",
+"familiarity": 5
+},
+{
+"answer": "Pokemon",
+"category": "Television",
+"familiarity": 5
+},
+{
+"answer": "Old MacDonald",
+"category": "Song",
+"familiarity": 5
+},
+{
+"answer": "Imagine",
+"category": "Song",
+"familiarity": 5
+},
+{
+"answer": "Margaritaville",
+"category": "Song",
+"familiarity": 5
+},
+{
+"answer": "Stairway to Heaven",
+"category": "Song",
+"familiarity": 5
+},
+{
+"answer": "Mark Twain",
+"category": "Person",
+"familiarity": 5
+},
+{
+"answer": "Beyonce",
+"category": "Person",
+"familiarity": 5
+},
+{
+"answer": "Pediatrician",
+"category": "Occupation",
+"familiarity": 5
+},
+{
+"answer": "Architect",
+"category": "Occupation",
+"familiarity": 5
+},
+{
+"answer": "Bartender",
+"category": "Occupation",
+"familiarity": 5
+},
+{
+"answer": "Accountant",
+"category": "Occupation",
+"familiarity": 5
+},
+{
+"answer": "Judge Judy",
+"category": "Occupation",
+"familiarity": 5
+},
+{
+"answer": "Gymnasium",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Whiteboard",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Composition notebook",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Long division",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Geography",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Algebra",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Geometry",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Chemistry",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Biology",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Physics",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Graduation",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Homecoming",
+"category": "School",
+"familiarity": 5
+},
+{
+"answer": "Soccer",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Tennis",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Badminton",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Boxing match",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Karate",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Skateboarding",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Snowboarding",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Swimming",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Diving board",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Hurdles",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Tag you're it",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Monopoly",
+"category": "Sport",
+"familiarity": 5
+},
+{
+"answer": "Kayak",
+"category": "Transportation",
+"familiarity": 5
+},
+{
+"answer": "Taxicab",
+"category": "Transportation",
+"familiarity": 5
+},
+{
+"answer": "Station wagon",
+"category": "Transportation",
+"familiarity": 5
+},
+{
+"answer": "Convertible",
+"category": "Transportation",
+"familiarity": 5
+},
+{
+"answer": "Steamroller",
+"category": "Transportation",
+"familiarity": 5
+},
+{
+"answer": "Cement mixer",
+"category": "Transportation",
+"familiarity": 5
+},
+{
+"answer": "Escalator",
+"category": "Transportation",
+"familiarity": 5
+},
+{
+"answer": "Elevator",
+"category": "Transportation",
+"familiarity": 5
+},
+{
+"answer": "Avalanche",
+"category": "Nature",
+"familiarity": 5
+},
+{
+"answer": "Blizzard",
+"category": "Nature",
+"familiarity": 5
+},
+{
+"answer": "Daffodil",
+"category": "Nature",
+"familiarity": 5
+},
+{
+"answer": "Rosebush",
+"category": "Nature",
+"familiarity": 5
+},
+{
+"answer": "Evergreen",
+"category": "Nature",
+"familiarity": 5
+},
+{
+"answer": "Mountain range",
+"category": "Nature",
+"familiarity": 5
+},
+{
+"answer": "Big Dipper",
+"category": "Nature",
+"familiarity": 5
+},
+{
+"answer": "Halloween",
+"category": "Culture",
+"familiarity": 5
+},
+{
+"answer": "Thanksgiving",
+"category": "Culture",
+"familiarity": 5
+},
+{
+"answer": "Wedding reception",
+"category": "Culture",
+"familiarity": 5
+},
+{
+"answer": "Baby shower",
+"category": "Culture",
+"familiarity": 5
+},
+{
+"answer": "Camping trip",
+"category": "Culture",
+"familiarity": 5
+},
+{
+"answer": "Parade",
+"category": "Culture",
+"familiarity": 5
+},
+{
+"answer": "Carnival",
+"category": "Culture",
+"familiarity": 5
+},
+{
+"answer": "Circus",
+"category": "Culture",
+"familiarity": 5
+},
+{
+"answer": "Rodeo",
+"category": "Culture",
+"familiarity": 5
+},
+{
+"answer": "Magic show",
+"category": "Culture",
+"familiarity": 5
+}
+]
+}

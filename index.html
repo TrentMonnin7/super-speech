@@ -558,7 +558,12 @@ const music={el:null,fade:0,intro:false,
 addEventListener('pointerdown',()=>{if(music.want()&&(!music.el||music.el.paused))music.sync()},true);
 addEventListener('keydown',()=>{if(music.want()&&(!music.el||music.el.paused))music.sync()},true);
 document.addEventListener('visibilitychange',()=>music.sync());
-function render(){$('#app').innerHTML=V[S.scr]();overlay();save();music.sync()}
+function render(){
+  let html;
+  // A saved game the current code can't draw (an older save, a damaged one) must never
+  // leave a blank page: keep the player's settings, drop the game, go to the menu.
+  try{html=(V[S.scr]||V.menu)()}catch(e){console.error(e);S={...fresh(),names:S.names,mode:S.mode,time:S.time,win:S.win,freq:S.freq,takeover:S.takeover,music:S.music,riffle:S.riffle,diff:S.diff,cats:S.cats};html=V.menu()}
+  $('#app').innerHTML=html;overlay();save();music.sync()}
 
 // Quick silent page riffle between screens (a prototype: on/off in settings). The next
 // screen is drawn underneath at once; the riffle plays over it and fades away. Skipped
