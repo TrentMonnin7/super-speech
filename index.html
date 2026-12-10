@@ -617,11 +617,11 @@ function riffle(){
   SSFlip.play({count:4,duration:650,cover:false,finale:false,skippable:false});
 }
 // Puzzle flags: players mark a puzzle as bad or too easy on the results screen. Each phone
-// remembers its own flags (ss-flags) and sends them to the artifact's db, collection "flags",
-// one document per flag, readable only by the owner. Flags waiting to be sent are retried on
-// every start. Nothing in the deck changes because of a flag.
+// remembers its own flags (ss-flags) and sends them on: to /api/flags (Upstash Redis) when the
+// game is served from Vercel, otherwise to the Claude artifact's db (collection "flags"). Flags
+// waiting to be sent are retried on every start. Nothing in the deck changes because of a flag.
 const FLAG_WHY={bad:'Bad puzzle',easy:'Too easy'};
-let flagFor=null,flagDb;
+let flagFor=null,flagSink;
 const flags={
   get(){try{return JSON.parse(localStorage.getItem('ss-flags')||'{}')}catch(e){return{}}},
   put(o){try{localStorage.setItem('ss-flags',JSON.stringify(o))}catch(e){}},
@@ -629,16 +629,22 @@ const flags={
     if(old&&old.doc)(o._del=o._del||[]).push(old.doc);
     if(r)o[id]={r,at:new Date().toISOString(),doc:null};else delete o[id];
     this.put(o);this.sync()},
-  db(){return flagDb||(flagDb=window.claude?.use?window.claude.use('db').catch(()=>null):Promise.resolve(null))},
+  // where flags go: {set(doc,data),del(doc)} or null when nowhere is reachable right now
+  sink(){return flagSink||(flagSink=(async()=>{
+    try{const r=await fetch('api/flags?ping=1',{cache:'no-store'});
+      if(r.ok&&(await r.json()).ok){const call=async(m,q,b)=>{const x=await fetch('api/flags'+q,{method:m,headers:b?{'Content-Type':'application/json'}:{},body:b?JSON.stringify(b):undefined});if(!x.ok&&x.status!==404)throw new Error(x.status)};
+        return {set:(doc,d)=>call('POST','',{id:doc,...d}),del:doc=>call('DELETE','?id='+encodeURIComponent(doc))}}}catch(e){}
+    const db=window.claude?.use?await window.claude.use('db').catch(()=>null):null;
+    return db?{set:(doc,d)=>db.doc('flags/'+doc).set(d),del:doc=>db.doc('flags/'+doc).delete()}:null})().then(x=>{if(!x)flagSink=null;return x}))},
   async sync(){
     if(this.busy)return;this.busy=true;
-    try{const db=await this.db();if(!db)return;
+    try{const sink=await this.sink();if(!sink)return;
       let o=this.get();
-      for(const d of o._del||[]){try{await db.doc('flags/'+d).delete()}catch(e){}o=this.get();o._del=(o._del||[]).filter(x=>x!==d);this.put(o)}
+      for(const d of o._del||[]){await sink.del(d);o=this.get();o._del=(o._del||[]).filter(x=>x!==d);this.put(o)}
       for(const [id,f] of Object.entries(this.get())){
         if(id==='_del'||f.doc||!PZ[id])continue;
-        const doc=id+'-'+Math.random().toString(36).slice(2,10),p=PZ[id];
-        await db.doc('flags/'+doc).set({puzzle:+id,text:p[1],answer:p[2],category:p[3]||'',difficulty:p[4]||'',reason:f.r,at:f.at});
+        const doc=id+'-'+(Math.random().toString(36).slice(2)+Math.random().toString(36).slice(2)).slice(0,12),p=PZ[id];
+        await sink.set(doc,{puzzle:+id,text:p[1],answer:p[2],category:p[3]||'',difficulty:p[4]||'',reason:f.r,at:f.at});
         o=this.get();if(o[id]&&o[id].at===f.at){o[id].doc=doc;this.put(o)}else{(o._del=o._del||[]).push(doc);this.put(o)}
       }
     }catch(e){}finally{this.busy=false}

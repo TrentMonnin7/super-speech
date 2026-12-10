@@ -40,10 +40,18 @@ New games deal unseen puzzles first, and the memory resets once every puzzle in 
 
 After each mission the results screen lists every puzzle played, each with a ⚑ button. Tapping it
 asks for a reason: **Bad puzzle** or **Too easy** (the flag can be changed or removed later from the
-same screen). Each phone remembers its own flags (`ss-flags` in local storage) and sends them to the
-artifact's database, collection `flags`, one document per flag:
-`{puzzle, text, answer, category, difficulty, reason, at}`. Flags made offline are sent the next time
-the game opens. Flags are for review only: nothing in the deck changes because of one.
+same screen). Each phone remembers its own flags (`ss-flags` in local storage) and sends them on, one record
+per flag: `{id, puzzle, text, answer, category, difficulty, reason, at}`. Flags made offline are sent
+the next time the game opens. Flags are for review only: nothing in the deck changes because of one.
+
+- **On Vercel** the game sends flags to `api/flags.js`, a serverless function that stores them in the
+  project's Upstash Redis. The Redis credentials stay on the server. The function reads
+  `KV_REST_API_URL` / `KV_REST_API_TOKEN` (set by Vercel's Upstash integration) or
+  `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN`. In Redis: hash `flags` (id → JSON),
+  sorted set `flags:by-time`, and `flags:count:<puzzle>` (reason → count). It allows 30 flags a minute
+  per address. To list every flag, set `FLAGS_ADMIN_KEY` in Vercel and call
+  `GET /api/flags` with `Authorization: Bearer <FLAGS_ADMIN_KEY>`.
+- **As a Claude artifact** (no `/api`), flags go to the artifact's database, collection `flags`.
 
 ### Page-turn transitions (prototype)
 
@@ -95,6 +103,7 @@ description, effect, params, eligibility rule, enforcement, art and icon.
 | `index.html` | The game: markup, styles, logic and the puzzle deck |
 | `flipbook.js` | Comic-book page-flip component: the intro (once per browser session, skippable, reduced-motion aware) and short riffles for transitions, e.g. `SSFlip.play({count:4, duration:650, cover:false, finale:false})` |
 | `sfx/heroic-arrival.mp3` | Theme music "Heroic Arrival" (made with Suno, supplied by the game's owner). Loops on the landing, How to play, setup and victory screens, never during a game; toggle top right, remembered |
+| `api/flags.js` | Vercel serverless function: stores puzzle flags in Upstash Redis |
 | `encounters.js` | Encounter engine: the 16 cards, roll, eligibility, hints, timers, scoring (no DOM) |
 | `tests/` | `tests/run-all.sh` runs everything: the engine tests (`node --test`), then the browser suites `game.e2e.js` (scoring, steals, modes, puzzle mix), `e2e.js` (encounters), `intro.e2e.js`, `music.e2e.js`, `riffle.e2e.js` and `layout.e2e.js` (every screen's buttons fit on 9 phones/tablets, portrait and landscape). `loadtime.js` measures a first visit on throttled 4G and slow networks |
 | `landing.jpg`, `landing-1024.jpg` | Landing-page art (title, both Hero Leagues and The Silencer); the 1024px copy is served to phones |
