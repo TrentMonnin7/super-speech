@@ -171,12 +171,12 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
 
   await t('Categories: only the chosen groups; the brief names the mix; settings show counts', async p => {
     await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings');
-    assert.match(await text(p), /279 puzzles in this mix/);
+    assert.match(await text(p), /307 puzzles in this mix/);
     await A(p, 'setMode', 'rapid').catch(() => {});
     for (const k of ['pop', 'say', 'home', 'out', 'life']) await A(p, 'togCat', k);
-    assert.match(await text(p), /37 puzzles in this mix/);
+    assert.match(await text(p), /42 puzzles in this mix/);
     await A(p, 'togCat', 'food');                       // can't switch off the last one
-    assert.match(await text(p), /37 puzzles in this mix/);
+    assert.match(await text(p), /42 puzzles in this mix/);
     await A(p, 'setFreq', 0); await A(p, 'start');
     assert.match(await text(p), /Puzzles\s*Mixed · Food & Drink/);
     await mission(p);

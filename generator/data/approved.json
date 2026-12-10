@@ -5265,6 +5265,538 @@
    "answerWordCount": 2,
    "status": "approved",
    "batch": "revisions-combined"
+  },
+  {
+   "id": "SS5-001",
+   "puzzle": "CHAIR EAT A MAY TOE",
+   "answer": "Cherry tomato",
+   "difficulty": "Easy",
+   "qualityScore": 96.8,
+   "scores": {
+    "phoneticAccuracy": 39.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Food",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-002",
+   "puzzle": "BACH STIR DULL",
+   "answer": "Box turtle",
+   "difficulty": "Expert",
+   "qualityScore": 95.4,
+   "scores": {
+    "phoneticAccuracy": 37.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Animal",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-003",
+   "puzzle": "BOUGHT A LOW PIN ARE",
+   "answer": "Bottle opener",
+   "difficulty": "Hard",
+   "qualityScore": 95.4,
+   "scores": {
+    "phoneticAccuracy": 37.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Household",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-004",
+   "puzzle": "PETE SUCK HUT ARE",
+   "answer": "Pizza cutter",
+   "difficulty": "Hard",
+   "qualityScore": 95.0,
+   "scores": {
+    "phoneticAccuracy": 37.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Household",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-005",
+   "puzzle": "WHO LESS CURT",
+   "answer": "Hula skirt",
+   "difficulty": "Easy",
+   "qualityScore": 94.2,
+   "scores": {
+    "phoneticAccuracy": 37.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Clothing",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-007",
+   "puzzle": "SUE PLAY DULL",
+   "answer": "Soup ladle",
+   "difficulty": "Expert",
+   "qualityScore": 93.6,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Household",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-008",
+   "puzzle": "IN DEE A NO SHUN",
+   "answer": "Indian Ocean",
+   "difficulty": "Medium",
+   "qualityScore": 93.6,
+   "scores": {
+    "phoneticAccuracy": 39.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Place",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-009",
+   "puzzle": "SELL A REESE TECH",
+   "answer": "Celery stick",
+   "difficulty": "Easy",
+   "qualityScore": 92.8,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Food",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-010",
+   "puzzle": "WATT ARE INK IN",
+   "answer": "Watering can",
+   "difficulty": "Expert",
+   "qualityScore": 92.8,
+   "scores": {
+    "phoneticAccuracy": 37.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Household",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-011",
+   "puzzle": "LAW TO RITA CUT",
+   "answer": "Lottery ticket",
+   "difficulty": "Expert",
+   "qualityScore": 92.8,
+   "scores": {
+    "phoneticAccuracy": 35.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Object",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-012",
+   "puzzle": "CHALK LOTS EAR UP",
+   "answer": "Chocolate syrup",
+   "difficulty": "Medium",
+   "qualityScore": 92.7,
+   "scores": {
+    "phoneticAccuracy": 36.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Food",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-013",
+   "puzzle": "MOVE EAST ARE",
+   "answer": "Movie star",
+   "difficulty": "Easy",
+   "qualityScore": 92.4,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Occupation",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-017",
+   "puzzle": "MESH ARE INK UP",
+   "answer": "Measuring cup",
+   "difficulty": "Medium",
+   "qualityScore": 92.0,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Household",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-019",
+   "puzzle": "PUSS IF AGO SHUN",
+   "answer": "Pacific Ocean",
+   "difficulty": "Hard",
+   "qualityScore": 91.7,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.4
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Place",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-020",
+   "puzzle": "SAW KIRK LEASE",
+   "answer": "Soccer cleats",
+   "difficulty": "Medium",
+   "qualityScore": 91.7,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Object",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-021",
+   "puzzle": "ROW DYE LEND",
+   "answer": "Rhode Island",
+   "difficulty": "Easy",
+   "qualityScore": 91.4,
+   "scores": {
+    "phoneticAccuracy": 36.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Place",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-022",
+   "puzzle": "FALL OATH ELITE ARE",
+   "answer": "Follow the leader",
+   "difficulty": "Expert",
+   "qualityScore": 91.3,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 16.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "category": "Sport",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-024",
+   "puzzle": "MUD RAW PALACE",
+   "answer": "Metropolis",
+   "difficulty": "Hard",
+   "qualityScore": 90.9,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "category": "Superhero",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-026",
+   "puzzle": "WHEN DOSE HEAT",
+   "answer": "Window seat",
+   "difficulty": "Hard",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Transportation",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-027",
+   "puzzle": "POUR CRANE JAR",
+   "answer": "Park ranger",
+   "difficulty": "Hard",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Occupation",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-028",
+   "puzzle": "TENT ELF LAS",
+   "answer": "Dental floss",
+   "difficulty": "Hard",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Household",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-030",
+   "puzzle": "TALK OUGHT USED A",
+   "answer": "Taco Tuesday",
+   "difficulty": "Expert",
+   "qualityScore": 90.0,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Food",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-033",
+   "puzzle": "STARE WAIT AHEAD VAN",
+   "answer": "Stairway to Heaven",
+   "difficulty": "Hard",
+   "qualityScore": 89.6,
+   "scores": {
+    "phoneticAccuracy": 35.0,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 16.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "category": "Song",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-034",
+   "puzzle": "WHISK ON SON",
+   "answer": "Wisconsin",
+   "difficulty": "Medium",
+   "qualityScore": 89.6,
+   "scores": {
+    "phoneticAccuracy": 38.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "category": "Place",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-036",
+   "puzzle": "COME HE LEE AN",
+   "answer": "Chameleon",
+   "difficulty": "Expert",
+   "qualityScore": 89.0,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "category": "Animal",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-040",
+   "puzzle": "INCH ILL ODD A",
+   "answer": "Enchilada",
+   "difficulty": "Easy",
+   "qualityScore": 88.1,
+   "scores": {
+    "phoneticAccuracy": 36.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "category": "Food",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-041",
+   "puzzle": "LAW STUNT RINSE LAY SHUN",
+   "answer": "Lost in translation",
+   "difficulty": "Expert",
+   "qualityScore": 88.0,
+   "scores": {
+    "phoneticAccuracy": 37.7,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 3.9
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "category": "Expression",
+   "status": "approved",
+   "batch": "batch-005"
+  },
+  {
+   "id": "SS5-043",
+   "puzzle": "ELLE A FUN TENTH ARE WHOM",
+   "answer": "Elephant in the room",
+   "difficulty": "Expert",
+   "qualityScore": 86.6,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 21.7,
+    "visualDeception": 17.0,
+    "answerFamiliarity": 8.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 4,
+   "category": "Expression",
+   "status": "approved",
+   "batch": "batch-005"
   }
  ]
 }

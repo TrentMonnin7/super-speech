@@ -51,6 +51,7 @@ A hand-edited puzzle keeps its old scores until you rescore it with the `score` 
 - `data/phrases.json`: the first 397 answers (batches 1 and 2).
 - `data/phrases-2.json`: 1,000 more, spread over 20 categories (batch 3).
 - `data/phrases-3.json`: 1,000 multi-word phrases of 3+ syllables (batch 4).
-- `data/phrases-reserve.json`: 585 written but not yet run.
+- `data/phrases-reserve.json`: 585 more (run in batch 5).
+- `data/phrases-5.json`: 302 more (batch 5, Expert only; other passing puzzles in `output/batch-005-nonexpert.json`).
 
 Only answers rated 4 or 5 for familiarity are included, since an unfamiliar answer can't score well.
