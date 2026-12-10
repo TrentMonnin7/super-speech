@@ -3116,6 +3116,1716 @@
    "answerWordCount": 1,
    "status": "approved",
    "batch": "batch-003"
+  },
+  {
+   "id": "SS-0005",
+   "puzzle": "GROSS ARE EAST OR",
+   "answer": "Grocery store",
+   "category": "Place",
+   "difficulty": "Expert",
+   "qualityScore": 94.8,
+   "scores": {
+    "phoneticAccuracy": 39.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0006",
+   "puzzle": "WHY LEAK I O TEA",
+   "answer": "Wiley Coyote",
+   "category": "Person",
+   "difficulty": "Expert",
+   "qualityScore": 94.6,
+   "scores": {
+    "phoneticAccuracy": 38.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0007",
+   "puzzle": "SON EAT A",
+   "answer": "Sunny day",
+   "category": "Nature",
+   "difficulty": "Expert",
+   "qualityScore": 94.3,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0009",
+   "puzzle": "KEPT INCH AXE PAIR O",
+   "answer": "Captain Jack Sparrow",
+   "category": "Person",
+   "difficulty": "Expert",
+   "qualityScore": 94.3,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0010",
+   "puzzle": "LAWN TREAT IT URGE AND",
+   "answer": "Laundry detergent",
+   "category": "Household",
+   "difficulty": "Expert",
+   "qualityScore": 94.2,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0011",
+   "puzzle": "RAY NEED A",
+   "answer": "Rainy day",
+   "category": "Nature",
+   "difficulty": "Medium",
+   "qualityScore": 94.2,
+   "scores": {
+    "phoneticAccuracy": 39.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0012",
+   "puzzle": "HOW SPORE TEA",
+   "answer": "House party",
+   "category": "Culture",
+   "difficulty": "Easy",
+   "qualityScore": 94.0,
+   "scores": {
+    "phoneticAccuracy": 38.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0013",
+   "puzzle": "COUGH HIM ACRE",
+   "answer": "Coffee maker",
+   "category": "Household",
+   "difficulty": "Hard",
+   "qualityScore": 93.9,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0014",
+   "puzzle": "LAW KIRK ON BEEN A SHUN",
+   "answer": "Locker combination",
+   "category": "School",
+   "difficulty": "Expert",
+   "qualityScore": 93.8,
+   "scores": {
+    "phoneticAccuracy": 36.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0017",
+   "puzzle": "HALL IT ACE EASE AN",
+   "answer": "Holiday season",
+   "category": "Culture",
+   "difficulty": "Hard",
+   "qualityScore": 93.4,
+   "scores": {
+    "phoneticAccuracy": 37.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0019",
+   "puzzle": "MAY PULSE EAR UP",
+   "answer": "Maple syrup",
+   "category": "Food",
+   "difficulty": "Hard",
+   "qualityScore": 93.2,
+   "scores": {
+    "phoneticAccuracy": 39.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0020",
+   "puzzle": "CANNED EAST OR",
+   "answer": "Candy store",
+   "category": "Place",
+   "difficulty": "Hard",
+   "qualityScore": 93.1,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0026",
+   "puzzle": "HIM URGE AN SEER WHOM",
+   "answer": "Emergency room",
+   "category": "Place",
+   "difficulty": "Medium",
+   "qualityScore": 92.9,
+   "scores": {
+    "phoneticAccuracy": 37.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0027",
+   "puzzle": "TEA VEER APART ARE",
+   "answer": "TV reporter",
+   "category": "Occupation",
+   "difficulty": "Expert",
+   "qualityScore": 92.8,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0028",
+   "puzzle": "FUSS EASE OX",
+   "answer": "Fuzzy socks",
+   "category": "Clothing",
+   "difficulty": "Easy",
+   "qualityScore": 92.7,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0029",
+   "puzzle": "PING KEEP RAW MESS",
+   "answer": "Pinky promise",
+   "category": "Body",
+   "difficulty": "Expert",
+   "qualityScore": 92.6,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0031",
+   "puzzle": "GROSS A REAL EAST",
+   "answer": "Grocery list",
+   "category": "Household",
+   "difficulty": "Hard",
+   "qualityScore": 92.6,
+   "scores": {
+    "phoneticAccuracy": 36.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0033",
+   "puzzle": "IN SURE IN SAGE AND",
+   "answer": "Insurance agent",
+   "category": "Occupation",
+   "difficulty": "Medium",
+   "qualityScore": 92.5,
+   "scores": {
+    "phoneticAccuracy": 38.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0034",
+   "puzzle": "SIR CUSP ARE FARM ARE",
+   "answer": "Circus performer",
+   "category": "Occupation",
+   "difficulty": "Hard",
+   "qualityScore": 92.4,
+   "scores": {
+    "phoneticAccuracy": 39.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0036",
+   "puzzle": "DYE MUD IS AN",
+   "answer": "Dime a dozen",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 92.2,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0039",
+   "puzzle": "GEL EAT OWN HUT",
+   "answer": "Jelly doughnut",
+   "category": "Food",
+   "difficulty": "Expert",
+   "qualityScore": 91.9,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0040",
+   "puzzle": "PING CLAIM AN AID",
+   "answer": "Pink lemonade",
+   "category": "Food",
+   "difficulty": "Medium",
+   "qualityScore": 91.9,
+   "scores": {
+    "phoneticAccuracy": 36.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0043",
+   "puzzle": "AWE FEE SPAR TEA",
+   "answer": "Office party",
+   "category": "Culture",
+   "difficulty": "Medium",
+   "qualityScore": 91.7,
+   "scores": {
+    "phoneticAccuracy": 36.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0044",
+   "puzzle": "BAY SEE SLOW DID",
+   "answer": "Bases loaded",
+   "category": "Sport",
+   "difficulty": "Hard",
+   "qualityScore": 91.5,
+   "scores": {
+    "phoneticAccuracy": 37.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0045",
+   "puzzle": "CANNED EAR UP ARE",
+   "answer": "Candy wrapper",
+   "category": "Object",
+   "difficulty": "Hard",
+   "qualityScore": 91.5,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0046",
+   "puzzle": "ME NICE CURT",
+   "answer": "Mini skirt",
+   "category": "Clothing",
+   "difficulty": "Hard",
+   "qualityScore": 91.5,
+   "scores": {
+    "phoneticAccuracy": 36.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0048",
+   "puzzle": "A BOMB A KNOB ELSE GNOME AN",
+   "answer": "Abominable Snowman",
+   "category": "Person",
+   "difficulty": "Expert",
+   "qualityScore": 91.3,
+   "scores": {
+    "phoneticAccuracy": 36.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.9
+   },
+   "puzzleWordCount": 7,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0049",
+   "puzzle": "PICK CHEERED A",
+   "answer": "Picture day",
+   "category": "School",
+   "difficulty": "Hard",
+   "qualityScore": 91.2,
+   "scores": {
+    "phoneticAccuracy": 36.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0050",
+   "puzzle": "MORE COPE O LOW",
+   "answer": "Marco Polo",
+   "category": "Person",
+   "difficulty": "Medium",
+   "qualityScore": 91.2,
+   "scores": {
+    "phoneticAccuracy": 37.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0052",
+   "puzzle": "MISS A REAL OF SCUM PUTT KNEE",
+   "answer": "Misery loves company",
+   "category": "Proverb",
+   "difficulty": "Hard",
+   "qualityScore": 91.1,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 18.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 7,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0053",
+   "puzzle": "DECK STIR SLAB RUDD OR HE",
+   "answer": "Dexter's Laboratory",
+   "category": "Television",
+   "difficulty": "Expert",
+   "qualityScore": 91.1,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.9
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0055",
+   "puzzle": "IN SIGH DOUBT",
+   "answer": "Inside Out",
+   "category": "Movie",
+   "difficulty": "Medium",
+   "qualityScore": 90.8,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 15.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0059",
+   "puzzle": "FORM ARE SMIRK IT",
+   "answer": "Farmers market",
+   "category": "Place",
+   "difficulty": "Hard",
+   "qualityScore": 90.7,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0062",
+   "puzzle": "BACH SAT IS USE",
+   "answer": "Box of tissues",
+   "category": "Household",
+   "difficulty": "Hard",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 36.2,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0063",
+   "puzzle": "WHEN DOSE HILL",
+   "answer": "Window sill",
+   "category": "Household",
+   "difficulty": "Hard",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0066",
+   "puzzle": "O LIMB PACT ARCH",
+   "answer": "Olympic torch",
+   "category": "Sport",
+   "difficulty": "Expert",
+   "qualityScore": 90.0,
+   "scores": {
+    "phoneticAccuracy": 36.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0067",
+   "puzzle": "WHEW PEAK HUSH AN",
+   "answer": "Whoopee cushion",
+   "category": "Object",
+   "difficulty": "Hard",
+   "qualityScore": 90.0,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.9
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0069",
+   "puzzle": "LIE FIFTH UP ARE TEA",
+   "answer": "Life of the party",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 89.7,
+   "scores": {
+    "phoneticAccuracy": 36.2,
+    "wordBoundaryDisruption": 21.7,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 4,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0071",
+   "puzzle": "RANGE HACK IT",
+   "answer": "Rain jacket",
+   "category": "Clothing",
+   "difficulty": "Medium",
+   "qualityScore": 89.5,
+   "scores": {
+    "phoneticAccuracy": 37.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0072",
+   "puzzle": "MOURN INK LORI",
+   "answer": "Morning glory",
+   "category": "Nature",
+   "difficulty": "Hard",
+   "qualityScore": 89.4,
+   "scores": {
+    "phoneticAccuracy": 36.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0073",
+   "puzzle": "MITT ELSE COOL",
+   "answer": "Middle school",
+   "category": "Place",
+   "difficulty": "Hard",
+   "qualityScore": 89.4,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0077",
+   "puzzle": "PURSE IN ALT RAY NEAR",
+   "answer": "Personal trainer",
+   "category": "Occupation",
+   "difficulty": "Expert",
+   "qualityScore": 89.2,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0078",
+   "puzzle": "PRINCE A PULL SAW FUSS",
+   "answer": "Principal's office",
+   "category": "School",
+   "difficulty": "Hard",
+   "qualityScore": 88.8,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 15.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0079",
+   "puzzle": "SOME HERB REESE",
+   "answer": "Summer breeze",
+   "category": "Nature",
+   "difficulty": "Hard",
+   "qualityScore": 88.7,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0082",
+   "puzzle": "PETE SUCK RUST",
+   "answer": "Pizza crust",
+   "category": "Food",
+   "difficulty": "Hard",
+   "qualityScore": 88.5,
+   "scores": {
+    "phoneticAccuracy": 39.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 11.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0083",
+   "puzzle": "STAY CAN DIGS",
+   "answer": "Steak and eggs",
+   "category": "Food",
+   "difficulty": "Hard",
+   "qualityScore": 88.2,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 20.4,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0089",
+   "puzzle": "CHARGE INK A BULL",
+   "answer": "Charging cable",
+   "category": "Object",
+   "difficulty": "Expert",
+   "qualityScore": 87.6,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 12.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0090",
+   "puzzle": "SHORE TENSE WHEAT",
+   "answer": "Short and sweet",
+   "category": "Expression",
+   "difficulty": "Hard",
+   "qualityScore": 87.5,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0091",
+   "puzzle": "SAT ARE DEAN EYED",
+   "answer": "Saturday night",
+   "category": "Culture",
+   "difficulty": "Easy",
+   "qualityScore": 87.3,
+   "scores": {
+    "phoneticAccuracy": 37.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 11.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0092",
+   "puzzle": "PUP EAT AWE GUISE",
+   "answer": "Puppy dog eyes",
+   "category": "Animal",
+   "difficulty": "Hard",
+   "qualityScore": 87.2,
+   "scores": {
+    "phoneticAccuracy": 37.7,
+    "wordBoundaryDisruption": 22.1,
+    "visualDeception": 13.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0093",
+   "puzzle": "WE SHIP HONEST ARE",
+   "answer": "Wish upon a star",
+   "category": "Culture",
+   "difficulty": "Hard",
+   "qualityScore": 86.9,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 20.5,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 4,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0095",
+   "puzzle": "PEE SOME HIND",
+   "answer": "Peace of mind",
+   "category": "Expression",
+   "difficulty": "Hard",
+   "qualityScore": 86.1,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 19.0,
+    "visualDeception": 16.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0096",
+   "puzzle": "BRIDE HELP ARE TEA",
+   "answer": "Bridal party",
+   "category": "Culture",
+   "difficulty": "Hard",
+   "qualityScore": 85.8,
+   "scores": {
+    "phoneticAccuracy": 35.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 13.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0097",
+   "puzzle": "KENT ARE GUARD AND EACH ARE",
+   "answer": "Kindergarten teacher",
+   "category": "Occupation",
+   "difficulty": "Medium",
+   "qualityScore": 85.8,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 12.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0098",
+   "puzzle": "DOG EAT ARE",
+   "answer": "Doggy door",
+   "category": "Household",
+   "difficulty": "Hard",
+   "qualityScore": 85.8,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 12.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0099",
+   "puzzle": "BOOKING AMP ALICE",
+   "answer": "Buckingham Palace",
+   "category": "Place",
+   "difficulty": "Hard",
+   "qualityScore": 85.6,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 12.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0101",
+   "puzzle": "TO MAR O A SON A THIRD A",
+   "answer": "Tomorrow is another day",
+   "category": "Proverb",
+   "difficulty": "Expert",
+   "qualityScore": 84.8,
+   "scores": {
+    "phoneticAccuracy": 36.1,
+    "wordBoundaryDisruption": 19.1,
+    "visualDeception": 14.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 8,
+   "answerWordCount": 4,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0104",
+   "puzzle": "PUP HEAL OF",
+   "answer": "Puppy love",
+   "category": "Expression",
+   "difficulty": "Hard",
+   "qualityScore": 84.7,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 11.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0106",
+   "puzzle": "CHRIS MUSK AIR ILL",
+   "answer": "Christmas carol",
+   "category": "Culture",
+   "difficulty": "Expert",
+   "qualityScore": 84.6,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0107",
+   "puzzle": "CAR NURSE TORE",
+   "answer": "Corner store",
+   "category": "Place",
+   "difficulty": "Medium",
+   "qualityScore": 84.6,
+   "scores": {
+    "phoneticAccuracy": 38.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0108",
+   "puzzle": "BIRTH TAKE ART",
+   "answer": "Birthday card",
+   "category": "Object",
+   "difficulty": "Medium",
+   "qualityScore": 84.5,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0109",
+   "puzzle": "BUM CAN SPY SLOT A",
+   "answer": "Pumpkin spice latte",
+   "category": "Food",
+   "difficulty": "Expert",
+   "qualityScore": 84.5,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 16.5,
+    "visualDeception": 15.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0112",
+   "puzzle": "PORT LEAK LOUD HE",
+   "answer": "Partly cloudy",
+   "category": "Nature",
+   "difficulty": "Medium",
+   "qualityScore": 84.2,
+   "scores": {
+    "phoneticAccuracy": 36.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0113",
+   "puzzle": "PAR DEEP HOP ARE",
+   "answer": "Party popper",
+   "category": "Object",
+   "difficulty": "Hard",
+   "qualityScore": 84.2,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0114",
+   "puzzle": "HAD PEAK AMP ARE",
+   "answer": "Happy camper",
+   "category": "Expression",
+   "difficulty": "Hard",
+   "qualityScore": 84.2,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0116",
+   "puzzle": "AWE LOVE ACE AWE DONE",
+   "answer": "All of a sudden",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 84.0,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 15.6,
+    "visualDeception": 17.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 4,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0118",
+   "puzzle": "HARD WORSE DOOR",
+   "answer": "Hardware store",
+   "category": "Place",
+   "difficulty": "Medium",
+   "qualityScore": 84.0,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0119",
+   "puzzle": "BUM PARK OURS",
+   "answer": "Bumper cars",
+   "category": "Transportation",
+   "difficulty": "Hard",
+   "qualityScore": 83.9,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0120",
+   "puzzle": "ROCK ITS ION TEST",
+   "answer": "Rocket scientist",
+   "category": "Occupation",
+   "difficulty": "Medium",
+   "qualityScore": 83.9,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0121",
+   "puzzle": "PAN A MOCK IN ELLE",
+   "answer": "Panama Canal",
+   "category": "Place",
+   "difficulty": "Medium",
+   "qualityScore": 83.9,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0122",
+   "puzzle": "LUCK HEAP ANY",
+   "answer": "Lucky penny",
+   "category": "Object",
+   "difficulty": "Medium",
+   "qualityScore": 83.8,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0123",
+   "puzzle": "IN STUN TREE PLAY",
+   "answer": "Instant replay",
+   "category": "Sport",
+   "difficulty": "Hard",
+   "qualityScore": 83.6,
+   "scores": {
+    "phoneticAccuracy": 39.1,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 7.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0126",
+   "puzzle": "SNAP INTER DULL",
+   "answer": "Snapping turtle",
+   "category": "Animal",
+   "difficulty": "Hard",
+   "qualityScore": 83.3,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0129",
+   "puzzle": "SPY TERM HUNG KEY",
+   "answer": "Spider monkey",
+   "category": "Animal",
+   "difficulty": "Hard",
+   "qualityScore": 82.8,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0130",
+   "puzzle": "BOB HEAP IN",
+   "answer": "Bobby pin",
+   "category": "Object",
+   "difficulty": "Hard",
+   "qualityScore": 82.8,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0131",
+   "puzzle": "LAW VILLE AMP",
+   "answer": "Lava lamp",
+   "category": "Object",
+   "difficulty": "Hard",
+   "qualityScore": 82.7,
+   "scores": {
+    "phoneticAccuracy": 36.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0133",
+   "puzzle": "SUE NEAR EARL EIGHT ARE",
+   "answer": "Sooner or later",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 82.7,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 15.0,
+    "visualDeception": 15.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0134",
+   "puzzle": "LAUGH TO RISK AN DAY JESS",
+   "answer": "Laughter is contagious",
+   "category": "Proverb",
+   "difficulty": "Expert",
+   "qualityScore": 82.5,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 10.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0136",
+   "puzzle": "AWE LIN THIEF HAM A LEE",
+   "answer": "All in the Family",
+   "category": "Television",
+   "difficulty": "Hard",
+   "qualityScore": 82.4,
+   "scores": {
+    "phoneticAccuracy": 36.3,
+    "wordBoundaryDisruption": 16.9,
+    "visualDeception": 14.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 4,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0137",
+   "puzzle": "ME TON PUTT EIGHT HOSE",
+   "answer": "Meat and potatoes",
+   "category": "Food",
+   "difficulty": "Hard",
+   "qualityScore": 82.4,
+   "scores": {
+    "phoneticAccuracy": 36.8,
+    "wordBoundaryDisruption": 15.0,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0139",
+   "puzzle": "BUD BULB LOW ARE",
+   "answer": "Bubble blower",
+   "category": "Object",
+   "difficulty": "Hard",
+   "qualityScore": 82.4,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0144",
+   "puzzle": "DEN TO STUFF IS",
+   "answer": "Dentist office",
+   "category": "Place",
+   "difficulty": "Easy",
+   "qualityScore": 82.0,
+   "scores": {
+    "phoneticAccuracy": 35.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 9.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0148",
+   "puzzle": "NAVE A REGAIN",
+   "answer": "Never again",
+   "category": "Expression",
+   "difficulty": "Medium",
+   "qualityScore": 81.9,
+   "scores": {
+    "phoneticAccuracy": 35.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 12.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0150",
+   "puzzle": "SITE FORCE AWE RISE",
+   "answer": "Sight for sore eyes",
+   "category": "Expression",
+   "difficulty": "Hard",
+   "qualityScore": 81.7,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 13.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 4,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0152",
+   "puzzle": "TOY LOTS EAT",
+   "answer": "Toilet seat",
+   "category": "Household",
+   "difficulty": "Medium",
+   "qualityScore": 81.5,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0155",
+   "puzzle": "RAW CAN DAY HARP LESS",
+   "answer": "Rock and a hard place",
+   "category": "Expression",
+   "difficulty": "Medium",
+   "qualityScore": 81.3,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 16.7,
+    "visualDeception": 14.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 5,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0156",
+   "puzzle": "LIEU A SUNK LARK",
+   "answer": "Lewis and Clark",
+   "category": "Person",
+   "difficulty": "Hard",
+   "qualityScore": 81.2,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 10.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.7
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0160",
+   "puzzle": "HUMP BAD QUAIL",
+   "answer": "Humpback whale",
+   "category": "Animal",
+   "difficulty": "Easy",
+   "qualityScore": 80.5,
+   "scores": {
+    "phoneticAccuracy": 36.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 10.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.7
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0161",
+   "puzzle": "VILLE A NOR A CHANCE TORY",
+   "answer": "Villain origin story",
+   "category": "Superhero",
+   "difficulty": "Medium",
+   "qualityScore": 80.4,
+   "scores": {
+    "phoneticAccuracy": 36.6,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 6.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
+  },
+  {
+   "id": "SS-0164",
+   "puzzle": "PLAY NONE SOME PILL",
+   "answer": "Plain and simple",
+   "category": "Expression",
+   "difficulty": "Expert",
+   "qualityScore": 80.1,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 13.3,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 3,
+   "status": "approved",
+   "batch": "batch-004"
   }
  ]
 }
