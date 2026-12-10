@@ -53,5 +53,6 @@ A hand-edited puzzle keeps its old scores until you rescore it with the `score` 
 - `data/phrases-3.json`: 1,000 multi-word phrases of 3+ syllables (batch 4).
 - `data/phrases-reserve.json`: 585 more (run in batch 5).
 - `data/phrases-5.json`: 302 more (batch 5, Expert only; other passing puzzles in `output/batch-005-nonexpert.json`).
+- `data/phrases-6.json`: 445 more, 376 of them famous people (batch 6, Expert only; other passing puzzles in `output/batch-006-nonexpert.json`).
 
 Only answers rated 4 or 5 for familiarity are included, since an unfamiliar answer can't score well.
