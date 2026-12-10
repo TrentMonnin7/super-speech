@@ -1,0 +1,2230 @@
+{
+ "_note": "Batch 6 phrases: celebrities and famous people (category Person) plus other familiar answers, none in an earlier set or the deck.",
+ "phrases": [
+  {
+   "answer": "Tom Hanks",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tom Cruise",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Brad Pitt",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Angelina Jolie",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jennifer Aniston",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Leonardo DiCaprio",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Will Smith",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Denzel Washington",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Morgan Freeman",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Meryl Streep",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Julia Roberts",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sandra Bullock",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Johnny Depp",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Keanu Reeves",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dwayne Johnson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kevin Hart",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jim Carrey",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Robin Williams",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Adam Sandler",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ben Stiller",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Eddie Murphy",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jackie Chan",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bruce Lee",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Arnold Schwarzenegger",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sylvester Stallone",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Harrison Ford",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Clint Eastwood",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Samuel Jackson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Nicole Kidman",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Emma Watson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Daniel Radcliffe",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tom Holland",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Zendaya",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ryan Reynolds",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ryan Gosling",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chris Pratt",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chris Evans",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chris Hemsworth",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Scarlett Johansson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Robert Downey",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hugh Jackman",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Matt Damon",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ben Affleck",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "George Clooney",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jennifer Lopez",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jennifer Lawrence",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Anne Hathaway",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Reese Witherspoon",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sarah Jessica Parker",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Madonna",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lady Gaga",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Elton John",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Billy Joel",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Paul McCartney",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "John Lennon",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ringo Starr",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mick Jagger",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bob Dylan",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bob Marley",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Frank Sinatra",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dolly Parton",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Johnny Cash",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Willie Nelson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Garth Brooks",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Shania Twain",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mariah Carey",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Whitney Houston",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Celine Dion",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Britney Spears",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Justin Bieber",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Justin Timberlake",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Miley Cyrus",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Selena Gomez",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ariana Grande",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Katy Perry",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bruno Mars",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ed Sheeran",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Adele",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rihanna",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Drake",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Eminem",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Snoop Dogg",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kanye West",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jay Z",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lil Wayne",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Harry Styles",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Shakira",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pink",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cher",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Prince",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Stevie Wonder",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ray Charles",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Aretha Franklin",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tina Turner",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Diana Ross",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Barbra Streisand",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kelly Clarkson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Carrie Underwood",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Blake Shelton",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Post Malone",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Billie Eilish",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Olivia Rodrigo",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lizzo",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Usher",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "LeBron James",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kobe Bryant",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Shaquille O'Neal",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tiger Woods",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Serena Williams",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Venus Williams",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tom Brady",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Peyton Manning",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Wayne Gretzky",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Usain Bolt",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Michael Phelps",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Simone Biles",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pele",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lionel Messi",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "David Beckham",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mike Tyson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tony Hawk",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Steph Curry",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Magic Johnson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Derek Jeter",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jackie Robinson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lance Armstrong",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kareem Abdul Jabbar",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Joe Montana",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dale Earnhardt",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Winston Churchill",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Napoleon Bonaparte",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Queen Elizabeth",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Princess Diana",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Prince Harry",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Prince William",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "John Kennedy",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Franklin Roosevelt",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Barack Obama",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Michelle Obama",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bill Gates",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Steve Jobs",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Elon Musk",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mark Zuckerberg",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jeff Bezos",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Warren Buffett",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Henry Ford",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Charles Dickens",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dr Seuss",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Stephen King",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Agatha Christie",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ernest Hemingway",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Steven Spielberg",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "George Lucas",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Alfred Hitchcock",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Quentin Tarantino",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tim Burton",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "James Cameron",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Audrey Hepburn",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Elizabeth Taylor",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Judy Garland",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Shirley Temple",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lucille Ball",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bob Hope",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Johnny Carson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jay Leno",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "David Letterman",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jimmy Fallon",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ellen DeGeneres",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jerry Seinfeld",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Larry David",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Steve Martin",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Will Ferrell",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tina Fey",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Amy Poehler",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bill Murray",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chevy Chase",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dan Aykroyd",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "John Candy",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Martha Stewart",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Gordon Ramsay",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Julia Child",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bob Ross",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Steve Irwin",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bill Nye",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jane Goodall",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Simon Cowell",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ryan Seacrest",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kim Kardashian",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Paris Hilton",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Betty White",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Danny DeVito",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Owen Wilson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Vin Diesel",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jason Momoa",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mark Wahlberg",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Matthew McConaughey",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sean Connery",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Daniel Craig",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pierce Brosnan",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Liam Neeson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Gal Gadot",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Margot Robbie",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Emma Stone",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Halle Berry",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Whoopi Goldberg",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Queen Latifah",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Viola Davis",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Octavia Spencer",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jack Nicholson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Al Pacino",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Robert De Niro",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tom Selleck",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Burt Reynolds",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Patrick Swayze",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "John Travolta",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kevin Bacon",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kevin Costner",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mel Gibson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Russell Crowe",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Antonio Banderas",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Salma Hayek",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Penelope Cruz",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cameron Diaz",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Drew Barrymore",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Goldie Hawn",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kate Hudson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jamie Foxx",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chris Rock",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dave Chappelle",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jennifer Garner",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Melissa McCarthy",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rebel Wilson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jack Black",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Seth Rogen",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jonah Hill",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Steve Carell",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Paul Rudd",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jeff Goldblum",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bill Clinton",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hillary Clinton",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ronald Reagan",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Richard Nixon",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jimmy Carter",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dwight Eisenhower",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Frederick Douglass",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pocahontas",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sacagawea",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Davy Crockett",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Daniel Boone",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Wyatt Earp",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Annie Oakley",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Buffalo Bill",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Houdini",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Elvis",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Liberace",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bach",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Frida Kahlo",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Andy Warhol",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Salvador Dali",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rembrandt",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Claude Monet",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sigmund Freud",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Aristotle",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Plato",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Socrates",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Confucius",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Genghis Khan",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "King Tut",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ferdinand Magellan",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lewis Carroll",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Roald Dahl",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Beatrix Potter",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hans Christian Andersen",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jim Henson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Stan Lee",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hulk Hogan",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "John Cena",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Andre the Giant",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mister T",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chuck Norris",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jean Claude Van Damme",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Steven Seagal",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Danny Glover",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ozzy Osbourne",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Alice Cooper",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Freddie Mercury",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "David Bowie",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kurt Cobain",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jimi Hendrix",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Janis Joplin",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jon Bon Jovi",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bruce Springsteen",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Neil Diamond",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Barry Manilow",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lionel Richie",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kenny Rogers",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tony Bennett",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dean Martin",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sammy Davis",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Nat King Cole",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ella Fitzgerald",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Billie Holiday",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Duke Ellington",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Elvis Costello",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tom Petty",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rod Stewart",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Phil Collins",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sting",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bono",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Gwen Stefani",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Avril Lavigne",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Alicia Keys",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Nicki Minaj",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cardi B",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Doja Cat",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dua Lipa",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "The Weeknd",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jennifer Hudson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Christina Aguilera",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jessica Simpson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Hilary Duff",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Lindsay Lohan",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mary Kate Olsen",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Macaulay Culkin",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Neil Patrick Harris",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jerry Springer",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dr Phil",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Steve Harvey",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Regis Philbin",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Alex Trebek",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pat Sajak",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Vanna White",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bob Barker",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Wolf Blitzer",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Walter Cronkite",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Anderson Cooper",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Tom Hiddleston",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Benedict Cumberbatch",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Idris Elba",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chadwick Boseman",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Michael Caine",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Anthony Hopkins",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Helen Mirren",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Judi Dench",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Maggie Smith",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ian McKellen",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Patrick Stewart",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "William Shatner",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Leonard Nimoy",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mark Hamill",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Carrie Fisher",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Henry Winkler",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Ron Howard",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Danny Kaye",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Gene Kelly",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Judy Blume",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Maya Angelou",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Toni Morrison",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Oscar Wilde",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "George Orwell",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Charlotte Bronte",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Emily Dickinson",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Robert Frost",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Walt Whitman",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Paula Abdul",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jennifer Coolidge",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kristen Bell",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Idina Menzel",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Josh Groban",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Michael Buble",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Andrea Bocelli",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Luciano Pavarotti",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Yo Yo Ma",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Kenny G",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Carlos Santana",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Eric Clapton",
+   "category": "Person",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bacon cheeseburger",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sweet potato fries",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Macadamia nut",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Egg drop soup",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Popcorn shrimp",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Peanut butter cup",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Netherlands",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Afghanistan",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Sit on the fence",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "The ball is in your court",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Don't Stop Believing",
+   "category": "Song",
+   "familiarity": 5
+  },
+  {
+   "answer": "Fortress of Solitude",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Safety pin",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Trombone",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mardi Gras",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chicken parmesan",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Beef stroganoff",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Clam chowder",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jalapeno popper",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Red velvet cake",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Rice Krispies treat",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Brussels sprouts",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Green bean casserole",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Gravy boat",
+   "category": "Food",
+   "familiarity": 5
+  },
+  {
+   "answer": "Saint Bernard",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Great Dane",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Dachshund",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Siberian husky",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Border collie",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Persian cat",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Mockingbird",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Cardinal",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Komodo dragon",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Gila monster",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Red panda",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bighorn sheep",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Manatee",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Barracuda",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Piranha",
+   "category": "Animal",
+   "familiarity": 5
+  },
+  {
+   "answer": "Stonehenge",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Taj Mahal",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Colosseum",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Graceland",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Atlantic City",
+   "category": "Place",
+   "familiarity": 5
+  },
+  {
+   "answer": "Pulling my leg",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "The last straw",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Two peas in a pod",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bun in the oven",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Elbow grease",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Fish out of water",
+   "category": "Expression",
+   "familiarity": 5
+  },
+  {
+   "answer": "Boombox",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Jukebox",
+   "category": "Object",
+   "familiarity": 5
+  },
+  {
+   "answer": "Grandfather clock",
+   "category": "Household",
+   "familiarity": 5
+  },
+  {
+   "answer": "Synchronized swimming",
+   "category": "Sport",
+   "familiarity": 5
+  },
+  {
+   "answer": "Locksmith",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Archaeologist",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Meteorologist",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Chauffeur",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Barista",
+   "category": "Occupation",
+   "familiarity": 5
+  },
+  {
+   "answer": "Bachelor party",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Snowball fight",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Campfire",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "Scavenger hunt",
+   "category": "Culture",
+   "familiarity": 5
+  },
+  {
+   "answer": "One Hundred and One Dalmatians",
+   "category": "Movie",
+   "familiarity": 5
+  },
+  {
+   "answer": "Invisible Woman",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Human Torch",
+   "category": "Superhero",
+   "familiarity": 5
+  },
+  {
+   "answer": "Solar eclipse",
+   "category": "Nature",
+   "familiarity": 5
+  },
+  {
+   "answer": "Poncho",
+   "category": "Clothing",
+   "familiarity": 5
+  },
+  {
+   "answer": "Prom queen",
+   "category": "School",
+   "familiarity": 5
+  }
+ ]
+}

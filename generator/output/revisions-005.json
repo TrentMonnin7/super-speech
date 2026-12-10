@@ -1,0 +1,67 @@
+{
+ "batch": "revisions-005",
+ "note": "Batch 5 card sent back for revision. Candidates avoid WHICH, which gave away \"sandwich\". Not in the deck.",
+ "generated": 1,
+ "passed": 1,
+ "kept": 1,
+ "puzzles": [
+  {
+   "puzzle": "TO NESS AN TWITCH",
+   "answer": "Tuna sandwich",
+   "difficulty": "Expert",
+   "qualityScore": 89.8,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (89.8)",
+    "reasons": [
+     "Revision of TO NESS AN WHICH (Batch 5): reviewer marked it too visually obvious. WHICH spelled the end of \"sandwich\", so it is replaced."
+    ],
+    "answerPhonemes": "T UW1 N AH0 S AE1 N D W IH0 CH",
+    "puzzlePhonemes": "T UW1 | N EH1 S | AE1 N | T W IH1 CH",
+    "alignment": "T:T UW1:UW1 N:N EH1:AH0(0.5) S:S AE1:AE1 N:N T:D(0.3) W:W IH1:IH0(0.1) CH:CH",
+    "editDistance": 0.9,
+    "answerBoundaries": [
+     4
+    ],
+    "puzzleBoundaries": [
+     2,
+     5,
+     7
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.857,
+    "spellingCoverage": 0.0
+   },
+   "category": "Food",
+   "id": "RV5-001",
+   "alternatives": [
+    {
+     "puzzle": "TUNE IS AN TWITCH",
+     "qualityScore": 89.3,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.0,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 15.6,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (89.3)"
+    }
+   ]
+  }
+ ]
+}
