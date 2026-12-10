@@ -1,0 +1,2359 @@
+{
+ "batch": "revisions-combined",
+ "generated": 40,
+ "passed": 31,
+ "kept": 40,
+ "puzzles": [
+  {
+   "id": "RV-0001",
+   "puzzle": "SUE PURSE PEED",
+   "answer": "Super speed",
+   "difficulty": "Medium",
+   "qualityScore": 84.4,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (84.4)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of SUE PURSE PETE (Poor phonetic match)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "S UW1 P AH0 R S P IY1 D",
+    "puzzlePhonemes": "S UW1 | P AH1 R S | P IY1 D",
+    "alignment": "S:S UW1:UW1 P:P AH1:AH0(0.1) R:R S:S P:P IY1:IY1 D:D",
+    "editDistance": 0.1,
+    "answerBoundaries": [
+     5
+    ],
+    "puzzleBoundaries": [
+     2,
+     6
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 1,
+    "stressMismatch": 0.33,
+    "difficultyIndex": 0.641,
+    "spellingCoverage": 0.4
+   },
+   "category": "Superhero",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0002",
+   "puzzle": "REP ART ARE",
+   "answer": "Reporter",
+   "difficulty": "Medium",
+   "qualityScore": 80.4,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (80.4)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "your suggestion (was RIP ART ARE)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "R IH0 P AO1 R T AH0 R",
+    "puzzlePhonemes": "R EH1 P | AA1 R T | AH0 R",
+    "alignment": "R:R EH1:IH0(0.5) P:P AA1:AO1(0.2) R:R T:T AH0:AH0 R:R",
+    "editDistance": 0.7,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     3,
+     6
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.33,
+    "difficultyIndex": 0.579,
+    "spellingCoverage": 0.38
+   },
+   "category": "Occupation",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0003",
+   "puzzle": "KAPT A NUMB AIR UCK A",
+   "answer": "Captain America",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "invented or unknown word",
+    "reasons": [
+     "engine verdict: invented or unknown word; left for your decision",
+     "not in dictionary: kapt, uck",
+     "your suggestion (was KEPT A NUMB AIR DUCK A)",
+     "from batch 3"
+    ]
+   },
+   "category": "Superhero",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0004",
+   "puzzle": "CAR PUNT ARE",
+   "answer": "Carpenter",
+   "difficulty": "Medium",
+   "qualityScore": 83.6,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (83.6)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of CORE PUNT ARE (Unnatural pronunciation)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "K AA1 R P AH0 N T AH0 R",
+    "puzzlePhonemes": "K AA1 R | P AH1 N T | AH0 R",
+    "alignment": "K:K AA1:AA1 R:R P:P AH1:AH0(0.1) N:N T:T AH0:AH0 R:R",
+    "editDistance": 0.1,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     3,
+     7
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.33,
+    "difficultyIndex": 0.572,
+    "spellingCoverage": 0.33
+   },
+   "category": "Occupation",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0005",
+   "puzzle": "DAN DULL I AN",
+   "answer": "Dandelion",
+   "difficulty": "Medium",
+   "qualityScore": 84.0,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (84.0)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of TANNED ALLY AN (Poor phonetic match)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "D AE1 N D AH0 L AY1 AH0 N",
+    "puzzlePhonemes": "D AE1 N | D AH1 L | AY1 | AH0 N",
+    "alignment": "D:D AE1:AE1 N:N D:D AH1:AH0(0.1) L:L AY1:AY1 AH0:AH0 N:N",
+    "editDistance": 0.1,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     3,
+     6,
+     7
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.25,
+    "difficultyIndex": 0.535,
+    "spellingCoverage": 0.33
+   },
+   "category": "Nature",
+   "alternatives": [
+    {
+     "puzzle": "DAN DULL I IN",
+     "qualityScore": 83.1,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 38.6,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 9.0,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (83.1)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0006",
+   "puzzle": "AND EARTH ARE AID ARE",
+   "answer": "Under the radar",
+   "difficulty": "Expert",
+   "qualityScore": 91.7,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 16.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (91.7)",
+    "reasons": [
+     "revision of AND EARTH ARE AID OR (Unnatural pronunciation)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "AH1 N D AH0 R DH AH0 R EY1 D AA1 R",
+    "puzzlePhonemes": "AH0 N D | AH1 R TH | AH0 R | EY1 D | AA1 R",
+    "alignment": "AH0:AH1(0.35) N:N D:D AH1:AH0(0.1) R:R TH:DH(0.2) AH0:AH0 R:R EY1:EY1 D:D AA1:AA1 R:R",
+    "editDistance": 0.65,
+    "answerBoundaries": [
+     5,
+     7
+    ],
+    "puzzleBoundaries": [
+     3,
+     6,
+     8,
+     10
+    ],
+    "merged": 2,
+    "split": 3,
+    "shifted": 3,
+    "stressMismatch": 0.4,
+    "difficultyIndex": 0.869,
+    "spellingCoverage": 0.0
+   },
+   "category": "Expression",
+   "alternatives": [
+    {
+     "puzzle": "AND EARTH EAR AID ARE",
+     "qualityScore": 90.5,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.8,
+      "wordBoundaryDisruption": 23.5,
+      "visualDeception": 15.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "exceptional (90.5)"
+    },
+    {
+     "puzzle": "AND EARTH A RAID ARE",
+     "qualityScore": 80.8,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.2,
+      "wordBoundaryDisruption": 16.5,
+      "visualDeception": 12.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (80.8)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0007",
+   "puzzle": "DUCK SEE DOUGH",
+   "answer": "Tuxedo",
+   "difficulty": "Hard",
+   "qualityScore": 92.1,
+   "scores": {
+    "phoneticAccuracy": 37.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (92.1)",
+    "reasons": [
+     "revision of TUCK SEE DOUGH (Too easy)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "T AH1 K S IY1 D OW0",
+    "puzzlePhonemes": "D AH1 K | S IY1 | D OW1",
+    "alignment": "D:T(0.3) AH1:AH1 K:K S:S IY1:IY1 D:D OW1:OW0(0.1)",
+    "editDistance": 0.4,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     3,
+     5
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.33,
+    "difficultyIndex": 0.748,
+    "spellingCoverage": 0.0
+   },
+   "category": "Clothing",
+   "alternatives": [
+    {
+     "puzzle": "TUCK SEED O",
+     "qualityScore": 91.4,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 39.3,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 16.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.7
+     },
+     "verdict": "exceptional (91.4)"
+    },
+    {
+     "puzzle": "DUCK SEED O",
+     "qualityScore": 91.1,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.0,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 18.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "exceptional (91.1)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0008",
+   "puzzle": "FLY TO TENDON",
+   "answer": "Flight attendant",
+   "difficulty": "Medium",
+   "qualityScore": 88.3,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 13.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (88.3)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of FLY TO TENANT (Too easy)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "F L AY1 T AH0 T EH1 N D AH0 N T",
+    "puzzlePhonemes": "F L AY1 | T AH0 | T EH1 N D AH0 N",
+    "alignment": "F:F L:L AY1:AY1 T:T AH0:AH0 T:T EH1:EH1 N:N D:D AH0:AH0 N:N -:T(0.65)",
+    "editDistance": 0.65,
+    "answerBoundaries": [
+     4
+    ],
+    "puzzleBoundaries": [
+     3,
+     5
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.0,
+    "difficultyIndex": 0.592,
+    "spellingCoverage": 0.27
+   },
+   "category": "Occupation",
+   "alternatives": [
+    {
+     "puzzle": "FLY TO TEND AND",
+     "qualityScore": 86.3,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 38.7,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 9.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (86.3)"
+    },
+    {
+     "puzzle": "FLY TO TEN DENT",
+     "qualityScore": 85.3,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.8,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 9.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.8
+     },
+     "verdict": "acceptable (85.3)"
+    },
+    {
+     "puzzle": "FLY TO TEN DONE",
+     "qualityScore": 85.3,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.8,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 10.7,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (85.3)"
+    },
+    {
+     "puzzle": "FLY TO TEND AUNT",
+     "qualityScore": 84.9,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.8,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 9.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (84.9)"
+    },
+    {
+     "puzzle": "FLY TO END AND",
+     "qualityScore": 84.1,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.9,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 10.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (84.1)"
+    },
+    {
+     "puzzle": "FLY TAUGHT END AND",
+     "qualityScore": 83.1,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.5,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 9.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (83.1)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0009",
+   "puzzle": "SHIN DULL EAR",
+   "answer": "Chandelier",
+   "difficulty": "Expert",
+   "qualityScore": 90.7,
+   "scores": {
+    "phoneticAccuracy": 36.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (90.7)",
+    "reasons": [
+     "revision of SHAN DULL EAR (no reason given)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "SH AE0 N D AH0 L IH1 R",
+    "puzzlePhonemes": "SH IH1 N | D AH1 L | IH1 R",
+    "alignment": "SH:SH IH1:AE0(0.5) N:N D:D AH1:AH0(0.1) L:L IH1:IH1 R:R",
+    "editDistance": 0.6,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     3,
+     6
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.67,
+    "difficultyIndex": 0.815,
+    "spellingCoverage": 0.0
+   },
+   "category": "Household",
+   "alternatives": [
+    {
+     "puzzle": "SHAN TO LEAR",
+     "qualityScore": 90.5,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.4,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 18.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 3.6
+     },
+     "verdict": "exceptional (90.5)"
+    },
+    {
+     "puzzle": "SHAN A LEAR",
+     "qualityScore": 88.2,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.5,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 18.5,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 3.6
+     },
+     "verdict": "acceptable (88.2)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0010",
+   "puzzle": "GALA LEE O",
+   "answer": "Galileo",
+   "difficulty": "Medium",
+   "qualityScore": 89.9,
+   "scores": {
+    "phoneticAccuracy": 39.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 15.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (89.9)",
+    "reasons": [
+     "revision of GALA LAY O (no reason given)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "G AE1 L AH0 L IY1 OW0",
+    "puzzlePhonemes": "G AE1 L AH0 | L IY1 | OW1",
+    "alignment": "G:G AE1:AE1 L:L AH0:AH0 L:L IY1:IY1 OW1:OW0(0.1)",
+    "editDistance": 0.1,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     4,
+     6
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.25,
+    "difficultyIndex": 0.639,
+    "spellingCoverage": 0.43
+   },
+   "category": "Person",
+   "alternatives": [
+    {
+     "puzzle": "GAL A LAY O",
+     "qualityScore": 84.7,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 39.3,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 9.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (84.7)"
+    },
+    {
+     "puzzle": "GAL A LEE O",
+     "qualityScore": 83.1,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 39.3,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 8.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (83.1)"
+    },
+    {
+     "puzzle": "GAL HULL A O",
+     "qualityScore": 81.1,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.2,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 10.3,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (81.1)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0011",
+   "puzzle": "FORM A CYST",
+   "answer": "Pharmacist",
+   "difficulty": "Hard",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 38.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (90.3)",
+    "reasons": [
+     "revision of FORM ASSIST (no reason given)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "F AA1 R M AH0 S IH0 S T",
+    "puzzlePhonemes": "F AO1 R M | AH0 | S IH1 S T",
+    "alignment": "F:F AO1:AA1(0.2) R:R M:M AH0:AH0 S:S IH1:IH0(0.1) S:S T:T",
+    "editDistance": 0.3,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     4,
+     5
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.33,
+    "difficultyIndex": 0.71,
+    "spellingCoverage": 0.0
+   },
+   "category": "Occupation",
+   "alternatives": [
+    {
+     "puzzle": "FARM A CYST",
+     "qualityScore": 90.2,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 39.4,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 16.0,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.2
+     },
+     "verdict": "exceptional (90.2)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0012",
+   "puzzle": "SCAR PEE IN",
+   "answer": "Scorpion",
+   "difficulty": "Hard",
+   "qualityScore": 89.0,
+   "scores": {
+    "phoneticAccuracy": 37.1,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 16.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (89.0)",
+    "reasons": [
+     "revision of SCAR PEE AN (Too easy)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "S K AO1 R P IY0 AH0 N",
+    "puzzlePhonemes": "S K AA1 R | P IY1 | IH0 N",
+    "alignment": "S:S K:K AA1:AO1(0.2) R:R P:P IY1:IY0(0.1) IH0:AH0(0.15) N:N",
+    "editDistance": 0.45,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     4,
+     6
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.33,
+    "difficultyIndex": 0.695,
+    "spellingCoverage": 0.0
+   },
+   "category": "Animal",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0013",
+   "puzzle": "HER A CANE",
+   "answer": "Hurricane",
+   "difficulty": "Easy",
+   "qualityScore": 84.9,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (84.9)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of HER A GAINS (Poor phonetic match)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "HH AH1 R AH0 K EY1 N",
+    "puzzlePhonemes": "HH AH1 R | AH0 | K EY1 N",
+    "alignment": "HH:HH AH1:AH1 R:R AH0:AH0 K:K EY1:EY1 N:N",
+    "editDistance": 0.0,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     3,
+     4
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.0,
+    "difficultyIndex": 0.43,
+    "spellingCoverage": 0.44
+   },
+   "category": "Nature",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0014",
+   "puzzle": "BAY TOE VAN",
+   "answer": "Beethoven",
+   "difficulty": "Expert",
+   "qualityScore": 90.6,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (90.6)",
+    "reasons": [
+     "revision of BAY DOVE AN (Too easy)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "B EY1 T OW0 V AH0 N",
+    "puzzlePhonemes": "B EY1 | T OW1 | V AE1 N",
+    "alignment": "B:B EY1:EY1 T:T OW1:OW0(0.1) V:V AE1:AH0(0.5) N:N",
+    "editDistance": 0.6,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     2,
+     4
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.67,
+    "difficultyIndex": 0.822,
+    "spellingCoverage": 0.0
+   },
+   "category": "Person",
+   "alternatives": [
+    {
+     "puzzle": "BAIT O VAN",
+     "qualityScore": 88.9,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.5,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 17.7,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (88.9)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0015",
+   "puzzle": "DUCK SHUN AIRY",
+   "answer": "Dictionary",
+   "difficulty": "Hard",
+   "qualityScore": 89.0,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.6
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (89.0)",
+    "reasons": [
+     "revision of TICK SHUN AIRY (Too easy)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "D IH1 K SH AH0 N EH1 R IY0",
+    "puzzlePhonemes": "D AH1 K | SH AH1 N | EH1 R IY0",
+    "alignment": "D:D AH1:IH1(0.5) K:K SH:SH AH1:AH0(0.1) N:N EH1:EH1 R:R IY0:IY0",
+    "editDistance": 0.6,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     3,
+     6
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.25,
+    "difficultyIndex": 0.69,
+    "spellingCoverage": 0.0
+   },
+   "category": "School",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0016",
+   "puzzle": "CRYPT A NIGHT",
+   "answer": "Kryptonite",
+   "difficulty": "Easy",
+   "qualityScore": 88.1,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 13.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (88.1)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of CREEP TO NIGHT (Poor phonetic match)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "K R IH1 P T AH0 N AY1 T",
+    "puzzlePhonemes": "K R IH1 P T | AH0 | N AY1 T",
+    "alignment": "K:K R:R IH1:IH1 P:P T:T AH0:AH0 N:N AY1:AY1 T:T",
+    "editDistance": 0.0,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     5,
+     6
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.0,
+    "difficultyIndex": 0.497,
+    "spellingCoverage": 0.4
+   },
+   "category": "Superhero",
+   "alternatives": [
+    {
+     "puzzle": "CRYPT AN EYED",
+     "qualityScore": 87.5,
+     "difficulty": "Easy",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 38.3,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 14.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.2
+     },
+     "verdict": "acceptable (87.5)"
+    },
+    {
+     "puzzle": "CRYPT IN EYED",
+     "qualityScore": 86.6,
+     "difficulty": "Easy",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.4,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 14.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.2
+     },
+     "verdict": "acceptable (86.6)"
+    },
+    {
+     "puzzle": "CRYPT AN HEIGHT",
+     "qualityScore": 86.2,
+     "difficulty": "Easy",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.4,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 14.0,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.2
+     },
+     "verdict": "acceptable (86.2)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0017",
+   "puzzle": "SEAL I AN",
+   "answer": "Sea lion",
+   "difficulty": "Easy",
+   "qualityScore": 83.1,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 7.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (83.1)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of ZEAL I AN (Poor phonetic match)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "S IY1 L AY1 AH0 N",
+    "puzzlePhonemes": "S IY1 L | AY1 | AH0 N",
+    "alignment": "S:S IY1:IY1 L:L AY1:AY1 AH0:AH0 N:N",
+    "editDistance": 0.0,
+    "answerBoundaries": [
+     2
+    ],
+    "puzzleBoundaries": [
+     3,
+     4
+    ],
+    "merged": 1,
+    "split": 1,
+    "shifted": 2,
+    "stressMismatch": 0.0,
+    "difficultyIndex": 0.456,
+    "spellingCoverage": 0.43
+   },
+   "category": "Animal",
+   "alternatives": [
+    {
+     "puzzle": "SEAL I IN",
+     "qualityScore": 81.8,
+     "difficulty": "Easy",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 38.7,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 7.5,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (81.8)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0018",
+   "puzzle": "SANDY EGGO",
+   "answer": "San Diego",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 2,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "invented or unknown word",
+    "reasons": [
+     "engine verdict: invented or unknown word; left for your decision",
+     "not in dictionary: eggo",
+     "your suggestion (was SANDY A GO)",
+     "from batch 3"
+    ]
+   },
+   "category": "Place",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0019",
+   "puzzle": "HER MY O KNEE",
+   "answer": "Hermione",
+   "difficulty": "Medium",
+   "qualityScore": 82.8,
+   "scores": {
+    "phoneticAccuracy": 38.7,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 8.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 1,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (82.8)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "your suggestion (was HER ME O KNEE)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "HH AH0 R M AY1 OW0 N IY0",
+    "puzzlePhonemes": "HH AH0 R | M AY1 | OW1 | N IY1",
+    "alignment": "HH:HH AH0:AH0 R:R M:M AY1:AY1 OW1:OW0(0.1) N:N IY1:IY0(0.1)",
+    "editDistance": 0.2,
+    "answerBoundaries": [],
+    "puzzleBoundaries": [
+     3,
+     5,
+     6
+    ],
+    "merged": 0,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.638,
+    "spellingCoverage": 0.38
+   },
+   "category": "Person",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0020",
+   "puzzle": "BALL ACE LIP HERS",
+   "answer": "Ballet slippers",
+   "difficulty": "Easy",
+   "qualityScore": 67.6,
+   "scores": {
+    "phoneticAccuracy": 28.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 1.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "phonetic accuracy 28.4 is below 35",
+    "reasons": [
+     "engine verdict: phonetic accuracy 28.4 is below 35; left for your decision",
+     "1 strong sound mismatch(es)",
+     "shares spelling fragments with the answer",
+     "your suggestion (was BULL ACE LIP HERS)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "B AE0 L EY1 S L IH1 P AH0 R Z",
+    "puzzlePhonemes": "B AO1 L | EY1 S | L IH1 P | HH AH0 R Z",
+    "alignment": "B:B AO1:AE0(2) L:L EY1:EY1 S:S L:L IH1:IH1 P:P HH:-(0.45) AH0:AH0 R:R Z:Z",
+    "editDistance": 2.45,
+    "answerBoundaries": [
+     4
+    ],
+    "puzzleBoundaries": [
+     3,
+     5,
+     8
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.25,
+    "difficultyIndex": 0.494,
+    "spellingCoverage": 0.71
+   },
+   "category": "Clothing",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0021",
+   "puzzle": "SUE PURSUIT",
+   "answer": "Super suit",
+   "difficulty": "Easy",
+   "qualityScore": 80.8,
+   "scores": {
+    "phoneticAccuracy": 40.0,
+    "wordBoundaryDisruption": 18.1,
+    "visualDeception": 7.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 2,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (80.8)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of ZOO PURSUIT (Poor phonetic match)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "S UW1 P AH0 R S UW1 T",
+    "puzzlePhonemes": "S UW1 | P AH0 R S UW1 T",
+    "alignment": "S:S UW1:UW1 P:P AH0:AH0 R:R S:S UW1:UW1 T:T",
+    "editDistance": 0.0,
+    "answerBoundaries": [
+     5
+    ],
+    "puzzleBoundaries": [
+     2
+    ],
+    "merged": 1,
+    "split": 1,
+    "shifted": 0,
+    "stressMismatch": 0.0,
+    "difficultyIndex": 0.425,
+    "spellingCoverage": 0.44
+   },
+   "category": "Superhero",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0022",
+   "puzzle": "PAY NONE THAN HECK",
+   "answer": "Pain in the neck",
+   "difficulty": "Medium",
+   "qualityScore": 80.4,
+   "scores": {
+    "phoneticAccuracy": 37.1,
+    "wordBoundaryDisruption": 14.4,
+    "visualDeception": 13.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 4,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (80.4)",
+    "reasons": [
+     "keeps 1 of 3 answer word boundaries",
+     "revision of PAY NONE THAN EGG (Poor phonetic match)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "P EY1 N AH0 N DH AH0 N EH1 K",
+    "puzzlePhonemes": "P EY1 | N AH1 N | DH AH0 N | HH EH1 K",
+    "alignment": "P:P EY1:EY1 N:N AH1:AH0(0.1) N:N DH:DH AH0:AH0 N:N HH:-(0.45) EH1:EH1 K:K",
+    "editDistance": 0.55,
+    "answerBoundaries": [
+     3,
+     5,
+     7
+    ],
+    "puzzleBoundaries": [
+     2,
+     5,
+     8
+    ],
+    "merged": 2,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.25,
+    "difficultyIndex": 0.645,
+    "spellingCoverage": 0.38
+   },
+   "category": "Expression",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0023",
+   "puzzle": "GILL AGAIN SILENT",
+   "answer": "Gilligan's Island",
+   "difficulty": "Medium",
+   "qualityScore": 80.3,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 9.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (80.3)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of GILL A CAN SILENT (no reason given)",
+     "from batch 3"
+    ],
+    "answerPhonemes": "G IH1 L AH0 G AH0 N Z AY1 L AH0 N D",
+    "puzzlePhonemes": "G IH1 L | AH0 G EH1 N | S AY1 L AH0 N T",
+    "alignment": "G:G IH1:IH1 L:L AH0:AH0 G:G EH1:AH0(0.5) N:N S:Z(0.3) AY1:AY1 L:L AH0:AH0 N:N T:D(0.3)",
+    "editDistance": 1.1,
+    "answerBoundaries": [
+     8
+    ],
+    "puzzleBoundaries": [
+     3,
+     7
+    ],
+    "merged": 1,
+    "split": 1,
+    "shifted": 1,
+    "stressMismatch": 0.2,
+    "difficultyIndex": 0.574,
+    "spellingCoverage": 0.25
+   },
+   "category": "Television",
+   "alternatives": [
+    {
+     "puzzle": "GILL EGG AN SILENT",
+     "qualityScore": 80.3,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.6,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 9.3,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.8
+     },
+     "verdict": "acceptable (80.3)"
+    },
+    {
+     "puzzle": "GILL HUG AN SILENT",
+     "qualityScore": 80.1,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.4,
+      "wordBoundaryDisruption": 20.6,
+      "visualDeception": 9.3,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.8
+     },
+     "verdict": "acceptable (80.1)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0024",
+   "puzzle": "IN DIRK OF ARE",
+   "answer": "Under cover",
+   "difficulty": "Expert",
+   "qualityScore": 94.2,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (94.2)",
+    "reasons": [
+     "revision of AN DIRK OF ARE (Too visually obvious)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "AH1 N D AH0 R K AH1 V AH0 R",
+    "puzzlePhonemes": "IH1 N | D AH1 R K | AH1 V | AH0 R",
+    "alignment": "IH1:AH1(0.5) N:N D:D AH1:AH0(0.1) R:R K:K AH1:AH1 V:V AH0:AH0 R:R",
+    "editDistance": 0.6,
+    "answerBoundaries": [
+     5
+    ],
+    "puzzleBoundaries": [
+     2,
+     6,
+     8
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 1,
+    "stressMismatch": 0.25,
+    "difficultyIndex": 0.804,
+    "spellingCoverage": 0.0
+   },
+   "category": "Superhero",
+   "alternatives": [
+    {
+     "puzzle": "AN TURK OF ARE",
+     "qualityScore": 93.3,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.1,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 20.0,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.4
+     },
+     "verdict": "exceptional (93.3)"
+    },
+    {
+     "puzzle": "ON DIRK OF ARE",
+     "qualityScore": 93.2,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.8,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 20.0,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.6
+     },
+     "verdict": "exceptional (93.2)"
+    },
+    {
+     "puzzle": "AN DIRK HOVER",
+     "qualityScore": 85.3,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.3,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 13.3,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 3.9
+     },
+     "verdict": "acceptable (85.3)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0025",
+   "puzzle": "TIRT ILL NEXT WET ARE",
+   "answer": "Turtleneck sweater",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "invented or unknown word",
+    "reasons": [
+     "engine verdict: invented or unknown word; left for your decision",
+     "not in dictionary: tirt",
+     "your suggestion (was DIRT ILL NEXT WET ARE)",
+     "from batch 4"
+    ]
+   },
+   "category": "Clothing",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0026",
+   "puzzle": "MOVE EATER ACT ARE",
+   "answer": "Movie director",
+   "difficulty": "Expert",
+   "qualityScore": 92.7,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (92.7)",
+    "reasons": [
+     "revision of MOVE EAT EAR ACT ARE (Poor phonetic match)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "M UW1 V IY0 D AH0 R EH1 K T AH0 R",
+    "puzzlePhonemes": "M UW1 V | IY1 T AH0 R | AE1 K T | AH0 R",
+    "alignment": "M:M UW1:UW1 V:V IY1:IY0(0.1) T:D(0.3) AH0:AH0 R:R AE1:EH1(0.6) K:K T:T AH0:AH0 R:R",
+    "editDistance": 1.0,
+    "answerBoundaries": [
+     4
+    ],
+    "puzzleBoundaries": [
+     3,
+     7,
+     10
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 1,
+    "stressMismatch": 0.2,
+    "difficultyIndex": 0.776,
+    "spellingCoverage": 0.23
+   },
+   "category": "Occupation",
+   "alternatives": [
+    {
+     "puzzle": "MOVE EAT A WRECK TEAR",
+     "qualityScore": 91.5,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.1,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.6,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "exceptional (91.5)"
+    },
+    {
+     "puzzle": "MOVE EAT A WRECK ARE",
+     "qualityScore": 91.4,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.5,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 18.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "exceptional (91.4)"
+    },
+    {
+     "puzzle": "MOVE EAT I WRECK TEAR",
+     "qualityScore": 91.1,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.7,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.6,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "exceptional (91.1)"
+    },
+    {
+     "puzzle": "MOVE EAT A WRECK TOUR",
+     "qualityScore": 90.9,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.3,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 16.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "exceptional (90.9)"
+    },
+    {
+     "puzzle": "MOVE EAT ARE ACT ARE",
+     "qualityScore": 90.8,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.7,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "exceptional (90.8)"
+    },
+    {
+     "puzzle": "MOVE EAT I WRECK TOUR",
+     "qualityScore": 90.5,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.9,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 16.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "exceptional (90.5)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0027",
+   "puzzle": "SOME BUD EAT ILL OF",
+   "answer": "Somebody to Love",
+   "difficulty": "Expert",
+   "qualityScore": 88.0,
+   "scores": {
+    "phoneticAccuracy": 39.1,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 10.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (88.0)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of SAMBA DEED ILL OF (Poor phonetic match)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "S AH1 M B AH0 D IY1 T IH0 L AH1 V",
+    "puzzlePhonemes": "S AH1 M | B AH1 D | IY1 T | IH1 L | AH1 V",
+    "alignment": "S:S AH1:AH1 M:M B:B AH1:AH0(0.1) D:D IY1:IY1 T:T IH1:IH0(0.1) L:L AH1:AH1 V:V",
+    "editDistance": 0.2,
+    "answerBoundaries": [
+     7,
+     9
+    ],
+    "puzzleBoundaries": [
+     3,
+     6,
+     8,
+     10
+    ],
+    "merged": 2,
+    "split": 3,
+    "shifted": 3,
+    "stressMismatch": 0.4,
+    "difficultyIndex": 0.775,
+    "spellingCoverage": 0.33
+   },
+   "category": "Song",
+   "alternatives": [
+    {
+     "puzzle": "SOME BUT EAT ILL OF",
+     "qualityScore": 87.6,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.8,
+      "wordBoundaryDisruption": 23.5,
+      "visualDeception": 11.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (87.6)"
+    },
+    {
+     "puzzle": "SOME BOUGHT EAT ILL OF",
+     "qualityScore": 87.4,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.8,
+      "wordBoundaryDisruption": 23.5,
+      "visualDeception": 11.1,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (87.4)"
+    },
+    {
+     "puzzle": "SOME BUD EAT HULL OF",
+     "qualityScore": 86.3,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.2,
+      "wordBoundaryDisruption": 23.5,
+      "visualDeception": 10.6,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (86.3)"
+    },
+    {
+     "puzzle": "SOME PETITE ILL OF",
+     "qualityScore": 85.8,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.7,
+      "wordBoundaryDisruption": 23.5,
+      "visualDeception": 12.0,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.6
+     },
+     "verdict": "acceptable (85.8)"
+    },
+    {
+     "puzzle": "SOME BOUGHT EAT HULL OF",
+     "qualityScore": 85.7,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.9,
+      "wordBoundaryDisruption": 23.5,
+      "visualDeception": 11.3,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (85.7)"
+    },
+    {
+     "puzzle": "SOME BUD EAT DUAL OF",
+     "qualityScore": 85.5,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.3,
+      "wordBoundaryDisruption": 23.5,
+      "visualDeception": 10.6,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (85.5)"
+    },
+    {
+     "puzzle": "SOME POD EAT ILL OF",
+     "qualityScore": 85.3,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.5,
+      "wordBoundaryDisruption": 23.5,
+      "visualDeception": 10.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "acceptable (85.3)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0028",
+   "puzzle": "TACK SKULL HECTOR",
+   "answer": "Tax collector",
+   "difficulty": "Hard",
+   "qualityScore": 87.0,
+   "scores": {
+    "phoneticAccuracy": 37.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 12.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (87.0)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of TACK SKULL ACT ARE (Poor phonetic match)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "T AE1 K S K AH0 L EH1 K T AH0 R",
+    "puzzlePhonemes": "T AE1 K | S K AH1 L | HH EH1 K T AH0 R",
+    "alignment": "T:T AE1:AE1 K:K S:S K:K AH1:AH0(0.1) L:L HH:-(0.45) EH1:EH1 K:K T:T AH0:AH0 R:R",
+    "editDistance": 0.55,
+    "answerBoundaries": [
+     4
+    ],
+    "puzzleBoundaries": [
+     3,
+     7
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 1,
+    "stressMismatch": 0.25,
+    "difficultyIndex": 0.678,
+    "spellingCoverage": 0.42
+   },
+   "category": "Occupation",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0029",
+   "puzzle": "PATTY OFER NICHE ARE",
+   "answer": "Patio furniture",
+   "difficulty": "Expert",
+   "qualityScore": 90.3,
+   "scores": {
+    "phoneticAccuracy": 38.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 2.2
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (90.3)",
+    "reasons": [
+     "your suggestion (was PATTY OVER NICHE ARE)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "P AE1 T IY0 OW1 F AH1 R N IH0 CH AH0 R",
+    "puzzlePhonemes": "P AE1 T IY0 | OW1 F AH0 R | N IH1 CH | AH0 R",
+    "alignment": "P:P AE1:AE1 T:T IY0:IY0 OW1:OW1 F:F AH0:AH1(0.35) R:R N:N IH1:IH0(0.1) CH:CH AH0:AH0 R:R",
+    "editDistance": 0.45,
+    "answerBoundaries": [
+     5
+    ],
+    "puzzleBoundaries": [
+     4,
+     8,
+     11
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 1,
+    "stressMismatch": 0.33,
+    "difficultyIndex": 0.792,
+    "spellingCoverage": 0.21
+   },
+   "category": "Household",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0030",
+   "puzzle": "PORK SON TRAY CREE A SHUN",
+   "answer": "Parks and Recreation",
+   "difficulty": "Expert",
+   "qualityScore": 90.8,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.3
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 3,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (90.8)",
+    "reasons": [
+     "revision of PORK SON TREK READ A SHUN (Poor phonetic match)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "P AA1 R K S AH0 N D R EH1 K R IY0 EY1 SH AH0 N",
+    "puzzlePhonemes": "P AO1 R K | S AH1 N | T R EY1 | K R IY1 | EY1 | SH AH1 N",
+    "alignment": "P:P AO1:AA1(0.2) R:R K:K S:S AH1:AH0(0.1) N:N T:D(0.3) R:R EY1:EH1(0.7) K:K R:R IY1:IY0(0.1) EY1:EY1 SH:SH AH1:AH0(0.1) N:N",
+    "editDistance": 1.5,
+    "answerBoundaries": [
+     5,
+     8
+    ],
+    "puzzleBoundaries": [
+     4,
+     7,
+     10,
+     13,
+     14
+    ],
+    "merged": 2,
+    "split": 3,
+    "shifted": 3,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.955,
+    "spellingCoverage": 0.2
+   },
+   "category": "Television",
+   "alternatives": [
+    {
+     "puzzle": "PORK SON DREAD CREE A SHUN",
+     "qualityScore": 89.7,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.2,
+      "wordBoundaryDisruption": 23.5,
+      "visualDeception": 16.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 3.2
+     },
+     "verdict": "acceptable (89.7)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0031",
+   "puzzle": "FURTHER A CARD",
+   "answer": "For the record",
+   "difficulty": "Hard",
+   "qualityScore": 86.9,
+   "scores": {
+    "phoneticAccuracy": 38.6,
+    "wordBoundaryDisruption": 17.5,
+    "visualDeception": 15.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 3,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (86.9)",
+    "reasons": [
+     "revision of FOURTH ARE A CARD (Poor phonetic match)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "F AH0 R DH AH0 R AH0 K AO1 R D",
+    "puzzlePhonemes": "F AH1 R DH AH0 R | AH0 | K AA1 R D",
+    "alignment": "F:F AH1:AH0(0.1) R:R DH:DH AH0:AH0 R:R AH0:AH0 K:K AA1:AO1(0.2) R:R D:D",
+    "editDistance": 0.3,
+    "answerBoundaries": [
+     3,
+     5
+    ],
+    "puzzleBoundaries": [
+     6,
+     7
+    ],
+    "merged": 1,
+    "split": 1,
+    "shifted": 2,
+    "stressMismatch": 0.25,
+    "difficultyIndex": 0.719,
+    "spellingCoverage": 0.0
+   },
+   "category": "Expression",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0032",
+   "puzzle": "FIN A SIN STRICT ARE",
+   "answer": "Fitness instructor",
+   "difficulty": "Medium",
+   "qualityScore": 90.0,
+   "scores": {
+    "phoneticAccuracy": 36.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (90.0)",
+    "reasons": [
+     "revision of FINE SINCE TRACKED ARE (Poor phonetic match)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "F IH1 T N AH0 S IH1 N S T R AH1 K T AH0 R",
+    "puzzlePhonemes": "F IH1 N | AH0 | S IH1 N | S T R IH1 K T | AH0 R",
+    "alignment": "F:F IH1:IH1 -:T(0.65) N:N AH0:AH0 S:S IH1:IH1 N:N S:S T:T R:R IH1:AH1(0.5) K:K T:T AH0:AH0 R:R",
+    "editDistance": 1.15,
+    "answerBoundaries": [
+     6
+    ],
+    "puzzleBoundaries": [
+     4,
+     5,
+     8,
+     14
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 3,
+    "stressMismatch": 0.0,
+    "difficultyIndex": 0.628,
+    "spellingCoverage": 0.18
+   },
+   "category": "Occupation",
+   "alternatives": [
+    {
+     "puzzle": "FINE SIN STRICT ARE",
+     "qualityScore": 89.4,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.3,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 15.3,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (89.4)"
+    },
+    {
+     "puzzle": "FIN A SINCE TRUCK TEAR",
+     "qualityScore": 87.0,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.3,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 13.1,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "acceptable (87.0)"
+    },
+    {
+     "puzzle": "FIN A SINCE TRUCK ARE",
+     "qualityScore": 87.0,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.8,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 13.5,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "acceptable (87.0)"
+    },
+    {
+     "puzzle": "FINE SINCE TRUCK TEAR",
+     "qualityScore": 86.5,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.3,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 12.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (86.5)"
+    },
+    {
+     "puzzle": "FIN A SINCE TRUCK TOUR",
+     "qualityScore": 86.5,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.4,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 12.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "acceptable (86.5)"
+    },
+    {
+     "puzzle": "FINE SINCE TRUCK ARE",
+     "qualityScore": 86.4,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.8,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 12.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (86.4)"
+    },
+    {
+     "puzzle": "FIN A SIN STRUCK TEAR",
+     "qualityScore": 86.1,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.3,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 12.1,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "acceptable (86.1)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0033",
+   "puzzle": "SEE CHRIS AN TAW",
+   "answer": "Secret Santa",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "invented or unknown word",
+    "reasons": [
+     "engine verdict: invented or unknown word; left for your decision",
+     "not in dictionary: taw",
+     "your suggestion (was SEE CHRIS AN TO)",
+     "from batch 4"
+    ]
+   },
+   "category": "Culture",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0034",
+   "puzzle": "SPUR INK LEE MING",
+   "answer": "Spring cleaning",
+   "difficulty": "Expert",
+   "qualityScore": 89.4,
+   "scores": {
+    "phoneticAccuracy": 35.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (89.4)",
+    "reasons": [
+     "revision of SPUR INK LEE NONE (Poor phonetic match)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "S P AH0 R IH1 NG K L IY1 N IH0 NG",
+    "puzzlePhonemes": "S P AH1 R | IH1 NG K | L IY1 | M IH1 NG",
+    "alignment": "S:S P:P AH1:AH0(0.1) R:R IH1:IH1 NG:NG K:K L:L IY1:IY1 M:N(0.75) IH1:IH0(0.1) NG:NG",
+    "editDistance": 0.95,
+    "answerBoundaries": [
+     6
+    ],
+    "puzzleBoundaries": [
+     4,
+     7,
+     9
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.852,
+    "spellingCoverage": 0.43
+   },
+   "category": "Household",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0035",
+   "puzzle": "HAD NUMB AUNT AN UH",
+   "answer": "Hannah Montana",
+   "difficulty": "Expert",
+   "qualityScore": 88.5,
+   "scores": {
+    "phoneticAccuracy": 34.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.2
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "phonetic accuracy 34.6 is below 35",
+    "reasons": [
+     "engine verdict: phonetic accuracy 34.6 is below 35; left for your decision",
+     "your suggestion (was HAD NUMB AUNT AN A)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "HH AE1 N AH0 M AA0 N T AE1 N AH0",
+    "puzzlePhonemes": "HH AE1 D | N AH1 M | AO1 N T | AE1 N | AH1",
+    "alignment": "HH:HH AE1:AE1 D:-(0.75) N:N AH1:AH0(0.1) M:M AO1:AA0(0.2) N:N T:T AE1:AE1 N:N AH1:AH0(0.1)",
+    "editDistance": 1.15,
+    "answerBoundaries": [
+     4
+    ],
+    "puzzleBoundaries": [
+     2,
+     5,
+     8,
+     10
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.6,
+    "difficultyIndex": 0.881,
+    "spellingCoverage": 0.0
+   },
+   "category": "Television",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0036",
+   "puzzle": "WED INCH APPLE",
+   "answer": "Wedding chapel",
+   "difficulty": "Medium",
+   "qualityScore": 82.7,
+   "scores": {
+    "phoneticAccuracy": 36.9,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 8.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (82.7)",
+    "reasons": [
+     "shares spelling fragments with the answer",
+     "revision of WET INCH APPLE (Poor phonetic match)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "W EH1 D IH0 NG CH AE1 P AH0 L",
+    "puzzlePhonemes": "W EH1 D | IH1 N CH | AE1 P AH0 L",
+    "alignment": "W:W EH1:EH1 D:D IH1:IH0(0.1) N:NG(0.5) CH:CH AE1:AE1 P:P AH0:AH0 L:L",
+    "editDistance": 0.6,
+    "answerBoundaries": [
+     5
+    ],
+    "puzzleBoundaries": [
+     3,
+     6
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.25,
+    "difficultyIndex": 0.607,
+    "spellingCoverage": 0.23
+   },
+   "category": "Place",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0037",
+   "puzzle": "FOR THE JEWEL HYPER AID",
+   "answer": "Fourth of July parade",
+   "difficulty": "Medium",
+   "qualityScore": 83.7,
+   "scores": {
+    "phoneticAccuracy": 37.6,
+    "wordBoundaryDisruption": 16.7,
+    "visualDeception": 14.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 4,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (83.7)",
+    "reasons": [
+     "keeps 1 of 3 answer word boundaries",
+     "revision of FOR FUDGE A LIE PER AID (Poor phonetic match)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "F AO1 R TH AH0 JH UW1 L AY1 P AH0 R EY1 D",
+    "puzzlePhonemes": "F AO1 R | DH AH0 | JH UW1 L | HH AY1 P AH0 R | EY1 D",
+    "alignment": "F:F AO1:AO1 R:R DH:TH(0.2) AH0:AH0 JH:JH UW1:UW1 L:L HH:-(0.45) AY1:AY1 P:P AH0:AH0 R:R EY1:EY1 D:D",
+    "editDistance": 0.65,
+    "answerBoundaries": [
+     4,
+     5,
+     9
+    ],
+    "puzzleBoundaries": [
+     3,
+     5,
+     8,
+     12
+    ],
+    "merged": 2,
+    "split": 3,
+    "shifted": 2,
+    "stressMismatch": 0.0,
+    "difficultyIndex": 0.579,
+    "spellingCoverage": 0.0
+   },
+   "category": "Culture",
+   "alternatives": [
+    {
+     "puzzle": "FAR THE JEWEL HYPER AID",
+     "qualityScore": 83.6,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.8,
+      "wordBoundaryDisruption": 16.7,
+      "visualDeception": 15.3,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.7
+     },
+     "verdict": "acceptable (83.6)"
+    },
+    {
+     "puzzle": "FOR THE JEWEL TYPE ARE AID",
+     "qualityScore": 83.6,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.3,
+      "wordBoundaryDisruption": 18.0,
+      "visualDeception": 14.5,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "acceptable (83.6)"
+    },
+    {
+     "puzzle": "FOR THE JEWEL TYPE A RAID",
+     "qualityScore": 83.4,
+     "difficulty": "Medium",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.3,
+      "wordBoundaryDisruption": 18.0,
+      "visualDeception": 14.3,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "acceptable (83.4)"
+    }
+   ]
+  },
+  {
+   "id": "RV-0038",
+   "puzzle": "BIT WIENER AWR CAN DAY HARP LESS",
+   "answer": "Between a rock and a hard place",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 7,
+   "answerWordCount": 7,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "invented or unknown word",
+    "reasons": [
+     "engine verdict: invented or unknown word; left for your decision",
+     "not in dictionary: awr",
+     "your suggestion (was BIT WIENER AWE CAN DAY HARP LESS)",
+     "from batch 4"
+    ]
+   },
+   "category": "Expression",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0039",
+   "puzzle": "MA CA ROW NICE ELLE ED",
+   "answer": "Macaroni salad",
+   "difficulty": "Expert",
+   "qualityScore": 84.8,
+   "scores": {
+    "phoneticAccuracy": 31.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.0
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "phonetic accuracy 31.2 is below 35",
+    "reasons": [
+     "engine verdict: phonetic accuracy 31.2 is below 35; left for your decision",
+     "your suggestion (was MAC A ROW NICE ELLE IT)",
+     "from batch 4"
+    ],
+    "answerPhonemes": "M AE1 K AH0 R OW1 N IY0 S AE1 L AH0 D",
+    "puzzlePhonemes": "M AA1 | K AH1 | R OW1 | N IY1 S | EH1 L | EH1 D",
+    "alignment": "M:M AA1:AE1(0.9) K:K AH1:AH0(0.1) R:R OW1:OW1 N:N IY1:IY0(0.1) S:S EH1:AE1(0.6) L:L EH1:AH0(0.5) D:D",
+    "editDistance": 2.2,
+    "answerBoundaries": [
+     8
+    ],
+    "puzzleBoundaries": [
+     2,
+     4,
+     6,
+     9,
+     11
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.862,
+    "spellingCoverage": 0.0
+   },
+   "category": "Food",
+   "alternatives": []
+  },
+  {
+   "id": "RV-0040",
+   "puzzle": "SPOR SON OUNCE ARE",
+   "answer": "Sports announcer",
+   "difficulty": null,
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "invented or unknown word",
+    "reasons": [
+     "engine verdict: invented or unknown word; left for your decision",
+     "not in dictionary: spor",
+     "your suggestion (was SPAR SON OUNCE ARE)",
+     "from batch 4"
+    ]
+   },
+   "category": "Occupation",
+   "alternatives": []
+  }
+ ]
+}
