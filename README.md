@@ -70,7 +70,8 @@ description, effect, params, eligibility rule, enforcement, art and icon.
 | `index.html` | The game: markup, styles, logic and the puzzle deck |
 | `encounters.js` | Encounter engine: the 16 cards, roll, eligibility, hints, timers, scoring (no DOM) |
 | `tests/` | `node --test tests/encounters.test.js` (engine) and `node tests/e2e.js` (browser, needs `python3 -m http.server 8766`) |
-| `silencer.jpg`, `silencer-ray.jpg`, `silencer-shh.jpg` | The Silencer: menu portrait and encounter poses |
+| `landing.jpg` | Landing-page art (title, both Hero Leagues and The Silencer) |
+| `silencer.jpg`, `silencer-ray.jpg`, `silencer-shh.jpg` | The Silencer: portrait and encounter poses |
 | `team-red.jpg`, `team-blue.jpg`, `teams.jpg` | League art from the red-vs-blue group illustration |
 | `h/` | Individual hero poses (`r-` red league, `b-` blue league) |
 
