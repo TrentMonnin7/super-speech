@@ -237,15 +237,18 @@
 
   /* ---------- asset build (once) ---------- */
   let built = null;
-  function loadImg(src) {
-    return new Promise(res => { const i = new Image(); i.decoding = 'async'; i.onload = () => res(i); i.onerror = () => res(null); i.src = src; });
+  // Pages are only 640x960, so the intro uses lighter copies in intro/ (h/x.jpg -> intro/h-x.jpg)
+  // and falls back to the full-size art if a copy is missing.
+  function loadImg(src, full) {
+    return new Promise(res => { const i = new Image(); i.decoding = 'async'; i.onload = () => res(i);
+      i.onerror = () => full ? res(null) : loadImg(src, true).then(res); i.src = full ? src : 'intro/' + src.replace(/\//g, '-'); });
   }
   const toURL = c => new Promise((res, rej) => { try { c.toBlob(b => b ? res(URL.createObjectURL(b)) : rej(new Error('blob')), 'image/jpeg', .86); } catch (e) { rej(e); } });
   function preload() {
     if (built) return built;
     built = (async () => {
       const fonts = doc.fonts ? Promise.race([Promise.all(['64px Bangers', '700 20px "Comic Neue"'].map(f => doc.fonts.load(f))), new Promise(r => setTimeout(r, 1200))]) : null;
-      const list = images(), loaded = await Promise.all(list.map(loadImg));
+      const list = images(), loaded = await Promise.all(list.map(s => loadImg(s)));
       await fonts;
       const imgs = {}; list.forEach((s, i) => { if (loaded[i]) imgs[s] = loaded[i]; });
       const make = fn => { const c = doc.createElement('canvas'); c.width = PW; c.height = PH; fn(c.getContext('2d')); return toURL(c); };

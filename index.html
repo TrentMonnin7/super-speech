@@ -5,12 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Super Speech</title>
 <meta name="claude:search" content="Super Speech is a pass-and-play superhero party game for one shared phone: two Hero Leagues read scrambled sound-alike phrases aloud, like KNOW EYE DEER for NO IDEA, and race the timer to crack them. It has Classic Missions with Ambush steals and speed bonuses, a Rapid Fire mode, and random Superpower and Silencer encounters, styled as a vintage comic book with halftone dots, speech bubbles and a top-hatted villain. A phrase-guessing word game prototype.">
-<link rel="preload" as="image" href="silencer.jpg">
-<link rel="prefetch" href="silencer-ray.jpg">
-<link rel="prefetch" href="team-red.jpg">
-<link rel="prefetch" href="team-blue.jpg">
-<link rel="prefetch" href="silencer-shh.jpg">
+<link rel="preload" as="image" href="landing.jpg" imagesrcset="landing-1024.jpg 1024w, landing.jpg 1536w" imagesizes="(max-width:552px) 100vw, 552px" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE occasion: a loud party game passed hand to hand
@@ -419,7 +416,7 @@ function scores(active){const g=G();return `<div class="top">${g.teams.map((t,i)
 
 const V={
 menu(){const g=S.game&&!S.game.winner;return `<div class="scr land pop"><h1 class="vh">Super Speech</h1>
- <figure class="land-art"><img src="landing.jpg" alt="Super Speech. Crack the phrase, save the day! The Silencer, finger to his lips, stands between the blue and red Hero Leagues. A fast-paced phonetic puzzle game for heroes, sidekicks and party game fans." width="1536" height="792"></figure>
+ <figure class="land-art"><img src="landing.jpg" srcset="landing-1024.jpg 1024w, landing.jpg 1536w" sizes="(max-width:552px) 100vw, 552px" fetchpriority="high" alt="Super Speech. Crack the phrase, save the day! The Silencer, finger to his lips, stands between the blue and red Hero Leagues. A fast-paced phonetic puzzle game for heroes, sidekicks and party game fans." width="1536" height="792"></figure>
  <div class="land-btns"><div class="pw"><svg class="fl l" viewBox="0 0 60 50" aria-hidden="true"><path d="M4 8 L50 20 L40 24 Z M8 26 L56 26 L44 32 Z M10 44 L52 32 L46 40 Z" fill="#f6c026" stroke="#19171F" stroke-width="2.5" stroke-linejoin="round"/></svg><button class="lb play" data-a="setup">PLAY NOW</button><svg class="fl r" viewBox="0 0 60 50" aria-hidden="true"><path d="M4 8 L50 20 L40 24 Z M8 26 L56 26 L44 32 Z M10 44 L52 32 L46 40 Z" fill="#f6c026" stroke="#19171F" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
  <button class="lb how" data-a="how">HOW TO PLAY</button>${g?`<button class="btn sm ink cont" data-a="continue">Continue game</button>`:''}</div></div>`},
 how(){const art=(src,pos,alt)=>`<img class="pa" src="${src}" style="object-position:${pos}" alt="${alt}">`;
@@ -541,7 +538,7 @@ function fxTick(m){const el=$('#fxcd');if(!el||!m.fx)return;const t=fxCd(m);if(t
    after a tap or key press, so on a fresh visit it starts with the first tap. */
 const MUSIC_SCR=['menu','how','teams','mode','settings','victory'];
 const music={el:null,fade:0,intro:false,
-  get(){if(!this.el){const a=new Audio('sfx/heroic-arrival.mp3');a.loop=true;a.preload='auto';a.volume=0;this.el=a}return this.el},
+  get(){if(!this.el){const a=new Audio('sfx/heroic-arrival.mp3');a.loop=true;a.preload='none';a.volume=0;this.el=a}return this.el},
   want(){return S.music!==false&&!this.intro&&!document.hidden&&MUSIC_SCR.includes(S.scr)},
   sync(){
     const b=$('#mus');if(b){b.hidden=!MUSIC_SCR.includes(S.scr)||this.intro;b.setAttribute('aria-pressed',S.music!==false);b.textContent=S.music!==false?'♪ Music on':'♪ Music off';b.setAttribute('aria-label','Theme music');}
