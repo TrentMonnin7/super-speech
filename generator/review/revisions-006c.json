@@ -1,0 +1,378 @@
+{
+ "batch": "Revisions: open items",
+ "note": "Two cards still waiting on a decision: the Tuna sandwich revision (Batch 5) and Border collie (Batch 6). Neither is in the deck.",
+ "generated": "2026-12-11",
+ "passed": 2,
+ "kept": 2,
+ "puzzles": [
+  {
+   "puzzle": "TO NESS AN TWITCH",
+   "answer": "Tuna sandwich",
+   "difficulty": "Expert",
+   "qualityScore": 89.8,
+   "scores": {
+    "phoneticAccuracy": 35.7,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.7
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (89.8)",
+    "reasons": [
+     "Revision of TO NESS AN WHICH (Batch 5): reviewer marked it too visually obvious. WHICH spelled the end of \"sandwich\", so it is replaced.",
+     "Carried over from Revisions: batch 5, which had no decision yet."
+    ],
+    "answerPhonemes": "T UW1 N AH0 S AE1 N D W IH0 CH",
+    "puzzlePhonemes": "T UW1 | N EH1 S | AE1 N | T W IH1 CH",
+    "alignment": "T:T UW1:UW1 N:N EH1:AH0(0.5) S:S AE1:AE1 N:N T:D(0.3) W:W IH1:IH0(0.1) CH:CH",
+    "editDistance": 0.9,
+    "answerBoundaries": [
+     4
+    ],
+    "puzzleBoundaries": [
+     2,
+     5,
+     7
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.857,
+    "spellingCoverage": 0.0
+   },
+   "category": "Food",
+   "id": "RV6C-001",
+   "alternatives": [
+    {
+     "puzzle": "TUNE IS AN TWITCH",
+     "qualityScore": 89.3,
+     "difficulty": "Hard",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.0,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 15.6,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "acceptable (89.3)"
+    }
+   ]
+  },
+  {
+   "id": "RV6C-002",
+   "puzzle": "BORE DIRK AWE LEE",
+   "answer": "Border collie",
+   "difficulty": "Expert",
+   "qualityScore": 94.7,
+   "scores": {
+    "phoneticAccuracy": 39.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (94.7)",
+    "reasons": [
+     "Carried over from Batch 6: you set the difficulty to Easy there but did not approve or reject it. Engine rates it Expert (94.7)."
+    ],
+    "answerPhonemes": "B AO1 R D AH0 R K AA1 L IY0",
+    "puzzlePhonemes": "B AO1 R | D AH1 R K | AA1 | L IY1",
+    "alignment": "B:B AO1:AO1 R:R D:D AH1:AH0(0.1) R:R K:K AA1:AA1 L:L IY1:IY0(0.1)",
+    "editDistance": 0.2,
+    "answerBoundaries": [
+     6
+    ],
+    "puzzleBoundaries": [
+     3,
+     7,
+     8
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.888,
+    "spellingCoverage": 0.25
+   },
+   "category": "Animal",
+   "alternatives": [
+    {
+     "puzzle": "BAR DIRK AWE LEE",
+     "qualityScore": 94.3,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 37.9,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 19.0,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.6
+     },
+     "verdict": "exceptional (94.3)"
+    },
+    {
+     "puzzle": "BORE DIRK HOLLY",
+     "qualityScore": 91.6,
+     "difficulty": "Expert",
+     "status": "needs_revision",
+     "scores": {
+      "phoneticAccuracy": 37.1,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.1,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.6
+     },
+     "verdict": "50% of the answer is spelled out inside the puzzle"
+    },
+    {
+     "puzzle": "BAR DIRK HOLLY",
+     "qualityScore": 91.3,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 36.1,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.6
+     },
+     "verdict": "exceptional (91.3)"
+    },
+    {
+     "puzzle": "BOARD ARC AWE LEE",
+     "qualityScore": 91.1,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.8,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "exceptional (91.1)"
+    },
+    {
+     "puzzle": "BORE DIRK ALL HE",
+     "qualityScore": 90.1,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.6,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.1,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.6
+     },
+     "verdict": "exceptional (90.1)"
+    },
+    {
+     "puzzle": "BOARD ARE CAUGHT LEE",
+     "qualityScore": 70.9,
+     "difficulty": "Easy",
+     "status": "needs_revision",
+     "scores": {
+      "phoneticAccuracy": 35.3,
+      "wordBoundaryDisruption": 9.4,
+      "visualDeception": 11.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "total 70.9 is in the revise band"
+    },
+    {
+     "puzzle": "BOARD ARE CALL HE",
+     "qualityScore": 70.0,
+     "difficulty": "Easy",
+     "status": "needs_revision",
+     "scores": {
+      "phoneticAccuracy": 36.1,
+      "wordBoundaryDisruption": 9.4,
+      "visualDeception": 9.5,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "total 70.0 is in the revise band"
+    },
+    {
+     "puzzle": "BARRED ARC AWE LEE",
+     "qualityScore": 91.1,
+     "difficulty": "Expert",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 34.8,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 18.6,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "phonetic accuracy 34.8 is below 35"
+    },
+    {
+     "puzzle": "BAR DIRK ALL HE",
+     "qualityScore": 89.7,
+     "difficulty": "Expert",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 34.5,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.8,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.6
+     },
+     "verdict": "phonetic accuracy 34.5 is below 35"
+    },
+    {
+     "puzzle": "BARRED ARC HOLLY",
+     "qualityScore": 88.1,
+     "difficulty": "Expert",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 33.0,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "phonetic accuracy 33.0 is below 35"
+    },
+    {
+     "puzzle": "BOARD ARC HOLLY",
+     "qualityScore": 88.0,
+     "difficulty": "Hard",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 34.0,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 16.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "phonetic accuracy 34.0 is below 35"
+    },
+    {
+     "puzzle": "BARRED ARC ALL HE",
+     "qualityScore": 86.5,
+     "difficulty": "Expert",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 31.4,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "phonetic accuracy 31.4 is below 35"
+    },
+    {
+     "puzzle": "BOARD ARC ALL HE",
+     "qualityScore": 86.4,
+     "difficulty": "Expert",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 32.5,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 16.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "phonetic accuracy 32.5 is below 35"
+    },
+    {
+     "puzzle": "BOARD A RECALL HE",
+     "qualityScore": 83.8,
+     "difficulty": "Hard",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 29.5,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 16.5,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "phonetic accuracy 29.5 is below 35"
+    },
+    {
+     "puzzle": "BARRED A RECALL HE",
+     "qualityScore": 83.8,
+     "difficulty": "Expert",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 28.4,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.7,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.9
+     },
+     "verdict": "phonetic accuracy 28.4 is below 35"
+    },
+    {
+     "puzzle": "BOARD RECALL HE",
+     "qualityScore": 83.3,
+     "difficulty": "Expert",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 29.3,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 16.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "phonetic accuracy 29.3 is below 35"
+    },
+    {
+     "puzzle": "BORE TO RECALL HE",
+     "qualityScore": 82.2,
+     "difficulty": "Hard",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 27.9,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 16.5,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "phonetic accuracy 27.9 is below 35"
+    },
+    {
+     "puzzle": "BOUGHT ARE DIRK HOLLY",
+     "qualityScore": 82.1,
+     "difficulty": "Expert",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 26.3,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 18.4,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.6
+     },
+     "verdict": "phonetic accuracy 26.3 is below 35"
+    },
+    {
+     "puzzle": "BOARD RECALL DEE",
+     "qualityScore": 82.1,
+     "difficulty": "Expert",
+     "status": "rejected",
+     "scores": {
+      "phoneticAccuracy": 27.8,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 16.5,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 5.0
+     },
+     "verdict": "phonetic accuracy 27.8 is below 35"
+    }
+   ]
+  }
+ ]
+}
