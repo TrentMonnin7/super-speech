@@ -1,0 +1,55 @@
+{
+ "source": "review/revisions-006.json",
+ "reviews": [
+  {
+   "puzzle": "QUINT AND ARE ON TEA KNOW",
+   "answer": "Quentin Tarantino",
+   "difficulty": "Expert",
+   "qualityScore": 89.5,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.6
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "category": "Person",
+   "id": "RV6-001",
+   "status": "needs_revision",
+   "review": {
+    "reasons": [],
+    "note": "Kwint And Are On Tea Gnome",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "acceptable (89.5)"
+   }
+  },
+  {
+   "puzzle": "SHAH KEY LOW KNEEL",
+   "answer": "Shaquille O'Neal",
+   "difficulty": "Expert",
+   "qualityScore": 90.9,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "id": "RV6-002",
+   "status": "needs_revision",
+   "review": {
+    "reasons": [
+     "Too easy"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (90.9)"
+   }
+  }
+ ]
+}

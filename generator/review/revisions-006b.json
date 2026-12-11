@@ -1,0 +1,149 @@
+{
+ "batch": "revisions-006b",
+ "note": "Batch 6 revisions, round 2. Not in the deck.",
+ "generated": 2,
+ "passed": 2,
+ "kept": 2,
+ "puzzles": [
+  {
+   "puzzle": "QUINT AUNT ARE ON TEA KNOW",
+   "answer": "Quentin Tarantino",
+   "difficulty": "Expert",
+   "qualityScore": 90.2,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.6
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (90.2)",
+    "reasons": [
+     "Second revision. Your suggestion KWINT AND ARE ON TEA GNOME can't be scored (KWINT isn't a dictionary word); with QUINT it scores 84.4 but GNOME adds an M sound, so phonetic accuracy is 31.1 (needs 35). These keep your QUINT opening."
+    ],
+    "answerPhonemes": "K W EH1 N T IH0 N T AA0 R AA0 N T IY1 N OW0",
+    "puzzlePhonemes": "K W IH1 N T | AE1 N T | AA1 R | AA1 N | T IY1 | N OW1",
+    "alignment": "K:K W:W IH1:EH1(0.6) N:N T:T AE1:IH0(0.5) N:N T:T AA1:AA0(0.1) R:R AA1:AA0(0.1) N:N T:T IY1:IY1 N:N OW1:OW0(0.1)",
+    "editDistance": 1.4,
+    "answerBoundaries": [
+     7
+    ],
+    "puzzleBoundaries": [
+     5,
+     8,
+     10,
+     12,
+     14
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.67,
+    "difficultyIndex": 0.887,
+    "spellingCoverage": 0.0
+   },
+   "category": "Person",
+   "id": "RV6B-001",
+   "alternatives": [
+    {
+     "puzzle": "QUINT AND AWE RON TEA KNOW",
+     "qualityScore": 89.1,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.6,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.7,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 3.0
+     },
+     "verdict": "acceptable (89.1)"
+    },
+    {
+     "puzzle": "QUINT AND ARE ON TEEN O",
+     "qualityScore": 89.1,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.6,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 17.0,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 3.6
+     },
+     "verdict": "acceptable (89.1)"
+    },
+    {
+     "puzzle": "KWINT AND ARE ON TEA GNOME",
+     "qualityScore": 0,
+     "difficulty": null,
+     "status": "rejected",
+     "scores": null,
+     "verdict": "invented or unknown word"
+    }
+   ]
+  },
+  {
+   "puzzle": "SHAH KEY LONE EEL",
+   "answer": "Shaquille O'Neal",
+   "difficulty": "Expert",
+   "qualityScore": 90.7,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (90.7)",
+    "reasons": [
+     "Second revision: SHAH KEY LOW KNEEL was too easy. LONE EEL / LOAN EEL split O'NEAL in a new place."
+    ],
+    "answerPhonemes": "SH AH0 K IY1 L OW0 N IY1 L",
+    "puzzlePhonemes": "SH AA1 | K IY1 | L OW1 N | IY1 L",
+    "alignment": "SH:SH AA1:AH0(0.7) K:K IY1:IY1 L:L OW1:OW0(0.1) N:N IY1:IY1 L:L",
+    "editDistance": 0.8,
+    "answerBoundaries": [
+     5
+    ],
+    "puzzleBoundaries": [
+     2,
+     4,
+     7
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.885,
+    "spellingCoverage": 0.2
+   },
+   "category": "Person",
+   "id": "RV6B-002",
+   "alternatives": [
+    {
+     "puzzle": "SHAH KEY LOAN EEL",
+     "qualityScore": 90.7,
+     "difficulty": "Expert",
+     "status": "pending_review",
+     "scores": {
+      "phoneticAccuracy": 35.4,
+      "wordBoundaryDisruption": 22.8,
+      "visualDeception": 18.2,
+      "answerFamiliarity": 10.0,
+      "naturalPuzzleWords": 4.3
+     },
+     "verdict": "exceptional (90.7)"
+    }
+   ]
+  }
+ ]
+}
