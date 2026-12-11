@@ -311,7 +311,7 @@ const PZ=Object.fromEntries(P.map(p=>[p[0],p]));
 const ENC=window.SSEnc||null;
 const FREQ=ENC?ENC.FREQ:[['Off',0],['Rare',10],['Occasional',20],['Frequent',35],['Chaotic',50]];
 const DEF={classic:{time:60,win:30},rapid:{time:60,win:50}};
-const PER_M=5; // puzzles in a Classic mission
+const PER_M=5,AMB_T=15; // puzzles in a Classic mission
 const TIMES=[30,45,60,90,120,180],WINS=[10,15,20,30,50,75];
 const KEY='bubble-trouble-v1';
 /* ---------- puzzle mix: difficulty, categories, no repeats ----------
@@ -440,7 +440,7 @@ function endMission(){
     if(m.res.length===m.q.length&&m.res.every(r=>r==='ok')){const f=m.left/m.total;m.bonus=f>=.5?3:f>=.25?2:1;team(m.team).s+=m.bonus}
     const elig=m.q.filter((id,j)=>m.res[j]==='pass'||m.res[j]==='left'||m.res[j]==='bomb');
     g.played[m.team]++;
-    if(elig.length){g.amb={list:elig,k:0,ph:'puz',res:[]};return go('handAmb')}
+    if(elig.length){g.amb={list:elig,k:0,ph:'puz',res:[],left:AMB_T};return go('handAmb')}
   }else{g.played[m.team]++}
   go('results');
 }
@@ -482,7 +482,7 @@ how(){const art=(src,pos,alt)=>`<img class="pa" src="${src}" style="object-posit
   <div class="keys"><div><span class="k gold">REVEAL</span><small>Final guess made? Show the answer.</small></div><div><span class="k blue">POW!</span><small>You said it first: 1 Hero Point.</small></div><div><span class="k ink">OOPS!</span><small>Wrong guess: no points.</small></div><div><span class="k">RETREAT!</span><small>Skip it. The answer stays secret.</small></div></div></section>
  <section class="pn dots-r"><h3 class="pt">Classic Missions</h3><p>5 phrases, 60 seconds. Crack all 5 for a speed bonus:</p><table class="bonus"><tr><td>Half the clock or more left</td><td>+3</td></tr><tr><td>A quarter or more</td><td>+2</td></tr><tr><td>Less than that</td><td>+1</td></tr></table><p class="sm">First to 30.</p></section>
  <section class="pn dots-b"><h3 class="pt">Rapid Fire</h3><p>60 seconds. Crack as many as you can, 1 point each. Retreat as often as you like.</p><p>No steals, no bonus.</p><p class="sm">First to 50.</p></section>
- <section class="pn w">${art('team-red.jpg','50% 30%','The red Hero League')}${burst('#d7262e','#f6c026','AMBUSH!').replace('class="burst"','class="burst tr"')}<p class="cb bl">Classic only: phrases you Retreated from or ran out of time on go to the rival league. One guess each, 1 point per steal.</p></section>
+ <section class="pn w">${art('team-red.jpg','50% 30%','The red Hero League')}${burst('#d7262e','#f6c026','AMBUSH!').replace('class="burst"','class="burst tr"')}<p class="cb bl">Classic only: phrases you Retreated from or ran out of time on go to the rival league. One guess each, 15 seconds per steal, 1 point per steal.</p></section>
  <section class="pn gold-bg"><h3 class="pt">Power Surge!</h3><ul><li><b>X-Ray Vision</b> first letter of each word</li><li><b>Mind Reader</b> one word of the answer</li><li><b>Super Intelligence</b> the category</li><li><b>Telepathy</b> the first word</li><li><b>Super Scanner</b> first and last letters</li><li><b>Double Impact</b> double points</li><li><b>Super Speed</b> +2 if cracked in 5 seconds</li></ul></section>
  <section class="pn night"><h3 class="pt" style="color:#fff">Silencer strikes!</h3><ul><li><b>Silent Treatment</b> whisper it</li><li><b>Broken Record</b> read it 3 times first</li><li><b>One and Done</b> read it once</li><li><b>Tongue Tied</b> teeth together</li><li><b>Sound Barrier</b> hand over mouth</li><li><b>Lone Hero</b> only the Lead Hero guesses</li><li><b>Muted Hero</b> only Sidekicks guess</li><li><b>No Escape</b> no retreating</li><li><b>Time Bomb</b> 10 seconds to crack it</li></ul></section>
  <p class="cb wide">Encounters can pop up between phrases and last for one puzzle. The clock stops while you read the card.</p>
@@ -536,11 +536,12 @@ enc(){const m=M(),e=m.enc,c=ENC.card(e.card),ti=m.team;
  return `<div class="scr"><div class="enc surge pop" style="--tc:${TC[ti].hex}">${goodIMG(c.art,ti)}
  <p class="bang surge-t">POWER SURGE!</p><h2><span class="ico" aria-hidden="true">${c.icon}</span> ${esc(c.name)}</h2><p>${esc(c.description)}</p><p class="enc-note">Clock paused at ${fmt(m.left)}.</p>
  <div class="end"><button class="btn gold" data-a="encOk">POWER UP!</button></div></div></div>`},
-handAmb(){const g=G(),ri=1-M().team,r=team(ri);return `<div class="scr pop"><div class="pass" style="--tc:${TC[ri].hex}">${heroArt('amb',ri,0)}<div class="stamp">${burst('#d7262e','#f6c026','AMBUSH!')}</div><div class="say"><h2>${esc(r.n)}, it's your chance to steal</h2><p>${g.amb.list.length} puzzle${g.amb.list.length>1?'s':''} up for grabs, one guess each, 1 point per steal. Pass the phone to your Lead Hero.</p></div></div>
+handAmb(){const g=G(),ri=1-M().team,r=team(ri);return `<div class="scr pop"><div class="pass" style="--tc:${TC[ri].hex}">${heroArt('amb',ri,0)}<div class="stamp">${burst('#d7262e','#f6c026','AMBUSH!')}</div><div class="say"><h2>${esc(r.n)}, it's your chance to steal</h2><p>${g.amb.list.length} puzzle${g.amb.list.length>1?'s':''} up for grabs, one guess and 15 seconds each, 1 point per steal. Pass the phone to your Lead Hero.</p></div></div>
  <div class="end"><button class="btn ${TC[ri].k}" data-a="toAmb">I'm the Lead Hero</button></div></div>`},
-amb(){const g=G(),a=g.amb,p=PZ[a.list[a.k]],r=1-M().team;seen.mark(a.list[a.k],g.deck);return `<div class="scr">${scores(r)}<span class="cap">Ambush · steal ${a.k+1} of ${a.list.length}</span>
+amb(){const g=G(),a=g.amb,p=PZ[a.list[a.k]],r=1-M().team;if(a.left==null)a.left=AMB_T;const al=a.left;seen.mark(a.list[a.k],g.deck);return `<div class="scr">${scores(r)}<span class="cap">Ambush · steal ${a.k+1} of ${a.list.length}</span>
+ ${a.ph==='rev'?'':`<div class="timer"><div class="bar ${al<=5?'warn':''}" id="abar"><i style="width:${al/AMB_T*100}%"></i></div><span class="t" id="atm">${fmt(al)}</span></div>`}
  <div class="bubble ${a.ph==='rev'?'rev':'pop'}"><div class="gab">${esc(p[1])}</div></div>
- ${a.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div><div class="end"><div class="row2"><button class="btn ink" data-a="ambOops">OOPS!</button><button class="btn blue" data-a="ambPow">POW!</button></div></div>`
+ ${a.ph==='rev'?`<div class="ans pop"><small>${a.out?'Time\'s up! The answer was':'The answer is'}</small><b>${esc(p[2])}</b></div><div class="end">${a.out?`<button class="btn ink" data-a="ambOops">${a.k+1<a.list.length?'NEXT STEAL':'CONTINUE'}</button>`:`<div class="row2"><button class="btn ink" data-a="ambOops">OOPS!</button><button class="btn blue" data-a="ambPow">POW!</button></div>`}</div>`
  :`<div class="end"><div class="row2 gr"><button class="btn sm" data-a="ambOops">RETREAT!</button><button class="btn gold" data-a="ambGot">REVEAL</button></div></div>`}</div>`},
 results(){const g=G(),m=M(),t=team(m.team),r=team(1-m.team),ok=m.res.filter(x=>x==='ok').length;
  const lab={ok:'POW!',no:'OOPS!',pass:'Retreated',left:'Out of time',bomb:'Bomb went off'};
@@ -725,10 +726,10 @@ const A={
     if(b.res[0]!==b.res[1]){g.winner=b.res[0]?0:1;team(g.winner).s++;return go('victory')}
     b.round++;b.turn=0;b.ph='puz';b.res=[null,null];b.p=draw();go('handTb')}
 };
-function ambNext(){const a=G().amb;a.k++;a.ph='puz';if(a.k>=a.list.length)return go('results');render()}
+function ambNext(){const a=G().amb;a.k++;a.ph='puz';a.left=AMB_T;a.out=false;if(a.k>=a.list.length)return go('results');render()}
 
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=A[b.dataset.a];if(f)f(b)});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.scr==='play'&&S.game&&!S.game.paused)A.pause()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&['play','amb'].includes(S.scr)&&S.game&&!S.game.paused)A.pause()});
 
 const loop=()=>{
   const now=performance.now(),g=S.game;
@@ -739,13 +740,19 @@ const loop=()=>{
     else if(m.fx&&ENC&&ENC.tick(m.fx,dt,m.ph)==='bomb')resolve('bomb');
     else{const t=$('#tm'),b=$('#bar');if(t){t.textContent=fmt(m.left);b.firstChild.style.width=Math.min(100,m.left/m.total*100)+'%';b.classList.toggle('warn',m.left<=10)}fxTick(m)}
   }
+  // Ambush steals get AMB_T seconds each; the clock stops once the answer is revealed
+  else if(S.scr==='amb'&&g&&g.amb&&!g.paused&&g.amb.ph==='puz'){
+    const a=g.amb;if(a.left==null)a.left=AMB_T;a.left-=(now-last)/1000;
+    if(a.left<=0){a.left=0;a.ph='rev';a.out=true;render()}
+    else{const t=$('#atm'),b=$('#abar');if(t){t.textContent=fmt(a.left);b.firstChild.style.width=Math.min(100,a.left/AMB_T*100)+'%';b.classList.toggle('warn',a.left<=5)}}
+  }
   last=now;requestAnimationFrame(loop);
 };
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&S.scr==='play'&&S.game&&!S.game.paused){A.pause()}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&['play','amb'].includes(S.scr)&&S.game&&!S.game.paused){A.pause()}});
 
 const start=d=>{
   const s=(d&&d.scr)?d:load();
-  if(s){if(!s.c5){if(s.mode!=='rapid'&&s.time===90)s.time=60;s.c5=1}if(!s.bf){if(Array.isArray(s.names))s.names=[s.names[1],s.names[0]];s.game=null;s.scr='menu';s.bf=1}S=Object.assign(fresh(),s);if(S.game&&!(S.game.deck||[]).every(id=>PZ[id])){S.game=null;S.scr='menu'}if(S.game&&S.game.m){const m=S.game.m;if(m.enc&&!(ENC&&ENC.card(m.enc.card)))m.enc=null;if(m.fx&&!(ENC&&ENC.card(m.fx.id)))m.fx=null;if(m.enc)m.enc.fresh=false}if(S.game&&S.game.m&&(S.scr==='count'||S.scr==='play')){S.scr='play';S.game.paused=true}}
+  if(s){if(!s.c5){if(s.mode!=='rapid'&&s.time===90)s.time=60;s.c5=1}if(!s.bf){if(Array.isArray(s.names))s.names=[s.names[1],s.names[0]];s.game=null;s.scr='menu';s.bf=1}S=Object.assign(fresh(),s);if(S.game&&!(S.game.deck||[]).every(id=>PZ[id])){S.game=null;S.scr='menu'}if(S.game&&S.game.m){const m=S.game.m;if(m.enc&&!(ENC&&ENC.card(m.enc.card)))m.enc=null;if(m.fx&&!(ENC&&ENC.card(m.fx.id)))m.fx=null;if(m.enc)m.enc.fresh=false}if(S.game&&S.game.m&&(S.scr==='count'||S.scr==='play')){S.scr='play';S.game.paused=true}if(S.game&&S.scr==='amb'&&S.game.amb&&S.game.amb.ph==='puz')S.game.paused=true}
   intro();render();last=performance.now();requestAnimationFrame(loop);
   setTimeout(()=>flags.sync(),1500);
 };

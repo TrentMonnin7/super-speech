@@ -82,6 +82,27 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
     assert.deepEqual(await scores(p), [1, 1]);
   });
 
+  await t('Classic Ambush: 15 seconds per steal, paused on REVEAL and by the pause menu; running out misses it', async p => {
+    await setup(p, { time: 30 });
+    await mission(p);
+    await pow(p); await pow(p); await pow(p); await A(p, 'retreat'); await A(p, 'retreat');
+    await tick(p, 31000);
+    assert.match(await text(p), /2 puzzles up for grabs/);
+    await A(p, 'toAmb');
+    assert.match(await p.innerText('#atm'), /0:15/);
+    await tick(p, 5000); assert.match(await p.innerText('#atm'), /0:1[01]/);
+    await A(p, 'pause'); await tick(p, 20000); await A(p, 'resume');
+    assert.match(await p.innerText('#atm'), /0:1[01]/, 'paused clock did not run');
+    await A(p, 'ambGot'); await tick(p, 30000);             // revealed: no clock, POW/OOPS still offered
+    assert.equal(await has(p, 'ambPow'), 1); await A(p, 'ambPow');
+    assert.match(await p.innerText('#atm'), /0:15/, 'next steal starts at 15 seconds');
+    await tick(p, 16000);
+    assert.match(await text(p), /Time's up! The answer was/); assert.equal(await has(p, 'ambPow'), 0);
+    await A(p, 'ambOops');
+    const r = await text(p);
+    assert.match(r, /Steals by Crimson League\s*\+1/); assert.deepEqual(await scores(p), [3, 1]);
+  });
+
   await t('Classic: a wrong answer (OOPS) is not up for steals; no Ambush when nothing is eligible', async p => {
     await setup(p); await mission(p);
     await oops(p); await pow(p); await oops(p); await oops(p); await pow(p);

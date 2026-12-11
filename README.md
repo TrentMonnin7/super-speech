@@ -21,7 +21,8 @@ Game progress and settings are saved in the browser's local storage.
 
 - **Classic Missions:** 5 phrases per mission, 60 seconds by default, speed bonus for solving all five
   (+3 / +2 / +1 by time left), and an Ambush phase where the rival league can steal phrases
-  that were retreated from or not reached. First to 30.
+  that were retreated from or not reached, with 15 seconds per steal (the clock stops on REVEAL;
+  if it runs out, the steal is missed). First to 30.
 - **Rapid Fire:** as many phrases as possible in 60 seconds, no steals or bonuses. First to 50.
 
 In both modes the clock stops once REVEAL is tapped and starts again on POW! or OOPS!.
