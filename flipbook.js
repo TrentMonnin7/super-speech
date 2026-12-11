@@ -1,4 +1,4 @@
-/* Super Speech: comic-book page-flip component.
+/* Masked Meanings: comic-book page-flip component.
  *
  * SSFlip.play(options) riffles a vintage comic open from right to left, page
  * by page, speeding up as it goes, and can finish on the yellow starburst
@@ -214,7 +214,9 @@
     // masthead: the game's red/blue Bangers logo
     ctx.save(); ctx.translate(PW / 2 + 20, 95); ctx.rotate(-.06);
     ctx.font = '112px Bangers, Impact, sans-serif'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-    const a = 'SUPER ', b = 'SPEECH', wa = ctx.measureText(a).width, wb = ctx.measureText(b).width, x0 = -(wa + wb) / 2;
+    const a = 'MASKED ', b = 'MEANINGS', fit = Math.min(1, (PW - 150) / (ctx.measureText(a).width + ctx.measureText(b).width));
+    if (fit < 1) ctx.font = Math.floor(112 * fit) + 'px Bangers, Impact, sans-serif';
+    const wa = ctx.measureText(a).width, wb = ctx.measureText(b).width, x0 = -(wa + wb) / 2;
     [[a, x0, '#d7262e'], [b, x0 + wa, '#1f5fbf']].forEach(([s, x, c]) => {
       ctx.textAlign = 'left'; ctx.fillStyle = INK; ctx.fillText(s, x + 7, 7); ctx.lineWidth = 12; ctx.strokeStyle = INK; ctx.strokeText(s, x, 0); ctx.fillStyle = c; ctx.fillText(s, x, 0);
     });
@@ -343,8 +345,8 @@
     el.className = 'ssf loading' + (reduced ? ' rm' : '');
     el.setAttribute('role', 'presentation');
     el.innerHTML = `<div class="ssf-cam"><div class="ssf-book"></div></div><div class="ssf-wait" aria-hidden="true">Opening issue #1…</div>
-      ${o.finale ? `<div class="ssf-fin" role="img" aria-label="Super Speech. ${o.tagline}"><div class="ssf-rays"></div><div class="ssf-dots"></div><div class="ssf-burst">${burstSVG()}</div>
-      <div class="ssf-title"><div class="logo">Super <span>Speech</span></div><p class="tag">${o.tagline}</p></div><div class="ssf-flash"></div></div>` : ''}
+      ${o.finale ? `<div class="ssf-fin" role="img" aria-label="Masked Meanings. ${o.tagline}"><div class="ssf-rays"></div><div class="ssf-dots"></div><div class="ssf-burst">${burstSVG()}</div>
+      <div class="ssf-title"><div class="logo">Masked <span>Meanings</span></div><p class="tag">${o.tagline}</p></div><div class="ssf-flash"></div></div>` : ''}
       ${o.skippable ? '<button class="ssf-skip" type="button">Skip ▸▸</button>' : ''}`;
     o.parent.appendChild(el);
     const book = el.querySelector('.ssf-book'), cam = el.querySelector('.ssf-cam');

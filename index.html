@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Super Speech</title>
-<meta name="claude:search" content="Super Speech is a pass-and-play superhero party game for one shared phone: two Hero Leagues read scrambled sound-alike phrases aloud, like KNOW EYE DEER for NO IDEA, and race the timer to crack them. It has Classic Missions with Ambush steals and speed bonuses, a Rapid Fire mode, and random Superpower and Silencer encounters, styled as a vintage comic book with halftone dots, speech bubbles and a top-hatted villain. A phrase-guessing word game prototype.">
+<title>Masked Meanings</title>
+<meta name="claude:search" content="Masked Meanings is a pass-and-play superhero party game for one shared phone: two Hero Leagues read scrambled sound-alike phrases aloud, like KNOW EYE DEER for NO IDEA, and race the timer to crack them. It has Classic Missions with Ambush steals and speed bonuses, a Rapid Fire mode, and random Superpower and Silencer encounters, styled as a vintage comic book with halftone dots, speech bubbles and a top-hatted villain. A phrase-guessing word game prototype.">
 <link rel="preload" as="image" href="landing.jpg" imagesrcset="landing-1024.jpg 1024w, landing.jpg 1536w" imagesizes="(max-width:552px) 100vw, 552px" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -298,7 +298,7 @@ ul{margin:4px 0;padding-left:20px}li{margin:4px 0}
 </style>
 </head>
 <body>
-<div id="app"><div class="scr"><div class="logo">Super <span>Speech</span></div><p class="tag">Crack the phrase. Save the day.</p></div></div>
+<div id="app"><div class="scr"><div class="logo">Masked <span>Meanings</span></div><p class="tag">Crack the phrase. Save the day.</p></div></div>
 <div id="ov"></div>
 <div id="tkroot"></div>
 <div id="mus" class="mus" role="group" aria-label="Theme music" hidden><button type="button" data-a="toggleMusic">♪ On</button><input id="vol" type="range" min="0" max="100" step="5" aria-label="Music volume"></div>
@@ -464,13 +464,13 @@ const burst=(w,col,txt)=>{let p=[];for(let i=0;i<24;i++){const r=i%2?38:58,a=Mat
 function scores(active){const g=G();return `<div class="top">${g.teams.map((t,i)=>`<div class="sc ${active===i?'on':''} ${i?'r':''}" style="order:${i?3:1};--tc:${TC[i].hex}"><b>${t.s}</b><span>${esc(t.n)}</span></div>`).join('')}<button class="icon" style="order:2" data-a="pause" aria-label="Pause">II</button></div>`}
 
 const V={
-menu(){const g=S.game&&!S.game.winner;return `<div class="scr land pop"><h1 class="vh">Super Speech</h1>
- <figure class="land-art"><img src="landing.jpg" srcset="landing-1024.jpg 1024w, landing.jpg 1536w" sizes="(max-width:552px) 100vw, 552px" fetchpriority="high" alt="Super Speech. Crack the phrase, save the day! The Silencer, finger to his lips, stands between the blue and red Hero Leagues. A fast-paced phonetic puzzle game for heroes, sidekicks and party game fans." width="1536" height="792"></figure>
+menu(){const g=S.game&&!S.game.winner;return `<div class="scr land pop"><h1 class="vh">Masked Meanings</h1>
+ <figure class="land-art"><img src="landing.jpg" srcset="landing-1024.jpg 1024w, landing.jpg 1536w" sizes="(max-width:552px) 100vw, 552px" fetchpriority="high" alt="Masked Meanings. Crack the phrase. Save the day. The Silencer, finger to his lips, stands between the blue and red Hero Leagues." width="1536" height="862"></figure>
  <div class="land-btns"><div class="pw"><svg class="fl l" viewBox="0 0 60 50" aria-hidden="true"><path d="M4 8 L50 20 L40 24 Z M8 26 L56 26 L44 32 Z M10 44 L52 32 L46 40 Z" fill="#f6c026" stroke="#19171F" stroke-width="2.5" stroke-linejoin="round"/></svg><button class="lb play" data-a="setup">PLAY NOW</button><svg class="fl r" viewBox="0 0 60 50" aria-hidden="true"><path d="M4 8 L50 20 L40 24 Z M8 26 L56 26 L44 32 Z M10 44 L52 32 L46 40 Z" fill="#f6c026" stroke="#19171F" stroke-width="2.5" stroke-linejoin="round"/></svg></div>
  <button class="lb how" data-a="how">HOW TO PLAY</button>${g?`<button class="btn sm ink cont" data-a="continue">Continue game</button>`:''}</div></div>`},
 how(){const art=(src,pos,alt)=>`<img class="pa" src="${src}" style="object-position:${pos}" alt="${alt}">`;
  return `<div class="scr pop"><article class="comic" aria-label="How to play, told as a comic">
- <header class="cover"><div class="iss">Issue #1<b>10¢</b></div><div><p class="cvt">Super Speech presents</p><h2>The Origin Story</h2><p class="cvs">How to play</p></div></header>
+ <header class="cover"><div class="iss">Issue #1<b>10¢</b></div><div><p class="cvt">Masked Meanings presents</p><h2>The Origin Story</h2><p class="cvs">How to play</p></div></header>
  <div class="pg">
  <section class="pn w night tall">${art('silencer.jpg','50% 34%','The Silencer, finger to his lips')}<p class="cb tl">Everything was peaceful in the city… until The Silencer unleashed his Speech Scrambler!</p><p class="sb br dark">Shhh… your time is up.</p></section>
  <section class="pn dots-b"><p class="cb tl">Suddenly nobody could make sense of a single word!</p><div class="babble"><span class="sb s1">Know eye deer?</span><span class="sb s2">Hap peep earth day!</span><span class="sb s3">Pass tah sought?</span></div></section>
@@ -532,7 +532,7 @@ enc(){const m=M(),e=m.enc,c=ENC.card(e.card),ti=m.team;
  <p class="bang strike">THE SILENCER STRIKES!</p><h2><span class="ico" aria-hidden="true">${c.icon}</span> ${esc(c.name)}</h2><p>${esc(c.description)}</p><p class="enc-note">${c.enforcement==='honor'?'Honor system, heroes.':'The game enforces this one.'} Clock paused at ${fmt(m.left)}.</p>
  <div class="end"><button class="btn gold" data-a="encOk">ACCEPT THE CHALLENGE!</button></div></div>`;
   if(!e.fresh)return `<div class="scr">${card}</div>`;
-  return `<div class="scr"><div class="crt-on"><div class="flip3d"><div class="cardback" aria-hidden="true"><div class="frame">${EMBLEM}<b>SILENCER CARD</b><span>Super Speech</span></div></div>${card}</div></div></div>`}
+  return `<div class="scr"><div class="crt-on"><div class="flip3d"><div class="cardback" aria-hidden="true"><div class="frame">${EMBLEM}<b>SILENCER CARD</b><span>Masked Meanings</span></div></div>${card}</div></div></div>`}
  return `<div class="scr"><div class="enc surge pop" style="--tc:${TC[ti].hex}">${goodIMG(c.art,ti)}
  <p class="bang surge-t">POWER SURGE!</p><h2><span class="ico" aria-hidden="true">${c.icon}</span> ${esc(c.name)}</h2><p>${esc(c.description)}</p><p class="enc-note">Clock paused at ${fmt(m.left)}.</p>
  <div class="end"><button class="btn gold" data-a="encOk">POWER UP!</button></div></div></div>`},

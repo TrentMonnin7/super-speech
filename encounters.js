@@ -1,4 +1,4 @@
-/* Super Speech: Silencer and Powerup encounter engine.
+/* Masked Meanings: Silencer and Powerup encounter engine.
  *
  * Pure logic, no DOM: card definitions, encounter roll, type split, eligibility,
  * activation, hints, secondary countdowns and scoring. The game (index.html)

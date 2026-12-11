@@ -1,6 +1,6 @@
-# Super Speech puzzle generator
+# Masked Meanings puzzle generator
 
-A standalone engine that turns familiar phrases into Super Speech puzzles: strings of real words that, read aloud, sound like the answer (`PEE SUCK ACHE` → *Piece of cake*). It is separate from the game. It never edits `../index.html` or any approved deck; everything it writes goes to `output/` with status `pending_review`.
+A standalone engine that turns familiar phrases into Masked Meanings puzzles: strings of real words that, read aloud, sound like the answer (`PEE SUCK ACHE` → *Piece of cake*). It is separate from the game. It never edits `../index.html` or any approved deck; everything it writes goes to `output/` with status `pending_review`.
 
 ## How it works
 
