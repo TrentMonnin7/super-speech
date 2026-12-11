@@ -89,7 +89,7 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .land{flex-direction:row;align-items:center;gap:22px}
 .land-art{margin:0;flex:1.5 1 0;min-width:0}.land-art img{width:auto;max-width:100%;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);margin:0 auto}
 .land-btns{flex:1 1 0}
-#app .sil-art{height:max(120px,36vh)}
+#app .sil-art{--h:max(120px,36vh);height:var(--h)}
 #app .team-art{flex:none;height:max(110px,34vh);min-height:0}
 /* long screens (results, Ambush): content scrolls, the action buttons stay pinned in view */
 .scr>.end{position:sticky;bottom:0;z-index:5;background:var(--paper);margin-left:-16px;margin-right:-16px;padding:8px 16px max(8px,env(safe-area-inset-bottom));box-shadow:0 -6px 12px -8px rgba(0,0,0,.35)}
@@ -177,7 +177,8 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .enc-art{position:relative;align-self:center;width:min(100%,320px);margin-bottom:12px}
 .enc-art .sil-art{height:min(40vh,340px);border-color:var(--cream);box-shadow:5px 5px 0 var(--pur)}
 .enc-art.full{width:auto;margin-bottom:6px}
-.enc-art.full .sil-art{height:min(42vh,440px);aspect-ratio:2/3}
+/* explicit width: iPhone Safari collapses a frame sized only by aspect-ratio around a 100%-wide image */
+.enc-art.full .sil-art{--h:min(42vh,440px);--r:.6667;height:var(--h);width:calc(var(--h)*var(--r));max-width:100%}
 .enc-art.full img{object-fit:cover;object-position:50% 0}
 .enc-art .shh{position:absolute;right:-8px;bottom:-14px}
 .team-art{margin:0;border:4px solid var(--k);box-shadow:5px 5px 0 var(--tc);overflow:hidden;background:var(--tc)}
@@ -249,8 +250,9 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .hero-art img{object-position:50% 12%}
 .hero-enc .sil-art{border-color:var(--k);box-shadow:5px 5px 0 var(--k);background:var(--paper)}
 .enc-art.hero-enc{width:auto;max-width:100%}
-.hero-enc .sil-art{height:min(44vh,400px);max-width:100%}
+.hero-enc .sil-art{--h:min(44vh,400px);height:var(--h);width:calc(var(--h)*var(--r));max-width:100%}
 .hero-enc img{object-fit:cover;object-position:50% 0}
+@media(max-height:760px){.enc{gap:8px;padding:14px 14px}.enc h2{font-size:40px}.enc p{font-size:17px}.enc-art{margin-bottom:4px}.enc-art.full .sil-art,.hero-enc .sil-art{--h:min(33vh,300px)}.enc .btn{padding-top:10px;padding-bottom:8px}}
 .kab{position:absolute;right:-18px;bottom:-24px;transform:rotate(-8deg)}
 .kab .burst{width:130px;height:auto}
 .hide{background:var(--k);color:var(--cream);border:4px solid var(--k);box-shadow:6px 6px 0 var(--pur);padding:22px 18px;text-align:center}
@@ -454,7 +456,7 @@ function afterResults(){
 const POSE={ray:['silencer-ray.jpg','The Silencer aiming his speech-scrambling ray gun',0]};
 const SHH=['silencer-shh.jpg','The Silencer, full length in top hat and caped trench coat, saying SHHH!',0];
 const fullIMG=k=>{const [src,alt,stamp]=POSE[k]||SHH;return `<div class="enc-art full"><figure class="sil-art"><img src="${src}" alt="${alt}" width="620" height="930"></figure>${stamp?'<div class="shh">SHHH!</div>':''}</div>`};
-const goodIMG=(k,i)=>{if(!ROLE[k])return '';const h=heroOf(k,i,0);return `<div class="enc-art full hero-enc">${`<figure class="sil-art" style="aspect-ratio:${H[h][1]}/${H[h][2]}">${heroImg(h).replace(' loading="lazy"','')}</figure>`}<div class="kab">${burst('#d7262e','#fff','KABOOM!')}</div></div>`};
+const goodIMG=(k,i)=>{if(!ROLE[k])return '';const h=heroOf(k,i,0);return `<div class="enc-art full hero-enc">${`<figure class="sil-art" style="--r:${(H[h][1]/H[h][2]).toFixed(4)}">${heroImg(h).replace(' loading="lazy"','')}</figure>`}<div class="kab">${burst('#d7262e','#fff','KABOOM!')}</div></div>`};
 const silIMG=cls=>`<figure class="sil-art ${cls||''}"><img src="silencer.jpg" alt="The Silencer in a top hat and purple coat, gloved finger to his lips" width="731" height="800"></figure>`;
 const burst=(w,col,txt)=>{let p=[];for(let i=0;i<24;i++){const r=i%2?38:58,a=Math.PI*i/12;p.push((75+r*Math.cos(a)).toFixed(1)+','+(55+r*Math.sin(a)*.8).toFixed(1))}return `<svg class="burst" viewBox="0 0 150 110" aria-hidden="true"><polygon points="${p.join(' ')}" fill="${col}" stroke="#19171F" stroke-width="3"/><text x="75" y="66" text-anchor="middle" font-family="Bangers,Impact" font-size="30" fill="${w}" stroke="#19171F" stroke-width="1.5">${txt}</text></svg>`};
 

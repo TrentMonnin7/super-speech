@@ -91,6 +91,9 @@ const miss = async p => { await A(p, 'got'); await A(p, 'oops'); };
     const t1 = await body(p);
     assert.match(t1, /POWER SURGE!/); assert.match(t1, /Double Impact/); assert.match(t1, /POWER UP!/);
     assert.equal(await p.locator('.enc.surge img').count(), 1, 'team hero art');
+    // the frame has a real width (iPhone Safari once collapsed it to a thin bar)
+    const fr = await p.locator('.enc.surge .sil-art').boundingBox();
+    assert.ok(fr.width > 120 && fr.width < fr.height, `art frame ${fr.width}x${fr.height}`);
     await A(p, 'encOk');
     assert.match(await p.innerText('.fx'), /Double Impact/);
     await solve(p);
