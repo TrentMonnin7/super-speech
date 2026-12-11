@@ -5797,6 +5797,291 @@
    "category": "Expression",
    "status": "approved",
    "batch": "batch-005"
+  },
+  {
+   "id": "SS6-007",
+   "puzzle": "GYM EVE ALAN",
+   "answer": "Jimmy Fallon",
+   "difficulty": "Medium",
+   "qualityScore": 93.8,
+   "scores": {
+    "phoneticAccuracy": 36.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-008",
+   "puzzle": "JAW NICK OURS AN",
+   "answer": "Johnny Carson",
+   "difficulty": "Expert",
+   "qualityScore": 93.7,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-009",
+   "puzzle": "BREW GNOME OURS",
+   "answer": "Bruno Mars",
+   "difficulty": "Medium",
+   "qualityScore": 93.5,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-010",
+   "puzzle": "MUCK AWE LEAK HULL CAN",
+   "answer": "Macaulay Culkin",
+   "difficulty": "Expert",
+   "qualityScore": 93.5,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-011",
+   "puzzle": "AN JELLY NUDGE O LEE",
+   "answer": "Angelina Jolie",
+   "difficulty": "Medium",
+   "qualityScore": 93.3,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-013",
+   "puzzle": "RAW NULL TRAY CAN",
+   "answer": "Ronald Reagan",
+   "difficulty": "Medium",
+   "qualityScore": 92.9,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-017",
+   "puzzle": "BAKE INCH EASE BERG ARE",
+   "answer": "Bacon cheeseburger",
+   "difficulty": "Medium",
+   "qualityScore": 91.8,
+   "scores": {
+    "phoneticAccuracy": 37.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Food",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-018",
+   "puzzle": "DOUGH CHUCK AT",
+   "answer": "Doja Cat",
+   "difficulty": "Expert",
+   "qualityScore": 91.5,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-019",
+   "puzzle": "O LEVY ARE A TREE GO",
+   "answer": "Olivia Rodrigo",
+   "difficulty": "Expert",
+   "qualityScore": 91.4,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-020",
+   "puzzle": "GEN IF EARL AWE RINSE",
+   "answer": "Jennifer Lawrence",
+   "difficulty": "Hard",
+   "qualityScore": 91.2,
+   "scores": {
+    "phoneticAccuracy": 37.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-022",
+   "puzzle": "WE LEAN ELSE AN",
+   "answer": "Willie Nelson",
+   "difficulty": "Expert",
+   "qualityScore": 91.0,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-027",
+   "puzzle": "LEND ZEAL OWEN",
+   "answer": "Lindsay Lohan",
+   "difficulty": "Expert",
+   "qualityScore": 90.7,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-028",
+   "puzzle": "GEN IF EARL HOPE AS",
+   "answer": "Jennifer Lopez",
+   "difficulty": "Easy",
+   "qualityScore": 90.6,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-030",
+   "puzzle": "COME O TOAD RACK AN",
+   "answer": "Komodo dragon",
+   "difficulty": "Expert",
+   "qualityScore": 90.2,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Animal",
+   "status": "approved",
+   "batch": "batch-006"
+  },
+  {
+   "id": "SS6-032",
+   "puzzle": "WOLF AIR ILL",
+   "answer": "Will Ferrell",
+   "difficulty": "Easy",
+   "qualityScore": 85.0,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 13.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "batch": "batch-006"
   }
  ]
 }

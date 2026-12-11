@@ -1,0 +1,97 @@
+{
+ "batch": "revisions-006",
+ "note": "Batch 6 cards sent back for revision (too visually obvious). Not in the deck.",
+ "generated": 2,
+ "passed": 2,
+ "kept": 2,
+ "puzzles": [
+  {
+   "puzzle": "QUINT AND ARE ON TEA KNOW",
+   "answer": "Quentin Tarantino",
+   "difficulty": "Expert",
+   "qualityScore": 89.5,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.6
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "acceptable (89.5)",
+    "reasons": [
+     "Revision of QUAINT AND ARE ON TEA NO (Batch 6): reviewer marked it too visually obvious. QUAINT read as Quentin and TEA NO as -tino; replaced with QUINT and TEA KNOW."
+    ],
+    "answerPhonemes": "K W EH1 N T IH0 N T AA0 R AA0 N T IY1 N OW0",
+    "puzzlePhonemes": "K W IH1 N T | AH0 N D | AA1 R | AA1 N | T IY1 | N OW1",
+    "alignment": "K:K W:W IH1:EH1(0.6) N:N T:T AH0:IH0(0.15) N:N D:T(0.3) AA1:AA0(0.1) R:R AA1:AA0(0.1) N:N T:T IY1:IY1 N:N OW1:OW0(0.1)",
+    "editDistance": 1.35,
+    "answerBoundaries": [
+     7
+    ],
+    "puzzleBoundaries": [
+     5,
+     8,
+     10,
+     12,
+     14
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.873,
+    "spellingCoverage": 0.0
+   },
+   "category": "Person",
+   "id": "RV6-001",
+   "alternatives": []
+  },
+  {
+   "puzzle": "SHAH KEY LOW KNEEL",
+   "answer": "Shaquille O'Neal",
+   "difficulty": "Expert",
+   "qualityScore": 90.9,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "status": "pending_review",
+   "diagnostics": {
+    "verdict": "exceptional (90.9)",
+    "reasons": [
+     "Revision of SHAH KEY LOW NEAL (Batch 6): reviewer marked it too visually obvious. NEAL spelled O'Neal; replaced with KNEEL."
+    ],
+    "answerPhonemes": "SH AH0 K IY1 L OW0 N IY1 L",
+    "puzzlePhonemes": "SH AA1 | K IY1 | L OW1 | N IY1 L",
+    "alignment": "SH:SH AA1:AH0(0.7) K:K IY1:IY1 L:L OW1:OW0(0.1) N:N IY1:IY1 L:L",
+    "editDistance": 0.8,
+    "answerBoundaries": [
+     5
+    ],
+    "puzzleBoundaries": [
+     2,
+     4,
+     6
+    ],
+    "merged": 1,
+    "split": 2,
+    "shifted": 2,
+    "stressMismatch": 0.5,
+    "difficultyIndex": 0.889,
+    "spellingCoverage": 0.2
+   },
+   "category": "Person",
+   "id": "RV6-002",
+   "alternatives": []
+  }
+ ]
+}

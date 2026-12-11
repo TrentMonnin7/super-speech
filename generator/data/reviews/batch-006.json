@@ -1,0 +1,836 @@
+{
+ "source": "review/batch-006.json",
+ "reviews": [
+  {
+   "id": "SS6-001",
+   "puzzle": "TEA NUT EARN ARE",
+   "answer": "Tina Turner",
+   "difficulty": "Expert",
+   "qualityScore": 96.9,
+   "scores": {
+    "phoneticAccuracy": 39.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Too easy"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (96.9)"
+   }
+  },
+  {
+   "id": "SS6-002",
+   "puzzle": "MY LEASE IRIS",
+   "answer": "Miley Cyrus",
+   "difficulty": "Expert",
+   "qualityScore": 96.3,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Too easy"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (96.3)"
+   }
+  },
+  {
+   "id": "SS6-003",
+   "puzzle": "RAW BIRD AN EAR O",
+   "answer": "Robert De Niro",
+   "difficulty": "Expert",
+   "qualityScore": 94.9,
+   "scores": {
+    "phoneticAccuracy": 36.3,
+    "wordBoundaryDisruption": 23.5,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 3,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Too easy"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (94.9)"
+   }
+  },
+  {
+   "id": "SS6-005",
+   "puzzle": "FREE DUCK AWE LOW",
+   "answer": "Frida Kahlo",
+   "difficulty": "Expert",
+   "qualityScore": 94.5,
+   "scores": {
+    "phoneticAccuracy": 38.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Unfamiliar answer"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (94.5)"
+   }
+  },
+  {
+   "id": "SS6-006",
+   "puzzle": "BE TRICK SPOT ARE",
+   "answer": "Beatrix Potter",
+   "difficulty": "Expert",
+   "qualityScore": 94.2,
+   "scores": {
+    "phoneticAccuracy": 39.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Unfamiliar answer"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (94.2)"
+   }
+  },
+  {
+   "id": "SS6-007",
+   "puzzle": "GYM EVE ALAN",
+   "answer": "Jimmy Fallon",
+   "difficulty": "Medium",
+   "qualityScore": 93.8,
+   "scores": {
+    "phoneticAccuracy": 36.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (93.8)"
+   }
+  },
+  {
+   "id": "SS6-008",
+   "puzzle": "JAW NICK OURS AN",
+   "answer": "Johnny Carson",
+   "difficulty": "Expert",
+   "qualityScore": 93.7,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (93.7)"
+   }
+  },
+  {
+   "id": "SS6-009",
+   "puzzle": "BREW GNOME OURS",
+   "answer": "Bruno Mars",
+   "difficulty": "Medium",
+   "qualityScore": 93.5,
+   "scores": {
+    "phoneticAccuracy": 39.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.1
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (93.5)"
+   }
+  },
+  {
+   "id": "SS6-010",
+   "puzzle": "MUCK AWE LEAK HULL CAN",
+   "answer": "Macaulay Culkin",
+   "difficulty": "Expert",
+   "qualityScore": 93.5,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.2
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (93.5)"
+   }
+  },
+  {
+   "id": "SS6-011",
+   "puzzle": "AN JELLY NUDGE O LEE",
+   "answer": "Angelina Jolie",
+   "difficulty": "Medium",
+   "qualityScore": 93.3,
+   "scores": {
+    "phoneticAccuracy": 37.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 19.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (93.3)"
+   }
+  },
+  {
+   "id": "SS6-012",
+   "puzzle": "WHO DEE KNEE",
+   "answer": "Houdini",
+   "difficulty": "Expert",
+   "qualityScore": 93.0,
+   "scores": {
+    "phoneticAccuracy": 38.3,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 19.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 1,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Too easy"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (93.0)"
+   }
+  },
+  {
+   "id": "SS6-013",
+   "puzzle": "RAW NULL TRAY CAN",
+   "answer": "Ronald Reagan",
+   "difficulty": "Medium",
+   "qualityScore": 92.9,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 20.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.9
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (92.9)"
+   }
+  },
+  {
+   "id": "SS6-014",
+   "puzzle": "PAD REX WAYS",
+   "answer": "Patrick Swayze",
+   "difficulty": "Expert",
+   "qualityScore": 92.2,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Poor phonetic match"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (92.2)"
+   }
+  },
+  {
+   "id": "SS6-015",
+   "puzzle": "KAY DEEP AIRY",
+   "answer": "Katy Perry",
+   "difficulty": "Expert",
+   "qualityScore": 92.1,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.6,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Too easy"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (92.1)"
+   }
+  },
+  {
+   "id": "SS6-016",
+   "puzzle": "PIN ELLE A PEAK RUSE",
+   "answer": "Penelope Cruz",
+   "difficulty": "Expert",
+   "qualityScore": 91.9,
+   "scores": {
+    "phoneticAccuracy": 37.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.8
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Unfamiliar answer"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (91.9)"
+   }
+  },
+  {
+   "id": "SS6-017",
+   "puzzle": "BAKE INCH EASE BERG ARE",
+   "answer": "Bacon cheeseburger",
+   "difficulty": "Medium",
+   "qualityScore": 91.8,
+   "scores": {
+    "phoneticAccuracy": 37.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Food",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (91.8)"
+   }
+  },
+  {
+   "id": "SS6-018",
+   "puzzle": "DOUGH CHUCK AT",
+   "answer": "Doja Cat",
+   "difficulty": "Expert",
+   "qualityScore": 91.5,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.5,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (91.5)"
+   }
+  },
+  {
+   "id": "SS6-019",
+   "puzzle": "O LEVY ARE A TREE GO",
+   "answer": "Olivia Rodrigo",
+   "difficulty": "Expert",
+   "qualityScore": 91.4,
+   "scores": {
+    "phoneticAccuracy": 35.6,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (91.4)"
+   }
+  },
+  {
+   "id": "SS6-020",
+   "puzzle": "GEN IF EARL AWE RINSE",
+   "answer": "Jennifer Lawrence",
+   "difficulty": "Hard",
+   "qualityScore": 91.2,
+   "scores": {
+    "phoneticAccuracy": 37.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (91.2)"
+   }
+  },
+  {
+   "id": "SS6-021",
+   "puzzle": "HILL A READ IF",
+   "answer": "Hilary Duff",
+   "difficulty": "Expert",
+   "qualityScore": 91.1,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Too visually obvious"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (91.1)"
+   }
+  },
+  {
+   "id": "SS6-022",
+   "puzzle": "WE LEAN ELSE AN",
+   "answer": "Willie Nelson",
+   "difficulty": "Expert",
+   "qualityScore": 91.0,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (91.0)"
+   }
+  },
+  {
+   "id": "SS6-023",
+   "puzzle": "MISS TURRET HE",
+   "answer": "Mister T",
+   "difficulty": "Expert",
+   "qualityScore": 91.0,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.5
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Poor phonetic match"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (91.0)"
+   }
+  },
+  {
+   "id": "SS6-024",
+   "puzzle": "KEEL HIM ON STIR",
+   "answer": "Gila monster",
+   "difficulty": "Expert",
+   "qualityScore": 90.9,
+   "scores": {
+    "phoneticAccuracy": 36.0,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Animal",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Unfamiliar answer"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (90.9)"
+   }
+  },
+  {
+   "id": "SS6-025",
+   "puzzle": "LIEU A SCARE ILL",
+   "answer": "Lewis Carroll",
+   "difficulty": "Expert",
+   "qualityScore": 90.8,
+   "scores": {
+    "phoneticAccuracy": 36.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.1,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.6
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Unfamiliar answer"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (90.8)"
+   }
+  },
+  {
+   "id": "SS6-026",
+   "puzzle": "WHEW MINT ARCH",
+   "answer": "Human Torch",
+   "difficulty": "Expert",
+   "qualityScore": 90.7,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Superhero",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Unfamiliar answer"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (90.7)"
+   }
+  },
+  {
+   "id": "SS6-027",
+   "puzzle": "LEND ZEAL OWEN",
+   "answer": "Lindsay Lohan",
+   "difficulty": "Expert",
+   "qualityScore": 90.7,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.8,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 3.8
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (90.7)"
+   }
+  },
+  {
+   "id": "SS6-028",
+   "puzzle": "GEN IF EARL HOPE AS",
+   "answer": "Jennifer Lopez",
+   "difficulty": "Easy",
+   "qualityScore": 90.6,
+   "scores": {
+    "phoneticAccuracy": 36.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (90.6)"
+   }
+  },
+  {
+   "id": "SS6-029",
+   "puzzle": "QUAINT AND ARE ON TEA NO",
+   "answer": "Quentin Tarantino",
+   "difficulty": "Expert",
+   "qualityScore": 90.4,
+   "scores": {
+    "phoneticAccuracy": 35.3,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.9,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "needs_revision",
+   "review": {
+    "reasons": [
+     "Too visually obvious"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (90.4)"
+   }
+  },
+  {
+   "id": "SS6-030",
+   "puzzle": "COME O TOAD RACK AN",
+   "answer": "Komodo dragon",
+   "difficulty": "Expert",
+   "qualityScore": 90.2,
+   "scores": {
+    "phoneticAccuracy": 35.2,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 17.7,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.4
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Animal",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (90.2)"
+   }
+  },
+  {
+   "id": "SS6-031",
+   "puzzle": "BEAR HIM AN ILL O",
+   "answer": "Barry Manilow",
+   "difficulty": "Expert",
+   "qualityScore": 89.8,
+   "scores": {
+    "phoneticAccuracy": 35.8,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 16.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 5,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Unfamiliar answer"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "acceptable (89.8)"
+   }
+  },
+  {
+   "id": "SS6-032",
+   "puzzle": "WOLF AIR ILL",
+   "answer": "Will Ferrell",
+   "difficulty": "Easy",
+   "qualityScore": 85.0,
+   "scores": {
+    "phoneticAccuracy": 36.4,
+    "wordBoundaryDisruption": 20.6,
+    "visualDeception": 13.0,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 3,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "acceptable (85.0)"
+   }
+  },
+  {
+   "id": "SS6-033",
+   "puzzle": "PAT REX TO HURT",
+   "answer": "Patrick Stewart",
+   "difficulty": "Expert",
+   "qualityScore": 84.6,
+   "scores": {
+    "phoneticAccuracy": 35.5,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 11.3,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 5.0
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "rejected",
+   "review": {
+    "reasons": [
+     "Unfamiliar answer"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "acceptable (84.6)"
+   }
+  },
+  {
+   "id": "SS6-034",
+   "puzzle": "SHAH KEY LOW NEAL",
+   "answer": "Shaquille O'Neal",
+   "difficulty": "Expert",
+   "qualityScore": 83.4,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 10.4,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.8
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "status": "needs_revision",
+   "review": {
+    "reasons": [
+     "Too visually obvious"
+    ],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "acceptable (83.4)"
+   }
+  }
+ ],
+ "pending": [
+  "Border collie"
+ ]
+}

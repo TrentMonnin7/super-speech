@@ -110,7 +110,7 @@ test('hint text', () => {
 });
 
 test('the deck: every puzzle has a known category and no eligible hint gives away an answer', () => {
-  assert.equal(deck.length, 307);
+  assert.equal(deck.length, 322);
   for (const [id, , answer, cat] of deck) {
     assert.ok(E.CATEGORY_NAMES[cat], `${id} ${cat}`);
     const c = ctx({ answer, category: cat });
