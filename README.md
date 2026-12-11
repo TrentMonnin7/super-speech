@@ -127,4 +127,4 @@ The deck is the `P` array near the top of the script in `index.html`. Each entry
 The category comes from the generator's metadata and feeds Super Intelligence (display names are in
 `CATEGORY_NAMES` in `encounters.js`). A puzzle with no category is simply never given that card.
 
-IDs must be unique and never reused. A saved game that points to a puzzle no longer in the deck is discarded on load. The deck holds 322 puzzles, all made by the generator in `generator/` and approved by hand (see `generator/data/approved.json`), and reshuffles if a game runs through all of them.
+IDs must be unique and never reused. A saved game that points to a puzzle no longer in the deck is discarded on load. The deck holds 324 puzzles, all made by the generator in `generator/` and approved by hand (see `generator/data/approved.json`), and reshuffles if a game runs through all of them.

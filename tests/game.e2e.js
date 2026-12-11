@@ -203,7 +203,7 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
 
   await t('Categories: only the chosen groups; the brief names the mix; settings show counts', async p => {
     await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings');
-    assert.match(await text(p), /322 puzzles in this mix/);
+    assert.match(await text(p), /324 puzzles in this mix/);
     await A(p, 'setMode', 'rapid').catch(() => {});
     for (const k of ['pop', 'say', 'home', 'out', 'life']) await A(p, 'togCat', k);
     assert.match(await text(p), /43 puzzles in this mix/);

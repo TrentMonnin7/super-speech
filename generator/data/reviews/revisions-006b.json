@@ -1,0 +1,47 @@
+{
+ "source": "review/revisions-006b.json",
+ "reviews": [
+  {
+   "puzzle": "KWINT AND ARE ON TEA GNOME",
+   "answer": "Quentin Tarantino",
+   "difficulty": "Expert",
+   "qualityScore": 0,
+   "scores": null,
+   "puzzleWordCount": 6,
+   "answerWordCount": 2,
+   "category": "Person",
+   "id": "RV6B-001",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "Use my suggested phrase: \"KWINT AND ARE ON TEA GNOME\"",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "reviewer's own wording; engine: invented or unknown word (KWINT)"
+   }
+  },
+  {
+   "puzzle": "SHAH KEY LONE EEL",
+   "answer": "Shaquille O'Neal",
+   "difficulty": "Expert",
+   "qualityScore": 90.7,
+   "scores": {
+    "phoneticAccuracy": 35.4,
+    "wordBoundaryDisruption": 22.8,
+    "visualDeception": 18.2,
+    "answerFamiliarity": 10.0,
+    "naturalPuzzleWords": 4.3
+   },
+   "puzzleWordCount": 4,
+   "answerWordCount": 2,
+   "category": "Person",
+   "id": "RV6B-002",
+   "status": "approved",
+   "review": {
+    "reasons": [],
+    "note": "",
+    "generatedDifficulty": "Expert",
+    "engineVerdict": "exceptional (90.7)"
+   }
+  }
+ ]
+}

@@ -108,7 +108,7 @@ test('the game sends flags to /api/flags when it is served from Vercel', { timeo
     const A = (a, v) => p.click(`[data-a="${a}"]${v != null ? `[data-v="${v}"]` : ''}`);
     await A('setup'); await A('toMode'); await A('toSettings'); await A('setFreq', 0); await A('setRiffle', 0); await A('start');
     await A('startMission'); await p.clock.runFor(3000);
-    for (let i = 0; i < 3; i++) { await A('got'); await A('pow'); }
+    for (let i = 0; i < 5; i++) { await A('got'); await A('pow'); }
     const id = await p.getAttribute('[data-a="flag"]', 'data-v');
     await p.click(`[data-a="flag"][data-v="${id}"]`); await A('flagSet', 'easy');
     const stored = () => Object.values(store.h.flags || {}).map(v => JSON.parse(v)).filter(f => f.puzzle === +id);
