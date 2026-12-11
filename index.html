@@ -731,7 +731,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&S.scr==='play'&&S.g
 
 const loop=()=>{
   const now=performance.now(),g=S.game;
-  if(S.scr==='play'&&g&&g.m&&!g.paused&&!g.m.enc){
+  // the clock stops while the answer is revealed, until POW! or OOPS!
+  if(S.scr==='play'&&g&&g.m&&!g.paused&&!g.m.enc&&g.m.ph!=='rev'){
     const m=g.m,dt=(now-last)/1000;m.left-=dt;
     if(m.left<=0){m.left=0;endMission()}
     else if(m.fx&&ENC&&ENC.tick(m.fx,dt,m.ph)==='bomb')resolve('bomb');

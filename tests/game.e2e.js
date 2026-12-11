@@ -169,6 +169,16 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     assert.match(await (async () => { await A(p, 'pause'); await A(p, 'exit'); await A(p, 'continue'); await A(p, 'resume'); return 'ok'; })(), /ok/);
   });
 
+  await t('REVEAL stops the clock until POW! or OOPS!', async p => {
+    await setup(p, { time: 60 }); await mission(p);
+    const left = async () => { const [m, x] = (await p.innerText('#tm')).split(':'); return +m * 60 + +x; };
+    await tick(p, 5000); const t0 = await left(); assert.ok(t0 <= 55 && t0 >= 54, String(t0));
+    await A(p, 'got'); await tick(p, 20000);
+    assert.equal(await left(), t0, 'clock held while revealed');
+    await A(p, 'pow'); await tick(p, 5000);
+    const t1 = await left(); assert.ok(t1 <= t0 - 4 && t1 >= t0 - 6, `runs again: ${t0} -> ${t1}`);
+  });
+
   await t('Pause works on the brief and results screens: resume, or exit to the menu and continue', async p => {
     const ov = () => p.innerText('#ov');
     await setup(p); await A(p, 'pause');

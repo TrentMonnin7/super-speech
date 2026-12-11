@@ -24,6 +24,8 @@ Game progress and settings are saved in the browser's local storage.
   that were retreated from or not reached. First to 30.
 - **Rapid Fire:** as many phrases as possible in 60 seconds, no steals or bonuses. First to 50.
 
+In both modes the clock stops once REVEAL is tapped and starts again on POW! or OOPS!.
+
 Both leagues always play the same number of missions. Ties go to a Final Showdown.
 
 ### Puzzle mix
