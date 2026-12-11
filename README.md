@@ -19,7 +19,7 @@ Game progress and settings are saved in the browser's local storage.
 
 ## Game modes
 
-- **Classic Missions:** 3 phrases per mission, 90 seconds, speed bonus for solving all three
+- **Classic Missions:** 5 phrases per mission, 60 seconds by default, speed bonus for solving all five
   (+3 / +2 / +1 by time left), and an Ambush phase where the rival league can steal phrases
   that were retreated from or not reached. First to 30.
 - **Rapid Fire:** as many phrases as possible in 60 seconds, no steals or bonuses. First to 50.

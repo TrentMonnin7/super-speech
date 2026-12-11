@@ -72,16 +72,16 @@ const miss = async p => { await A(p, 'got'); await A(p, 'oops'); };
     // pausing freezes the bomb too
     await A(p, 'pause'); await wait(2500); await A(p, 'resume');
     assert.ok(+(await p.innerText('#fxcd')).match(/(\d+)s/)[1] >= 9, 'bomb kept ticking while paused');
-    await p.waitForFunction(() => /Puzzle 3 of 3/.test(document.querySelector('#app').innerText), null, { timeout: 13000 });
+    await p.waitForFunction(() => /Puzzle 3 of 5/.test(document.querySelector('#app').innerText), null, { timeout: 13000 });
     const c1 = await clock(p);
     assert.ok(c0 - c1 >= 9 && c0 - c1 <= 12, `main clock should keep running beside the bomb: ${c0} -> ${c1}`);
     assert.equal(await p.locator('.fx').count(), 0, 'effect cleared');
     assert.equal(await score(p), 1, 'no points for the bombed puzzle');
-    await A(p, 'retreat');
-    assert.match(await body(p), /2 puzzles up for grabs/);
+    await A(p, 'retreat'); await A(p, 'retreat'); await A(p, 'retreat');
+    assert.match(await body(p), /4 puzzles up for grabs/);
     await A(p, 'toAmb');
     assert.equal(await p.locator('.fx').count(), 0);
-    await A(p, 'ambOops'); await A(p, 'ambOops');
+    for (let i = 0; i < 4; i++) await A(p, 'ambOops');
     assert.match(await body(p), /Bomb went off/);
   });
 
@@ -98,6 +98,7 @@ const miss = async p => { await A(p, 'got'); await A(p, 'oops'); };
     assert.match(await p.innerText('.fx'), /Double Impact/);
     await solve(p);
     assert.equal(await score(p), 3);
+    await miss(p); await miss(p);                // puzzles 3 and 4
     await force(p, 'double'); await A(p, 'got'); await A(p, 'oops');
     assert.equal(await p.locator('[data-a="encOk"]').count(), 0, 'Classic: no encounter after the last puzzle');
     await A(p, 'afterResults');

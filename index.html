@@ -310,7 +310,8 @@ const P=[[101,'Rough Ridge Are Eight Are','Refrigerator','Household','X'],[102,'
 const PZ=Object.fromEntries(P.map(p=>[p[0],p]));
 const ENC=window.SSEnc||null;
 const FREQ=ENC?ENC.FREQ:[['Off',0],['Rare',10],['Occasional',20],['Frequent',35],['Chaotic',50]];
-const DEF={classic:{time:90,win:30},rapid:{time:60,win:50}};
+const DEF={classic:{time:60,win:30},rapid:{time:60,win:50}};
+const PER_M=5; // puzzles in a Classic mission
 const TIMES=[30,45,60,90,120,180],WINS=[10,15,20,30,50,75];
 const KEY='bubble-trouble-v1';
 /* ---------- puzzle mix: difficulty, categories, no repeats ----------
@@ -334,7 +335,7 @@ const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const fmt=s=>{s=Math.ceil(Math.max(0,s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-const fresh=()=>({scr:'menu',prev:null,names:['Azure League','Crimson League'],mode:'classic',time:90,win:30,freq:10,takeover:true,music:true,vol:70,riffle:true,diff:'mix',cats:null,game:null,bf:1});
+const fresh=()=>({scr:'menu',prev:null,names:['Azure League','Crimson League'],mode:'classic',time:60,win:30,freq:10,takeover:true,music:true,vol:70,riffle:true,diff:'mix',cats:null,game:null,bf:1,c5:1});
 let S=fresh(),cdTimer=null,last=0;
 
 function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d&&d.scr)return d}catch(e){}return null}
@@ -376,7 +377,7 @@ function go(scr){S.scr=scr;render()}
 
 function startMission(){
   const g=G();
-  g.m={team:g.active,total:g.time,left:g.time,q:g.mode==='classic'?[draw(),draw(),draw()]:[draw()],i:0,ph:'puz',res:[],fx:null,enc:null,lastEnc:false,pts:0,enc_pts:0,bonus:0,steals:0,log:[]};
+  g.m={team:g.active,total:g.time,left:g.time,q:g.mode==='classic'?Array.from({length:PER_M},draw):[draw()],i:0,ph:'puz',res:[],fx:null,enc:null,lastEnc:false,pts:0,enc_pts:0,bonus:0,steals:0,log:[]};
   g.paused=false;countdown();
 }
 function countdown(){
@@ -436,7 +437,7 @@ function endMission(){
   const g=G(),m=M();m.left=Math.max(0,m.left);clearFx(m);
   if(g.mode==='classic'){
     for(let j=m.i;j<m.q.length;j++){m.res[j]='left';m.log.push({id:m.q[j],r:'left'})}
-    if(m.res.length===3&&m.res.every(r=>r==='ok')){const f=m.left/m.total;m.bonus=f>=.5?3:f>=.25?2:1;team(m.team).s+=m.bonus}
+    if(m.res.length===m.q.length&&m.res.every(r=>r==='ok')){const f=m.left/m.total;m.bonus=f>=.5?3:f>=.25?2:1;team(m.team).s+=m.bonus}
     const elig=m.q.filter((id,j)=>m.res[j]==='pass'||m.res[j]==='left'||m.res[j]==='bomb');
     g.played[m.team]++;
     if(elig.length){g.amb={list:elig,k:0,ph:'puz',res:[]};return go('handAmb')}
@@ -479,7 +480,7 @@ how(){const art=(src,pos,alt)=>`<img class="pa" src="${src}" style="object-posit
   <p class="cb br">Step 2: the rest of the team, the <b>Sidekicks</b>, shout guesses until the real phrase pops out.</p></section>
  <section class="pn w"><p class="cb tl">Step 3: the buttons. Honor system, heroes!</p>
   <div class="keys"><div><span class="k gold">REVEAL</span><small>Final guess made? Show the answer.</small></div><div><span class="k blue">POW!</span><small>You said it first: 1 Hero Point.</small></div><div><span class="k ink">OOPS!</span><small>Wrong guess: no points.</small></div><div><span class="k">RETREAT!</span><small>Skip it. The answer stays secret.</small></div></div></section>
- <section class="pn dots-r"><h3 class="pt">Classic Missions</h3><p>3 phrases, 90 seconds. Crack all 3 for a speed bonus:</p><table class="bonus"><tr><td>Half the clock or more left</td><td>+3</td></tr><tr><td>A quarter or more</td><td>+2</td></tr><tr><td>Less than that</td><td>+1</td></tr></table><p class="sm">First to 30.</p></section>
+ <section class="pn dots-r"><h3 class="pt">Classic Missions</h3><p>5 phrases, 60 seconds. Crack all 5 for a speed bonus:</p><table class="bonus"><tr><td>Half the clock or more left</td><td>+3</td></tr><tr><td>A quarter or more</td><td>+2</td></tr><tr><td>Less than that</td><td>+1</td></tr></table><p class="sm">First to 30.</p></section>
  <section class="pn dots-b"><h3 class="pt">Rapid Fire</h3><p>60 seconds. Crack as many as you can, 1 point each. Retreat as often as you like.</p><p>No steals, no bonus.</p><p class="sm">First to 50.</p></section>
  <section class="pn w">${art('team-red.jpg','50% 30%','The red Hero League')}${burst('#d7262e','#f6c026','AMBUSH!').replace('class="burst"','class="burst tr"')}<p class="cb bl">Classic only: phrases you Retreated from or ran out of time on go to the rival league. One guess each, 1 point per steal.</p></section>
  <section class="pn gold-bg"><h3 class="pt">Power Surge!</h3><ul><li><b>X-Ray Vision</b> first letter of each word</li><li><b>Mind Reader</b> one word of the answer</li><li><b>Super Intelligence</b> the category</li><li><b>Telepathy</b> the first word</li><li><b>Super Scanner</b> first and last letters</li><li><b>Double Impact</b> double points</li><li><b>Super Speed</b> +2 if cracked in 5 seconds</li></ul></section>
@@ -493,7 +494,7 @@ teams(){return `<div class="scr pop"><span class="cap">Step 1 of 3</span><h2>Nam
  <div class="pick">${[0,1].map(i=>`<div style="--tc:${TC[i].hex}"><figure class="team-art" style="--tc:${TC[i].hex}"><img src="${TC[i].league}" alt="${TC[i].alt}" width="768" height="512"></figure><span class="tl">${TC[i].lab}</span><label for="n${i}">${i?'League name':'Name (goes first)'}</label><input id="n${i}" maxlength="20" value="${esc(S.names[i])}" autocomplete="off"></div>`).join('')}</div>
  <div class="end"><button class="btn red" data-a="toMode">Next</button><button class="btn sm" data-a="menu">Back</button></div></div>`},
 mode(){return `<div class="scr pop"><span class="cap">Step 2 of 3</span><h2>Choose a game mode</h2>
- <div class="mode"><button class="opt" data-a="setMode" data-v="classic" aria-pressed="${S.mode==='classic'}">Classic Missions<small>3 puzzles per mission, 90 seconds, speed bonuses and Ambush steals. First to 30.</small></button>
+ <div class="mode"><button class="opt" data-a="setMode" data-v="classic" aria-pressed="${S.mode==='classic'}">Classic Missions<small>5 puzzles per mission, 60 seconds, speed bonuses and Ambush steals. First to 30.</small></button>
  <button class="opt" data-a="setMode" data-v="rapid" aria-pressed="${S.mode==='rapid'}">Rapid Fire<small>As many puzzles as you can in 60 seconds. Pass freely. First to 50.</small></button></div>
  <div class="end"><button class="btn red" data-a="toSettings">Next</button><button class="btn sm" data-a="setup">Back</button></div></div>`},
 settings(){const o=(a,list,cur,lab)=>list.map(v=>{const [t,x]=Array.isArray(v)?v:[lab(v),v];return `<button class="opt" data-a="${a}" data-v="${x}" aria-pressed="${cur===x}">${t}</button>`}).join('');
@@ -510,14 +511,14 @@ settings(){const o=(a,list,cur,lab)=>list.map(v=>{const [t,x]=Array.isArray(v)?v
 handoff(){const g=G(),i=g.active,t=team(i);return `<div class="scr pop"><div class="pass" style="--tc:${TC[i].hex}">${heroArt('hand',i,missions())}<div class="stamp"><div class="shh">PSST!</div></div><div class="say"><h2>Pass the phone to ${esc(t.n)}</h2><p>Rival league, no peeking. ${esc(t.n)}, pick your Lead Hero.</p></div></div>
  <div class="end"><button class="btn ${TC[i].k}" data-a="toBrief">I'm the Lead Hero</button></div></div>`},
 brief(){const g=G(),t=team(g.active),n=g.played[g.active]+1;return `<div class="scr pop brief">${scores(g.active)}<span class="cap">Mission ${n} · ${esc(t.n)}</span>
- <h2>${g.mode==='classic'?'Three scrambled phrases':'Rapid Fire'}</h2>
+ <h2>${g.mode==='classic'?'Five scrambled phrases':'Rapid Fire'}</h2>
  <div class="panel"><div class="line" style="border:0"><span>Mode</span><b>${g.mode==='classic'?'Classic Missions':'Rapid Fire'}</b></div><div class="line"><span>Clock</span><b>${fmt(g.time)}</b></div><div class="line"><span>Playing to</span><b>${g.win} points</b></div><div class="line"><span>Encounters</span><b>${(FREQ.find(f=>f[1]===g.freq)||[g.freq+'%'])[0]}</b></div><div class="line"><span>Puzzles</span><b>${mixLabel(g)}</b></div></div>
  <p>Lead Hero: read each phrase out loud. Make your final guess <b>before</b> you tap REVEAL.</p>
  <div class="end"><button class="btn ${TC[g.active].k}" data-a="startMission">Start mission</button></div></div>`},
 count(){return `<div class="scr"><div class="center"><p class="bang" style="font-size:28px">${esc(team(G().active).n)}, get ready…</p><div class="big pop" aria-live="assertive">${G().cd}</div></div></div>`},
 play(){const g=G(),m=M();if(m.enc&&ENC)return V.enc();
  const id=m.q[m.i],p=PZ[id],f=Math.min(1,m.left/m.total);seen.mark(id,g.deck);
- const prog=g.mode==='classic'?`<div class="dots">${m.q.map((x,j)=>`<i class="${m.res[j]==='ok'?'ok':m.res[j]?'no':j===m.i?'cur':''}"></i>`).join('')}</div><span>Puzzle ${m.i+1} of 3</span>`:`<span>Puzzle ${m.i+1}</span><span>Cracked: ${m.res.filter(r=>r==='ok').length}</span>`;
+ const prog=g.mode==='classic'?`<div class="dots">${m.q.map((x,j)=>`<i class="${m.res[j]==='ok'?'ok':m.res[j]?'no':j===m.i?'cur':''}"></i>`).join('')}</div><span>Puzzle ${m.i+1} of ${m.q.length}</span>`:`<span>Puzzle ${m.i+1}</span><span>Cracked: ${m.res.filter(r=>r==='ok').length}</span>`;
  const fx=fxBadge(m),locked=ENC&&!ENC.canSkip(m.fx);
  return `<div class="scr">${scores(m.team)}
  <div class="timer"><div class="bar ${m.left<=10?'warn':''}" id="bar"><i style="width:${f*100}%"></i></div><span class="t" id="tm">${fmt(m.left)}</span></div>
@@ -543,7 +544,7 @@ amb(){const g=G(),a=g.amb,p=PZ[a.list[a.k]],r=1-M().team;seen.mark(a.list[a.k],g
  :`<div class="end"><div class="row2 gr"><button class="btn sm" data-a="ambOops">RETREAT!</button><button class="btn gold" data-a="ambGot">REVEAL</button></div></div>`}</div>`},
 results(){const g=G(),m=M(),t=team(m.team),r=team(1-m.team),ok=m.res.filter(x=>x==='ok').length;
  const lab={ok:'POW!',no:'OOPS!',pass:'Retreated',left:'Out of time',bomb:'Bomb went off'};
- return `<div class="scr pop">${scores(-1)}<span class="cap">Mission results</span><h2>${esc(t.n)} cracked ${ok} ${g.mode==='classic'?'of 3':'puzzle'+(ok===1?'':'s')}</h2>
+ return `<div class="scr pop">${scores(-1)}<span class="cap">Mission results</span><h2>${esc(t.n)} cracked ${ok} ${g.mode==='classic'?'of '+m.q.length:'puzzle'+(ok===1?'':'s')}</h2>
  <div class="panel"><div class="line" style="border:0"><span>Puzzle points</span><b>+${m.pts}</b></div>
  ${g.mode==='classic'?`<div class="line"><span>Speed bonus</span><b>${m.bonus?'+'+m.bonus:'none'}</b></div>`:''}
  ${m.enc_pts?`<div class="line"><span>Super Speed bonus</span><b>+${m.enc_pts}</b></div>`:''}
@@ -744,7 +745,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&S.scr==='p
 
 const start=d=>{
   const s=(d&&d.scr)?d:load();
-  if(s){if(!s.bf){if(Array.isArray(s.names))s.names=[s.names[1],s.names[0]];s.game=null;s.scr='menu';s.bf=1}S=Object.assign(fresh(),s);if(S.game&&!(S.game.deck||[]).every(id=>PZ[id])){S.game=null;S.scr='menu'}if(S.game&&S.game.m){const m=S.game.m;if(m.enc&&!(ENC&&ENC.card(m.enc.card)))m.enc=null;if(m.fx&&!(ENC&&ENC.card(m.fx.id)))m.fx=null;if(m.enc)m.enc.fresh=false}if(S.game&&S.game.m&&(S.scr==='count'||S.scr==='play')){S.scr='play';S.game.paused=true}}
+  if(s){if(!s.c5){if(s.mode!=='rapid'&&s.time===90)s.time=60;s.c5=1}if(!s.bf){if(Array.isArray(s.names))s.names=[s.names[1],s.names[0]];s.game=null;s.scr='menu';s.bf=1}S=Object.assign(fresh(),s);if(S.game&&!(S.game.deck||[]).every(id=>PZ[id])){S.game=null;S.scr='menu'}if(S.game&&S.game.m){const m=S.game.m;if(m.enc&&!(ENC&&ENC.card(m.enc.card)))m.enc=null;if(m.fx&&!(ENC&&ENC.card(m.fx.id)))m.fx=null;if(m.enc)m.enc.fresh=false}if(S.game&&S.game.m&&(S.scr==='count'||S.scr==='play')){S.scr='play';S.game.paused=true}}
   intro();render();last=performance.now();requestAnimationFrame(loop);
   setTimeout(()=>flags.sync(),1500);
 };

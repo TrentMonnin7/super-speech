@@ -38,40 +38,45 @@ async function mission(p) {           // from the brief (or a handoff) to the fi
 }
 const pow = async p => { await A(p, 'got'); await A(p, 'pow'); };
 const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
+const allPow = async p => { for (let i = 0; i < 5; i++) await pow(p); };   // a Classic mission is 5 puzzles
+const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
 
 (async () => {
-  await t('Classic: 1 point per POW, 0 for OOPS, mission ends after 3 puzzles', async p => {
+  await t('Classic: 5 puzzles in 60 seconds by default, 1 point per POW, 0 for OOPS', async p => {
     await setup(p); await mission(p);
-    await pow(p); await oops(p); await pow(p);
-    assert.deepEqual(await scores(p), [2, 0]);
+    assert.match(await text(p), /Puzzle 1 of 5/); assert.match(await p.innerText('#tm'), /1:00/);
+    await pow(p); await oops(p); await pow(p); await oops(p);
+    assert.match(await text(p), /Puzzle 5 of 5/);
+    await pow(p);
+    assert.deepEqual(await scores(p), [3, 0]);
     const r = await text(p);
-    assert.match(r, /cracked 2 of 3/); assert.match(r, /Speed bonus\s*none/);
-    assert.equal((r.match(/POW!/g) || []).length, 2); assert.match(r, /OOPS!/);
+    assert.match(r, /cracked 3 of 5/); assert.match(r, /Speed bonus\s*none/);
+    assert.equal((r.match(/POW!/g) || []).length, 3); assert.match(r, /OOPS!/);
   });
 
-  await t('Classic speed bonus: +3 / +2 / +1 by time left when all 3 are cracked', async p => {
+  await t('Classic speed bonus: +3 / +2 / +1 by time left when all 5 are cracked', async p => {
     await setup(p, { time: 60 });
     for (const [wait, bonus] of [[0, 3], [35000, 2], [50000, 1]]) { // left 60 s, 25 s (42%), 10 s (17%)
       await mission(p);
       await tick(p, wait);
-      await pow(p); await pow(p); await pow(p);
+      await allPow(p);
       assert.match(await text(p), new RegExp(`Speed bonus\\s*\\+${bonus}`), `waited ${wait}ms`);
       await A(p, 'afterResults');
     }
     assert.deepEqual(await scores(p).catch(() => null) || [], []); // handoff screen has no score strip
     await A(p, 'toBrief');
-    assert.deepEqual(await scores(p), [3 + 3 + 3 + 1, 3 + 2]);
+    assert.deepEqual(await scores(p), [5 + 3 + 5 + 1, 5 + 2]);
   });
 
   await t('Classic Ambush: retreated and timed-out puzzles go to the rival, 1 point per steal', async p => {
     await setup(p, { time: 30 });
     await mission(p);
     await pow(p); await A(p, 'retreat');
-    await tick(p, 31000);                       // third puzzle runs out of time
-    assert.match(await text(p), /2 puzzles up for grabs/);
+    await tick(p, 31000);                       // puzzles 3-5 run out of time
+    assert.match(await text(p), /4 puzzles up for grabs/);
     await A(p, 'toAmb');
     await A(p, 'ambGot'); await A(p, 'ambPow');  // steal one
-    await A(p, 'ambGot'); await A(p, 'ambOops'); // miss one
+    for (let i = 0; i < 3; i++) { await A(p, 'ambGot'); await A(p, 'ambOops'); } // miss the rest
     const r = await text(p);
     assert.match(r, /Steals by Crimson League\s*\+1/); assert.match(r, /Retreated/); assert.match(r, /Out of time/);
     assert.deepEqual(await scores(p), [1, 1]);
@@ -79,7 +84,7 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
 
   await t('Classic: a wrong answer (OOPS) is not up for steals; no Ambush when nothing is eligible', async p => {
     await setup(p); await mission(p);
-    await oops(p); await pow(p); await oops(p);
+    await oops(p); await pow(p); await oops(p); await oops(p); await pow(p);
     assert.match(await text(p), /Mission results/);
   });
 
@@ -97,11 +102,11 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
 
   await t('Winning: only after both leagues have played the same number of missions', async p => {
     await setup(p, { win: 10 });
-    const perfect = async () => { await mission(p); await pow(p); await pow(p); await pow(p); await A(p, 'afterResults'); };
-    const blank = async () => { await mission(p); await oops(p); await oops(p); await oops(p); await A(p, 'afterResults'); };
-    await perfect();  // blue 6
+    const perfect = async () => { await mission(p); await allPow(p); await A(p, 'afterResults'); };
+    const blank = async () => { await mission(p); await allOops(p); await A(p, 'afterResults'); };
+    await perfect();  // blue 8 (5 + speed bonus 3)
     await blank();    // red 0
-    await perfect();  // blue 12, already past 10 ... but red still owed a mission
+    await perfect();  // blue 16, already past 10 ... but red still owed a mission
     assert.match(await text(p), /Pass the phone to Crimson League/);
     await blank();
     assert.match(await text(p), /Azure League[\s\S]*Defenders of the City/);
@@ -110,8 +115,8 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
 
   await t('Tie at the winning score: Final Showdown, no clock, first difference wins (+1)', async p => {
     await setup(p, { win: 10 });
-    const perfect = async () => { await mission(p); await pow(p); await pow(p); await pow(p); await A(p, 'afterResults'); };
-    for (let i = 0; i < 4; i++) await perfect(); // 12 - 12
+    const perfect = async () => { await mission(p); await allPow(p); await A(p, 'afterResults'); };
+    for (let i = 0; i < 4; i++) await perfect(); // 16 - 16
     assert.match(await text(p), /Final Showdown, round 1/);
     await A(p, 'toTb'); await tick(p, 120000);   // no clock: still waiting
     await A(p, 'tbGot'); await A(p, 'tbRes', 1);
@@ -120,7 +125,7 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     await A(p, 'toTb'); await A(p, 'tbGot'); await A(p, 'tbRes', 0);
     await A(p, 'toTb'); await A(p, 'tbGot'); await A(p, 'tbRes', 1);
     const r = await text(p);
-    assert.match(r, /Crimson League[\s\S]*Defenders of the City/); assert.match(r, /Crimson League\s*13/);
+    assert.match(r, /Crimson League[\s\S]*Defenders of the City/); assert.match(r, /Crimson League\s*17/);
   });
 
   await t('Pause stops the clock; reload mid-mission comes back paused at the same time', async p => {
@@ -187,11 +192,11 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
     await A(p, 'pause'); await A(p, 'exit');
     assert.ok(await has(p, 'continue'), 'main menu'); assert.equal((await ov()).trim(), '');
     await A(p, 'continue'); assert.ok(await has(p, 'startMission'), 'back on the brief'); assert.equal((await ov()).trim(), '');
-    await mission(p); await pow(p); await oops(p); await pow(p);
-    assert.match(await text(p), /cracked 2 of 3/);
+    await mission(p); await pow(p); await oops(p); await pow(p); await oops(p); await oops(p);
+    assert.match(await text(p), /cracked 2 of 5/);
     await A(p, 'pause'); assert.match(await ov(), /Exit to main menu/);
     await A(p, 'exit'); await A(p, 'continue');
-    assert.match(await text(p), /cracked 2 of 3/, 'back on the results'); assert.equal((await ov()).trim(), '');
+    assert.match(await text(p), /cracked 2 of 5/, 'back on the results'); assert.equal((await ov()).trim(), '');
     await A(p, 'pause'); await A(p, 'askRestart'); await A(p, 'rematch');
     assert.deepEqual(await scores(p), [0, 0]);
   });
@@ -248,7 +253,7 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
       window.claude = { use: async n => n !== 'db' ? null : { doc: path => ({
         set: async d => { window.__ops.push('set'); window.__db[path] = d; },
         delete: async () => { window.__ops.push('del'); delete window.__db[path]; } }) } }; });
-    await setup(p); await mission(p); await pow(p); await oops(p); await pow(p);
+    await setup(p); await mission(p); await pow(p); await oops(p); await pow(p); await oops(p); await pow(p);
     const first = await p.getAttribute('[data-a="flag"]', 'data-v');
     await p.click(`[data-a="flag"][data-v="${first}"]`);
     assert.match(await p.innerText('#ov'), /Flag this puzzle/);
@@ -267,7 +272,7 @@ const oops = async p => { await A(p, 'got'); await A(p, 'oops'); };
   });
 
   await t('Flags made with no connection are kept on the phone and sent on the next start', async p => {
-    await setup(p); await mission(p); await pow(p); await pow(p); await pow(p);
+    await setup(p); await mission(p); await allPow(p);
     const id = await p.getAttribute('[data-a="flag"]', 'data-v');
     await p.click(`[data-a="flag"][data-v="${id}"]`); await A(p, 'flagSet', 'bad');           // no window.claude here
     assert.equal(JSON.parse(await p.evaluate(() => localStorage.getItem('ss-flags')))[id].doc, null);
