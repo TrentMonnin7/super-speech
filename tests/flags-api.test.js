@@ -106,7 +106,7 @@ test('the game sends flags to /api/flags when it is served from Vercel', { timeo
     await p.addInitScript(() => sessionStorage.setItem('ss-intro', '1'));
     await p.clock.install(); await p.goto(base);
     const A = (a, v) => p.click(`[data-a="${a}"]${v != null ? `[data-v="${v}"]` : ''}`);
-    await A('setup'); await A('toMode'); await A('toSettings'); await A('setFreq', 0); await A('setRiffle', 0); await A('start');
+    await A('setup'); await A('toTeams'); await A('toSettings'); await A('setFreq', 0); await A('setRiffle', 0); await A('start');
     await A('startMission'); await p.clock.runFor(3000);
     for (let i = 0; i < 5; i++) { await A('got'); await A('pow'); }
     const id = await p.getAttribute('[data-a="flag"]', 'data-v');

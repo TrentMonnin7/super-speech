@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Masked Meanings</title>
-<meta name="claude:search" content="Masked Meanings is a pass-and-play superhero party game for one shared phone: two Hero Leagues read scrambled sound-alike phrases aloud, like KNOW EYE DEER for NO IDEA, and race the timer to crack them. It has Classic Missions with Ambush steals and speed bonuses, a Rapid Fire mode, and random Superpower and Silencer encounters, styled as a vintage comic book with halftone dots, speech bubbles and a top-hatted villain. A phrase-guessing word game prototype.">
+<meta name="claude:search" content="Masked Meanings is a pass-and-play superhero party game for one shared phone: two Hero Leagues read scrambled sound-alike phrases aloud, like KNOW EYE DEER for NO IDEA, and race the timer to crack them. It has Classic Missions with Ambush steals and speed bonuses, a Rapid Fire mode, a cooperative Team Up mode, and random Superpower and Silencer encounters, styled as a vintage comic book with halftone dots, speech bubbles and a top-hatted villain. A phrase-guessing word game prototype.">
 <link rel="preload" as="image" href="landing.jpg" imagesrcset="landing-1024.jpg 1024w, landing.jpg 1536w" imagesizes="(max-width:552px) 100vw, 552px" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,10 +50,15 @@ input{font:700 18px "Comic Neue",sans-serif;width:100%;padding:12px;border:3px s
 .mode{display:grid;gap:14px}
 .mode .opt{text-align:left;padding:14px 16px;font-size:30px;box-shadow:5px 5px 0 var(--k);border-width:4px}
 .mode .opt small{font-size:15px;margin-top:6px}
+@media(max-height:700px){.mode{gap:10px}.mode .opt{padding:10px 14px;font-size:26px}.mode .opt small{font-size:14px;margin-top:4px}.co-won .panel .line{padding:6px 0}}
 .field{display:grid;gap:8px}
 .top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px;align-items:center}
 .sc{background:var(--tc);color:#fff;border:3px solid var(--k);padding:4px 8px;line-height:1.1}
 .sc b{display:block;font:400 28px/1 Bangers,Impact,sans-serif}
+.sc b small{font-size:18px;opacity:.85}
+.top.co{grid-template-columns:minmax(0,1fr) auto}
+.pick.one{grid-template-columns:minmax(0,1fr)}
+.pick.one .team-art{max-width:420px}
 .sc span{display:block;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sc.on{outline:4px solid var(--gold);outline-offset:-1px;box-shadow:4px 4px 0 var(--k)}
 .sc.on b::after{content:' ★';color:var(--gold)}
@@ -310,7 +315,10 @@ const P=[[101,'Rough Ridge Are Eight Are','Refrigerator','Household','X'],[102,'
 const PZ=Object.fromEntries(P.map(p=>[p[0],p]));
 const ENC=window.SSEnc||null;
 const FREQ=ENC?ENC.FREQ:[['Off',0],['Rare',10],['Occasional',20],['Frequent',35],['Chaotic',50]];
-const DEF={classic:{time:60,win:30},rapid:{time:60,win:50}};
+const DEF={classic:{time:60,win:30},rapid:{time:60,win:50},coop:{time:60,win:30}};
+const MODES={classic:'Classic Missions',rapid:'Rapid Fire',coop:'Team Up'};
+// Classic and Team Up play missions of PER_M puzzles with a speed bonus; only Classic has Ambush steals
+const setMissions=m=>m!=='rapid';
 const PER_M=5,AMB_T=15; // puzzles in a Classic mission
 const TIMES=[30,45,60,90,120,180],WINS=[10,15,20,30,50,75];
 const KEY='bubble-trouble-v1';
@@ -335,7 +343,7 @@ const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const pick=a=>a[Math.floor(Math.random()*a.length)];
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const fmt=s=>{s=Math.ceil(Math.max(0,s));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0')};
-const fresh=()=>({scr:'menu',prev:null,names:['Azure League','Crimson League'],mode:'classic',time:60,win:30,freq:10,takeover:true,music:true,vol:70,riffle:true,diff:'mix',cats:null,game:null,bf:1,c5:1});
+const fresh=()=>({scr:'menu',prev:null,names:['Azure League','Crimson League'],coopName:'Justice Squad',mode:'classic',time:60,win:30,freq:10,takeover:true,music:true,vol:70,riffle:true,diff:'mix',cats:null,game:null,bf:1,c5:1});
 let S=fresh(),cdTimer=null,last=0;
 
 function load(){try{const d=JSON.parse(localStorage.getItem(KEY)||'null');if(d&&d.scr)return d}catch(e){}return null}
@@ -369,15 +377,17 @@ const missions=()=>{const g=G();return g?g.played[0]+g.played[1]:0};
 const teamArt=(i,cls)=>`<figure class="team-art ${cls||''}" style="--tc:${TC[i].hex}"><img src="${TC[i].img}" alt="${TC[i].alt}" width="640" height="898"></figure>`;
 const G=()=>S.game, M=()=>S.game.m, team=i=>S.game.teams[i];
 function newGame(){
-  S.game={teams:S.names.map(n=>({n,s:0})),mode:S.mode,time:S.time,win:S.win,freq:S.freq,takeover:S.takeover,diff:S.diff,cats:S.cats,deck:buildDeck(S.diff,S.cats),dp:0,reshuf:0,active:0,played:[0,0],m:null,amb:null,tb:null,winner:null,paused:false};
+  S.game={teams:(S.mode==='coop'?[S.coopName||'Justice Squad']:S.names).map(n=>({n,s:0})),mode:S.mode,time:S.time,win:S.win,freq:S.freq,takeover:S.takeover,diff:S.diff,cats:S.cats,deck:buildDeck(S.diff,S.cats),dp:0,reshuf:0,active:0,played:[0,0],m:null,amb:null,tb:null,winner:null,paused:false};
   go('brief');
 }
+const coopBest={get(){try{return JSON.parse(localStorage.getItem('ss-coop-best'))||{}}catch(e){return {}}},
+  record(g){const b=this.get(),k=g.win,n=g.played[0];g.prevBest=b[k]||null;if(!b[k]||n<b[k]){b[k]=n;try{localStorage.setItem('ss-coop-best',JSON.stringify(b))}catch(e){}}}};
 function draw(){const g=G();if(g.dp>=g.deck.length){g.deck=shuffle(g.deck);g.dp=0;g.reshuf++}return g.deck[g.dp++]}
 function go(scr){S.scr=scr;render()}
 
 function startMission(){
   const g=G();
-  g.m={team:g.active,total:g.time,left:g.time,q:g.mode==='classic'?Array.from({length:PER_M},draw):[draw()],i:0,ph:'puz',res:[],fx:null,enc:null,lastEnc:false,pts:0,enc_pts:0,bonus:0,steals:0,log:[]};
+  g.m={team:g.active,total:g.time,left:g.time,q:setMissions(g.mode)?Array.from({length:PER_M},draw):[draw()],i:0,ph:'puz',res:[],fx:null,enc:null,lastEnc:false,pts:0,enc_pts:0,bonus:0,steals:0,log:[]};
   g.paused=false;countdown();
 }
 function countdown(){
@@ -397,7 +407,7 @@ function resolve(r){
   if(r==='ok'){team(m.team).s+=sc.pts+sc.bonus;m.pts+=sc.pts;m.enc_pts+=sc.bonus}
   m.log.push({id:m.q[m.i],r,fx:fx?fx.id:null,x:sc.pts>1,bonus:sc.bonus});
   clearFx(m);m.i++;m.ph='puz';
-  if(g.mode==='classic'&&m.i>=m.q.length)return endMission();
+  if(setMissions(g.mode)&&m.i>=m.q.length)return endMission();
   if(g.mode==='rapid')m.q.push(draw());
   const card=ENC&&ENC.encounter(encCtx(m),{freq:g.freq,lastEnc:m.lastEnc,rng:Math.random});
   if(card){
@@ -435,10 +445,10 @@ function takeover(){
 }
 function endMission(){
   const g=G(),m=M();m.left=Math.max(0,m.left);clearFx(m);
-  if(g.mode==='classic'){
+  if(setMissions(g.mode)){
     for(let j=m.i;j<m.q.length;j++){m.res[j]='left';m.log.push({id:m.q[j],r:'left'})}
     if(m.res.length===m.q.length&&m.res.every(r=>r==='ok')){const f=m.left/m.total;m.bonus=f>=.5?3:f>=.25?2:1;team(m.team).s+=m.bonus}
-    const elig=m.q.filter((id,j)=>m.res[j]==='pass'||m.res[j]==='left'||m.res[j]==='bomb');
+    const elig=g.mode!=='classic'?[]:m.q.filter((id,j)=>m.res[j]==='pass'||m.res[j]==='left'||m.res[j]==='bomb');
     g.played[m.team]++;
     if(elig.length){g.amb={list:elig,k:0,ph:'puz',res:[],left:AMB_T};return go('handAmb')}
   }else{g.played[m.team]++}
@@ -446,6 +456,7 @@ function endMission(){
 }
 function afterResults(){
   const g=G(),[a,b]=g.teams;
+  if(g.mode==='coop'){if(a.s>=g.win){g.winner=0;coopBest.record(g);return go('victory')}go('handoff');riffle();return}
   if(g.played[0]===g.played[1]&&(a.s>=g.win||b.s>=g.win)){
     if(a.s===b.s){g.tb={turn:0,res:[null,null],ph:'puz',p:draw(),round:1};return go('handTb')}
     g.winner=a.s>b.s?0:1;return go('victory');
@@ -461,7 +472,7 @@ const goodIMG=(k,i)=>{if(!ROLE[k])return '';const h=heroOf(k,i,0);return `<div c
 const silIMG=cls=>`<figure class="sil-art ${cls||''}"><img src="silencer.jpg" alt="The Silencer in a top hat and purple coat, gloved finger to his lips" width="731" height="800"></figure>`;
 const burst=(w,col,txt)=>{let p=[];for(let i=0;i<24;i++){const r=i%2?38:58,a=Math.PI*i/12;p.push((75+r*Math.cos(a)).toFixed(1)+','+(55+r*Math.sin(a)*.8).toFixed(1))}return `<svg class="burst" viewBox="0 0 150 110" aria-hidden="true"><polygon points="${p.join(' ')}" fill="${col}" stroke="#19171F" stroke-width="3"/><text x="75" y="66" text-anchor="middle" font-family="Bangers,Impact" font-size="30" fill="${w}" stroke="#19171F" stroke-width="1.5">${txt}</text></svg>`};
 
-function scores(active){const g=G();return `<div class="top">${g.teams.map((t,i)=>`<div class="sc ${active===i?'on':''} ${i?'r':''}" style="order:${i?3:1};--tc:${TC[i].hex}"><b>${t.s}</b><span>${esc(t.n)}</span></div>`).join('')}<button class="icon" style="order:2" data-a="pause" aria-label="Pause">II</button></div>`}
+function scores(active){const g=G();if(g.mode==='coop'){const t=g.teams[0];return `<div class="top co"><div class="sc on" style="--tc:${TC[0].hex}"><b>${t.s}<small> / ${g.win}</small></b><span>${esc(t.n)}</span></div><button class="icon" data-a="pause" aria-label="Pause">II</button></div>`}return `<div class="top">${g.teams.map((t,i)=>`<div class="sc ${active===i?'on':''} ${i?'r':''}" style="order:${i?3:1};--tc:${TC[i].hex}"><b>${t.s}</b><span>${esc(t.n)}</span></div>`).join('')}<button class="icon" style="order:2" data-a="pause" aria-label="Pause">II</button></div>`}
 
 const V={
 menu(){const g=S.game&&!S.game.winner;return `<div class="scr land pop"><h1 class="vh">Masked Meanings</h1>
@@ -482,6 +493,7 @@ how(){const art=(src,pos,alt)=>`<img class="pa" src="${src}" style="object-posit
   <div class="keys"><div><span class="k gold">REVEAL</span><small>Final guess made? Show the answer.</small></div><div><span class="k blue">POW!</span><small>You said it first: 1 Hero Point.</small></div><div><span class="k ink">OOPS!</span><small>Wrong guess: no points.</small></div><div><span class="k">RETREAT!</span><small>Skip it. The answer stays secret.</small></div></div></section>
  <section class="pn dots-r"><h3 class="pt">Classic Missions</h3><p>5 phrases, 60 seconds. Crack all 5 for a speed bonus:</p><table class="bonus"><tr><td>Half the clock or more left</td><td>+3</td></tr><tr><td>A quarter or more</td><td>+2</td></tr><tr><td>Less than that</td><td>+1</td></tr></table><p class="sm">First to 30.</p></section>
  <section class="pn dots-b"><h3 class="pt">Rapid Fire</h3><p>60 seconds. Crack as many as you can, 1 point each. Retreat as often as you like.</p><p>No steals, no bonus.</p><p class="sm">First to 50.</p></section>
+ <section class="pn gold-bg"><h3 class="pt">Team Up</h3><p>No rivals: everyone is on one team. Same 5 phrases in 60 seconds and the same speed bonus, but no Ambush.</p><p>Pass the phone to a new Lead Hero every mission.</p><p class="sm">Reach 30 together, in as few missions as you can.</p></section>
  <section class="pn w">${art('team-red.jpg','50% 30%','The red Hero League')}${burst('#d7262e','#f6c026','AMBUSH!').replace('class="burst"','class="burst tr"')}<p class="cb bl">Classic only: phrases you Retreated from or ran out of time on go to the rival league. One guess each, 15 seconds per steal, 1 point per steal.</p></section>
  <section class="pn gold-bg"><h3 class="pt">Power Surge!</h3><ul><li><b>X-Ray Vision</b> first letter of each word</li><li><b>Mind Reader</b> one word of the answer</li><li><b>Super Intelligence</b> the category</li><li><b>Telepathy</b> the first word</li><li><b>Super Scanner</b> first and last letters</li><li><b>Double Impact</b> double points</li><li><b>Super Speed</b> +2 if cracked in 5 seconds</li></ul></section>
  <section class="pn night"><h3 class="pt" style="color:#fff">Silencer strikes!</h3><ul><li><b>Silent Treatment</b> whisper it</li><li><b>Broken Record</b> read it 3 times first</li><li><b>One and Done</b> read it once</li><li><b>Tongue Tied</b> teeth together</li><li><b>Sound Barrier</b> hand over mouth</li><li><b>Lone Hero</b> only the Lead Hero guesses</li><li><b>Muted Hero</b> only Sidekicks guess</li><li><b>No Escape</b> no retreating</li><li><b>Time Bomb</b> 10 seconds to crack it</li></ul></section>
@@ -490,35 +502,41 @@ how(){const art=(src,pos,alt)=>`<img class="pa" src="${src}" style="object-posit
  </div>
  <footer class="next">Next issue: <b>YOU save the city!</b></footer></article>
  <div class="end"><button class="btn red" data-a="setup">Play now</button><button class="btn sm" data-a="back">Back to menu</button></div></div>`},
-teams(){return `<div class="scr pop"><span class="cap">Step 1 of 3</span><h2>Name your Hero Leagues</h2>
+teams(){if(S.mode==='coop')return `<div class="scr pop"><span class="cap">Step 2 of 3 · Team Up</span><h2>Name your team</h2>
+ <div class="pick one"><div style="--tc:${TC[0].hex}"><figure class="team-art" style="--tc:${TC[0].hex}"><img src="teams.jpg" alt="The red and blue Hero Leagues together" width="1000" height="667"></figure><span class="tl">One team</span><label for="nc">Team name</label><input id="nc" maxlength="20" value="${esc(S.coopName||'Justice Squad')}" autocomplete="off"></div></div>
+ <p class="note" style="text-align:left">Everyone plays together. Pass the phone to a new Lead Hero each mission.</p>
+ <div class="end"><button class="btn red" data-a="toSettings">Next</button><button class="btn sm" data-a="toMode">Back</button></div></div>`;
+ return `<div class="scr pop"><span class="cap">Step 2 of 3</span><h2>Name your Hero Leagues</h2>
  <div class="pick">${[0,1].map(i=>`<div style="--tc:${TC[i].hex}"><figure class="team-art" style="--tc:${TC[i].hex}"><img src="${TC[i].league}" alt="${TC[i].alt}" width="768" height="512"></figure><span class="tl">${TC[i].lab}</span><label for="n${i}">${i?'League name':'Name (goes first)'}</label><input id="n${i}" maxlength="20" value="${esc(S.names[i])}" autocomplete="off"></div>`).join('')}</div>
- <div class="end"><button class="btn red" data-a="toMode">Next</button><button class="btn sm" data-a="menu">Back</button></div></div>`},
-mode(){return `<div class="scr pop"><span class="cap">Step 2 of 3</span><h2>Choose a game mode</h2>
+ <div class="end"><button class="btn red" data-a="toSettings">Next</button><button class="btn sm" data-a="toMode">Back</button></div></div>`},
+mode(){return `<div class="scr pop"><span class="cap">Step 1 of 3</span><h2>Choose a game mode</h2>
  <div class="mode"><button class="opt" data-a="setMode" data-v="classic" aria-pressed="${S.mode==='classic'}">Classic Missions<small>5 puzzles per mission, 60 seconds, speed bonuses and Ambush steals. First to 30.</small></button>
- <button class="opt" data-a="setMode" data-v="rapid" aria-pressed="${S.mode==='rapid'}">Rapid Fire<small>As many puzzles as you can in 60 seconds. Pass freely. First to 50.</small></button></div>
- <div class="end"><button class="btn red" data-a="toSettings">Next</button><button class="btn sm" data-a="setup">Back</button></div></div>`},
+ <button class="opt" data-a="setMode" data-v="rapid" aria-pressed="${S.mode==='rapid'}">Rapid Fire<small>As many puzzles as you can in 60 seconds. Pass freely. First to 50.</small></button>
+ <button class="opt" data-a="setMode" data-v="coop" aria-pressed="${S.mode==='coop'}">Team Up<small>Everyone on one team. 5 puzzles per mission, 60 seconds, speed bonuses. Reach 30 points together.</small></button></div>
+ <div class="end"><button class="btn red" data-a="toTeams">Next</button><button class="btn sm" data-a="menu">Back</button></div></div>`},
 settings(){const o=(a,list,cur,lab)=>list.map(v=>{const [t,x]=Array.isArray(v)?v:[lab(v),v];return `<button class="opt" data-a="${a}" data-v="${x}" aria-pressed="${cur===x}">${t}</button>`}).join('');
- return `<div class="scr pop"><span class="cap">Step 3 of 3 · ${S.mode==='classic'?'Classic Missions':'Rapid Fire'}</span><h2>Game settings</h2>
+ return `<div class="scr pop"><span class="cap">Step 3 of 3 · ${MODES[S.mode]||MODES.classic}</span><h2>Game settings</h2>
  <div class="panel field"><h3>Mission time</h3><div class="opts">${o('setTime',TIMES,S.time,v=>fmt(v))}</div></div>
- <div class="panel field"><h3>Winning score</h3><div class="opts">${o('setWin',WINS,S.win,v=>v)}</div></div>
+ <div class="panel field"><h3>${S.mode==='coop'?'Team goal':'Winning score'}</h3><div class="opts">${o('setWin',WINS,S.win,v=>v)}</div></div>
  <div class="panel field" id="mixp"><h3>Puzzle difficulty</h3><div class="opts">${DIFFS.map(([k,t])=>`<button class="opt" data-a="setDiff" data-v="${k}" aria-pressed="${S.diff===k}">${t}<small>${pool(k,S.cats).length}</small></button>`).join('')}</div>
  <h3 style="margin-top:14px">Categories</h3><div class="opts cats">${CATG.map(([k,t])=>`<button class="opt" data-a="togCat" data-v="${k}" aria-pressed="${!S.cats||S.cats.includes(k)}">${t}<small>${pool(S.diff,[k]).length}</small></button>`).join('')}</div>
  <p class="note" style="margin:10px 0 0;text-align:left">${pool(S.diff,S.cats).length} puzzles in this mix.${pool(S.diff,S.cats).length<MIN_POOL?` <b>Pick more categories or another difficulty: a game needs at least ${MIN_POOL}.</b>`:''}</p></div>
  <div class="panel field"><h3>Random encounters</h3><div class="opts">${FREQ.map(([t,x])=>`<button class="opt" data-a="setFreq" data-v="${x}" aria-pressed="${S.freq===x}">${t}<small>${x}%</small></button>`).join('')}</div></div>
  <div class="panel field"><h3>Page-turn transitions</h3><p style="margin:0;font-size:15px">A quick comic-book page riffle when the game starts and when the phone is passed.</p><div class="opts"><button class="opt" data-a="setRiffle" data-v="1" aria-pressed="${S.riffle!==false}">On</button><button class="opt" data-a="setRiffle" data-v="0" aria-pressed="${S.riffle===false}">Off</button></div></div>
  <div class="panel field"><h3>Silencer takeover</h3><p style="margin:0;font-size:15px">Screen flicker, static and a card flip when The Silencer strikes. Turn off for flashing-sensitive players.</p><div class="opts"><button class="opt" data-a="setTk" data-v="1" aria-pressed="${S.takeover!==false}">On</button><button class="opt" data-a="setTk" data-v="0" aria-pressed="${S.takeover===false}">Off</button></div></div>
- <div class="end"><button class="btn red" data-a="start" ${pool(S.diff,S.cats).length<MIN_POOL?'disabled aria-disabled="true"':''}>Start the game</button><button class="btn sm" data-a="toMode">Back</button></div></div>`},
-handoff(){const g=G(),i=g.active,t=team(i);return `<div class="scr pop"><div class="pass" style="--tc:${TC[i].hex}">${heroArt('hand',i,missions())}<div class="stamp"><div class="shh">PSST!</div></div><div class="say"><h2>Pass the phone to ${esc(t.n)}</h2><p>Rival league, no peeking. ${esc(t.n)}, pick your Lead Hero.</p></div></div>
+ <div class="end"><button class="btn red" data-a="start" ${pool(S.diff,S.cats).length<MIN_POOL?'disabled aria-disabled="true"':''}>Start the game</button><button class="btn sm" data-a="toTeams">Back</button></div></div>`},
+handoff(){const g=G(),i=g.active,t=team(i);if(g.mode==='coop')return `<div class="scr pop"><div class="pass" style="--tc:${TC[0].hex}">${heroArt('hand',0,missions())}<div class="stamp"><div class="shh">PSST!</div></div><div class="say"><h2>Pass the phone to a new Lead Hero</h2><p>${esc(t.n)} has ${t.s} of ${g.win} points. Someone who hasn't read yet takes the phone; everyone else guesses.</p></div></div>
+ <div class="end"><button class="btn blue" data-a="toBrief">I'm the Lead Hero</button></div></div>`;return `<div class="scr pop"><div class="pass" style="--tc:${TC[i].hex}">${heroArt('hand',i,missions())}<div class="stamp"><div class="shh">PSST!</div></div><div class="say"><h2>Pass the phone to ${esc(t.n)}</h2><p>Rival league, no peeking. ${esc(t.n)}, pick your Lead Hero.</p></div></div>
  <div class="end"><button class="btn ${TC[i].k}" data-a="toBrief">I'm the Lead Hero</button></div></div>`},
 brief(){const g=G(),t=team(g.active),n=g.played[g.active]+1;return `<div class="scr pop brief">${scores(g.active)}<span class="cap">Mission ${n} · ${esc(t.n)}</span>
- <h2>${g.mode==='classic'?'Five scrambled phrases':'Rapid Fire'}</h2>
- <div class="panel"><div class="line" style="border:0"><span>Mode</span><b>${g.mode==='classic'?'Classic Missions':'Rapid Fire'}</b></div><div class="line"><span>Clock</span><b>${fmt(g.time)}</b></div><div class="line"><span>Playing to</span><b>${g.win} points</b></div><div class="line"><span>Encounters</span><b>${(FREQ.find(f=>f[1]===g.freq)||[g.freq+'%'])[0]}</b></div><div class="line"><span>Puzzles</span><b>${mixLabel(g)}</b></div></div>
+ <h2>${setMissions(g.mode)?'Five scrambled phrases':'Rapid Fire'}</h2>
+ <div class="panel"><div class="line" style="border:0"><span>Mode</span><b>${MODES[g.mode]||MODES.classic}</b></div><div class="line"><span>Clock</span><b>${fmt(g.time)}</b></div><div class="line"><span>${g.mode==='coop'?'Team goal':'Playing to'}</span><b>${g.mode==='coop'?`${t.s} of ${g.win} points`:`${g.win} points`}</b></div><div class="line"><span>Encounters</span><b>${(FREQ.find(f=>f[1]===g.freq)||[g.freq+'%'])[0]}</b></div><div class="line"><span>Puzzles</span><b>${mixLabel(g)}</b></div></div>
  <p>Lead Hero: read each phrase out loud. Make your final guess <b>before</b> you tap REVEAL.</p>
  <div class="end"><button class="btn ${TC[g.active].k}" data-a="startMission">Start mission</button></div></div>`},
 count(){return `<div class="scr"><div class="center"><p class="bang" style="font-size:28px">${esc(team(G().active).n)}, get ready…</p><div class="big pop" aria-live="assertive">${G().cd}</div></div></div>`},
 play(){const g=G(),m=M();if(m.enc&&ENC)return V.enc();
  const id=m.q[m.i],p=PZ[id],f=Math.min(1,m.left/m.total);seen.mark(id,g.deck);
- const prog=g.mode==='classic'?`<div class="dots">${m.q.map((x,j)=>`<i class="${m.res[j]==='ok'?'ok':m.res[j]?'no':j===m.i?'cur':''}"></i>`).join('')}</div><span>Puzzle ${m.i+1} of ${m.q.length}</span>`:`<span>Puzzle ${m.i+1}</span><span>Cracked: ${m.res.filter(r=>r==='ok').length}</span>`;
+ const prog=setMissions(g.mode)?`<div class="dots">${m.q.map((x,j)=>`<i class="${m.res[j]==='ok'?'ok':m.res[j]?'no':j===m.i?'cur':''}"></i>`).join('')}</div><span>Puzzle ${m.i+1} of ${m.q.length}</span>`:`<span>Puzzle ${m.i+1}</span><span>Cracked: ${m.res.filter(r=>r==='ok').length}</span>`;
  const fx=fxBadge(m),locked=ENC&&!ENC.canSkip(m.fx);
  return `<div class="scr">${scores(m.team)}
  <div class="timer"><div class="bar ${m.left<=10?'warn':''}" id="bar"><i style="width:${f*100}%"></i></div><span class="t" id="tm">${fmt(m.left)}</span></div>
@@ -543,14 +561,15 @@ amb(){const g=G(),a=g.amb,p=PZ[a.list[a.k]],r=1-M().team;if(a.left==null)a.left=
  <div class="bubble ${a.ph==='rev'?'rev':'pop'}"><div class="gab">${esc(p[1])}</div></div>
  ${a.ph==='rev'?`<div class="ans pop"><small>${a.out?'Time\'s up! The answer was':'The answer is'}</small><b>${esc(p[2])}</b></div><div class="end">${a.out?`<button class="btn ink" data-a="ambOops">${a.k+1<a.list.length?'NEXT STEAL':'CONTINUE'}</button>`:`<div class="row2"><button class="btn ink" data-a="ambOops">OOPS!</button><button class="btn blue" data-a="ambPow">POW!</button></div>`}</div>`
  :`<div class="end"><div class="row2 gr"><button class="btn sm" data-a="ambOops">RETREAT!</button><button class="btn gold" data-a="ambGot">REVEAL</button></div></div>`}</div>`},
-results(){const g=G(),m=M(),t=team(m.team),r=team(1-m.team),ok=m.res.filter(x=>x==='ok').length;
+results(){const g=G(),m=M(),t=team(m.team),r=team(1-m.team)||t,ok=m.res.filter(x=>x==='ok').length;
  const lab={ok:'POW!',no:'OOPS!',pass:'Retreated',left:'Out of time',bomb:'Bomb went off'};
- return `<div class="scr pop">${scores(-1)}<span class="cap">Mission results</span><h2>${esc(t.n)} cracked ${ok} ${g.mode==='classic'?'of '+m.q.length:'puzzle'+(ok===1?'':'s')}</h2>
+ return `<div class="scr pop">${scores(-1)}<span class="cap">Mission results</span><h2>${esc(t.n)} cracked ${ok} ${setMissions(g.mode)?'of '+m.q.length:'puzzle'+(ok===1?'':'s')}</h2>
  <div class="panel"><div class="line" style="border:0"><span>Puzzle points</span><b>+${m.pts}</b></div>
- ${g.mode==='classic'?`<div class="line"><span>Speed bonus</span><b>${m.bonus?'+'+m.bonus:'none'}</b></div>`:''}
+ ${setMissions(g.mode)?`<div class="line"><span>Speed bonus</span><b>${m.bonus?'+'+m.bonus:'none'}</b></div>`:''}
  ${m.enc_pts?`<div class="line"><span>Super Speed bonus</span><b>+${m.enc_pts}</b></div>`:''}
  ${g.mode==='classic'?`<div class="line"><span>Steals by ${esc(r.n)}</span><b>+${m.steals}</b></div>`:''}</div>
  <div class="res">${m.log.map(l=>{const f=flags.get()[l.id];return `<div><span>${esc(PZ[l.id][2])}</span><em>${lab[l.r]}${l.x&&l.r==='ok'?' ×2':''}${l.bonus?' +'+l.bonus:''}</em><button class="flag${f?' on':''}" data-a="flag" data-v="${l.id}" aria-label="${f?'Flagged as '+FLAG_WHY[f.r].toLowerCase()+'. Change or remove the flag':'Flag this puzzle'}">${f?'⚑ '+FLAG_WHY[f.r]:'⚑'}</button></div>`}).join('')}</div>
+ ${g.mode==='coop'?`<p class="note" style="text-align:center"><b>${t.s} of ${g.win}</b> points${t.s<g.win?`: ${g.win-t.s} to go`:'. Goal reached!'}</p>`:''}
  ${m.log.length?'<p class="note">Bad puzzle or too easy? Tap ⚑ to flag it for review.</p>':''}
  <div class="end"><button class="btn red" data-a="afterResults">Continue</button></div></div>`},
 handTb(){const g=G(),i=g.tb.turn,t=team(i);return `<div class="scr pop"><div class="pass" style="--tc:${TC[i].hex}"><div class="both" role="img" aria-label="The red and blue Hero Leagues face off"></div><div class="stamp"><div class="shh">TIE!</div></div><div class="say"><h2>Final Showdown, round ${g.tb.round}</h2><p>Dead even at ${team(0).s}. ${esc(t.n)}, pass the phone to your Lead Hero. One puzzle, no clock.</p></div></div>
@@ -559,7 +578,9 @@ tb(){const g=G(),b=g.tb,p=PZ[b.p];seen.mark(b.p,g.deck);return `<div class="scr"
  <div class="bubble ${b.ph==='rev'?'rev':'pop'}"><div class="gab">${esc(p[1])}</div></div>
  ${b.ph==='rev'?`<div class="ans pop"><small>The answer is</small><b>${esc(p[2])}</b></div><div class="end"><div class="row2"><button class="btn ink" data-a="tbRes" data-v="0">OOPS!</button><button class="btn blue" data-a="tbRes" data-v="1">POW!</button></div></div>`
  :`<div class="end"><button class="btn gold" data-a="tbGot">REVEAL</button></div>`}</div>`},
-victory(){const g=G(),w=team(g.winner),l=team(1-g.winner);return `<div class="scr pop"><div class="pass won" style="--tc:${TC[g.winner].hex};flex:none">${heroArt('win',g.winner,g.teams[0].s+g.teams[1].s)}<div class="stamp">${burst('#d7262e','#f6c026','POW!')}</div><div class="say" style="text-align:center"><h2 style="font-size:clamp(40px,12vw,60px)">${esc(w.n)}</h2><p class="tag" style="display:inline-block">Defenders of the City!</p></div></div><div class="center">
+victory(){const g=G(),w=team(g.winner),l=team(1-g.winner);if(g.mode==='coop'){const n=g.played[0],b=coopBest.get()[g.win];return `<div class="scr pop"><div class="pass won co-won" style="--tc:${TC[0].hex};flex:none">${heroArt('win',0,w.s)}<div class="stamp">${burst('#d7262e','#f6c026','POW!')}</div><div class="say" style="text-align:center"><h2 style="font-size:clamp(40px,12vw,60px)">${esc(w.n)}</h2><p class="tag" style="display:inline-block">Defenders of the City!</p></div></div><div class="center co-won">
+ <div class="panel" style="width:100%"><div class="line" style="border:0"><span>${w.s} points: goal of ${g.win} reached in</span><b>${n} mission${n===1?'':'s'}</b></div><div class="line"><span>Your best to ${g.win}</span><b>${b} mission${b===1?'':'s'}${g.prevBest!=null&&n<g.prevBest?' · new record!':''}</b></div></div></div>
+ <div class="end"><button class="btn red" data-a="rematch">Play again</button><button class="btn sm" data-a="setup">New game</button><button class="btn sm" data-a="menu">Main menu</button></div></div>`}return `<div class="scr pop"><div class="pass won" style="--tc:${TC[g.winner].hex};flex:none">${heroArt('win',g.winner,g.teams[0].s+g.teams[1].s)}<div class="stamp">${burst('#d7262e','#f6c026','POW!')}</div><div class="say" style="text-align:center"><h2 style="font-size:clamp(40px,12vw,60px)">${esc(w.n)}</h2><p class="tag" style="display:inline-block">Defenders of the City!</p></div></div><div class="center">
  <div class="panel" style="width:100%"><div class="line" style="border:0"><span>${esc(w.n)}</span><b>${w.s}</b></div><div class="line"><span>${esc(l.n)}</span><b>${l.s}</b></div><div class="line"><span>Missions each</span><b>${g.played[0]}</b></div></div>
  <p>The Silencer slinks back into the shadows… for now.</p></div>
  <div class="end"><button class="btn red" data-a="rematch">Rematch</button><button class="btn sm" data-a="setup">New game</button><button class="btn sm" data-a="menu">Main menu</button></div></div>`}
@@ -643,7 +664,7 @@ function render(){
   let html;
   // A saved game the current code can't draw (an older save, a damaged one) must never
   // leave a blank page: keep the player's settings, drop the game, go to the menu.
-  try{html=(V[S.scr]||V.menu)()}catch(e){console.error(e);S={...fresh(),names:S.names,mode:S.mode,time:S.time,win:S.win,freq:S.freq,takeover:S.takeover,music:S.music,vol:S.vol,riffle:S.riffle,diff:S.diff,cats:S.cats};html=V.menu()}
+  try{html=(V[S.scr]||V.menu)()}catch(e){console.error(e);S={...fresh(),names:S.names,coopName:S.coopName,mode:S.mode,time:S.time,win:S.win,freq:S.freq,takeover:S.takeover,music:S.music,vol:S.vol,riffle:S.riffle,diff:S.diff,cats:S.cats};html=V.menu()}
   $('#app').innerHTML=html;overlay();save();music.sync()}
 
 // Quick silent page riffle between screens (a prototype: on/off in settings). The next
@@ -688,13 +709,13 @@ const flags={
   }
 };
 function mixLabel(g){const d=(DIFFS.find(x=>x[0]===(g.diff||'mix'))||DIFFS[0])[1],c=g.cats&&g.cats.length<CATG.length?(g.cats.length===1?CATG.find(x=>x[0]===g.cats[0])[1]:g.cats.length+' categories'):'All categories';return d+' · '+c}
-function readNames(){const a=$('#n0'),b=$('#n1');if(a)S.names=[a.value.trim()||'Azure League',b.value.trim()||'Crimson League']}
+function readNames(){const a=$('#n0'),b=$('#n1'),c=$('#nc');if(a&&b)S.names=[a.value.trim()||'Azure League',b.value.trim()||'Crimson League'];if(c)S.coopName=c.value.trim()||'Justice Squad'}
 const A={
-  setup(){S.prev=null;go('teams');if(window.SSFlip&&S.riffle!==false&&!matchMedia('(prefers-reduced-motion: reduce)').matches)setTimeout(()=>SSFlip.preload().catch(()=>{}),300)},how(){S.prev=S.scr;go('how')},back(){go('menu')},menu(){readNames();go('menu')},
+  setup(){S.prev=null;go('mode');if(window.SSFlip&&S.riffle!==false&&!matchMedia('(prefers-reduced-motion: reduce)').matches)setTimeout(()=>SSFlip.preload().catch(()=>{}),300)},how(){S.prev=S.scr;go('how')},back(){go('menu')},menu(){readNames();go('menu')},
   continue(){const g=G();if(g.m&&(S.prev==='play'||S.prev==='count')){g.paused=true;S.scr='play'}else{g.paused=false;S.scr=S.prev||'brief'}render()},
-  toMode(){readNames();go('mode')},
+  toMode(){readNames();go('mode')},toTeams(){go('teams')},
   setMode(e){S.mode=e.dataset.v;S.time=DEF[S.mode].time;S.win=DEF[S.mode].win;render()},
-  toSettings(){go('settings')},
+  toSettings(){readNames();go('settings')},
   setTime(e){S.time=+e.dataset.v;render()},setWin(e){S.win=+e.dataset.v;render()},setFreq(e){S.freq=+e.dataset.v;render()},
   setDiff(e){S.diff=e.dataset.v;render()},
   togCat(e){const k=e.dataset.v,all=CATG.map(c=>c[0]);let c=S.cats?S.cats.slice():all.slice();

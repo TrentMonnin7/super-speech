@@ -27,7 +27,7 @@ const body = p => p.innerText('#app');
 const score = async (p, i = 0) => +(await p.locator('.sc b').nth(i).innerText());
 const clock = async p => { const [m, s] = (await p.innerText('#tm')).split(':'); return +m * 60 + +s; };
 async function startGame(p, { mode = 'classic', freq = 0, tk = 0, time } = {}) {
-  await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'setMode', mode); await A(p, 'toSettings');
+  await A(p, 'setup'); await A(p, 'setMode', mode); await A(p, 'toTeams'); await A(p, 'toSettings');
   if (time) await A(p, 'setTime', time);
   await A(p, 'setFreq', freq); await A(p, 'setTk', tk); await A(p, 'start'); await A(p, 'startMission');
   await p.waitForSelector('[data-a="got"]', { timeout: 5000 });
@@ -43,11 +43,11 @@ const miss = async p => { await A(p, 'got'); await A(p, 'oops'); };
 
 (async () => {
   await t('settings: default Rare, choice persists across reload', async p => {
-    await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings');
+    await A(p, 'setup'); await A(p, 'toTeams'); await A(p, 'toSettings');
     assert.match(await p.innerText('[data-a="setFreq"][aria-pressed="true"]'), /Rare/);
     for (const l of ['Off', 'Rare', 'Occasional', 'Frequent', 'Chaotic']) assert.match(await body(p), new RegExp(l));
     await A(p, 'setFreq', 50); await A(p, 'menu').catch(() => {}); await p.reload();
-    if (await p.locator('[data-a="setup"]').count()) { await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings'); }
+    if (await p.locator('[data-a="setup"]').count()) { await A(p, 'setup'); await A(p, 'toTeams'); await A(p, 'toSettings'); }
     assert.match(await p.innerText('[data-a="setFreq"][aria-pressed="true"]'), /Chaotic/);
     await A(p, 'start');
     assert.match(await body(p), /Encounters\s*Chaotic/);

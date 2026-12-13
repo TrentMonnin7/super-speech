@@ -10,7 +10,7 @@ const URL = process.env.URL || 'http://localhost:8766/index.html';
   async function toSettings(p) {
     await p.goto(URL); await p.click('[data-a="setup"]');
     await p.waitForFunction(() => SSFlip.isReady(), null, { timeout: 15000 });
-    while (!(await p.$('[data-a="start"]'))) { const n = await p.$('[data-a="next"],[data-a="toMode"],[data-a="toSettings"],[data-a="go"]');
+    while (!(await p.$('[data-a="start"]'))) { const n = await p.$('[data-a="next"],[data-a="toTeams"],[data-a="toSettings"],[data-a="go"]');
       if (!n) break; await n.click(); }
   }
   const flipOn = p => p.evaluate(() => !!document.querySelector('.ssf'));

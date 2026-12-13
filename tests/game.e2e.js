@@ -26,7 +26,7 @@ const text = p => p.innerText('#app');
 const scores = async p => (await p.locator('.sc b').allInnerTexts()).map(Number);
 const tick = (p, ms) => p.clock.runFor(ms);
 async function setup(p, { mode = 'classic', time, win } = {}) {
-  await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'setMode', mode); await A(p, 'toSettings');
+  await A(p, 'setup'); await A(p, 'setMode', mode); await A(p, 'toTeams'); await A(p, 'toSettings');
   if (time) await A(p, 'setTime', time);
   if (win) await A(p, 'setWin', win);
   await A(p, 'setFreq', 0); await A(p, 'start');
@@ -109,6 +109,38 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
     assert.match(await text(p), /Mission results/);
   });
 
+  await t('Team Up: one team, 5-puzzle missions with speed bonus, no Ambush, phone passes each mission', async p => {
+    await A(p, 'setup'); await A(p, 'setMode', 'coop'); await A(p, 'toTeams');
+    assert.match(await text(p), /Name your team/); assert.equal(await p.locator('#n0, #n1').count(), 0);
+    await p.fill('#nc', 'Night Owls'); await A(p, 'toSettings');
+    assert.match(await text(p), /Team Up/); assert.match(await text(p), /Team goal/);
+    await A(p, 'setWin', 15); await A(p, 'setFreq', 0); await A(p, 'start');
+    assert.match(await text(p), /Team goal\s*0 of 15 points/);
+    await mission(p);
+    assert.equal(await p.locator('.sc').count(), 1); assert.match(await p.innerText('.sc'), /0 \/ 15\s*Night Owls/);
+    await pow(p); await A(p, 'retreat'); await pow(p); await tick(p, 61000);   // retreated and timed-out: no Ambush
+    assert.match(await text(p), /Mission results/); assert.match(await text(p), /2 of 15 points: 13 to go/);
+    assert.doesNotMatch(await text(p), /Steals/);
+    await A(p, 'afterResults');
+    assert.match(await text(p), /Pass the phone to a new Lead Hero/); assert.match(await text(p), /Night Owls has 2 of 15/);
+    await mission(p); await allPow(p);                                          // 5 + speed bonus 3
+    assert.match(await text(p), /Speed bonus\s*\+3/); assert.match(await p.innerText('.sc b'), /10/);
+    await A(p, 'afterResults'); await mission(p); await allPow(p); await A(p, 'afterResults');
+    const v = await text(p);
+    assert.match(v, /Night Owls/); assert.match(v, /18 points: goal of 15 reached in\s*3 missions/); assert.match(v, /Your best to 15\s*3 missions/);
+    assert.doesNotMatch(v, /new record/);
+    await A(p, 'rematch'); await mission(p); await allPow(p); await A(p, 'afterResults'); await mission(p); await allPow(p); await A(p, 'afterResults');
+    assert.match(await text(p), /reached in\s*2 missions/); assert.match(await text(p), /Your best to 15\s*2 missions · new record!/);
+  });
+
+  await t('Team Up survives a reload mid-game; the two-league games still name both leagues', async p => {
+    await A(p, 'setup'); await A(p, 'setMode', 'coop'); await A(p, 'toTeams'); await A(p, 'toSettings'); await A(p, 'setFreq', 0); await A(p, 'start');
+    await mission(p); await pow(p); await p.reload();
+    await A(p, 'resume'); assert.match(await p.innerText('.sc'), /1 \/ 30\s*Justice Squad/);
+    await A(p, 'pause'); await A(p, 'exit'); await A(p, 'setup'); await A(p, 'setMode', 'classic'); await A(p, 'toTeams');
+    assert.match(await text(p), /Name your Hero Leagues/); assert.equal(await p.locator('#n0, #n1').count(), 2);
+  });
+
   await t('Rapid Fire: endless puzzles, retreat freely, 1 point each, no steals or bonus', async p => {
     await setup(p, { mode: 'rapid', time: 30 });
     await mission(p);
@@ -180,7 +212,7 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
   const shown = async p => byText[(await p.innerText('.gab')).trim().toUpperCase()];
   async function rapidPlay(p, n) { const out = []; for (let i = 0; i < n; i++) { out.push(await shown(p)); await A(p, 'retreat'); } return out; }
   async function setupMix(p, { diff, cats } = {}) {
-    await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'setMode', 'rapid'); await A(p, 'toSettings'); await A(p, 'setTime', 180);
+    await A(p, 'setup'); await A(p, 'setMode', 'rapid'); await A(p, 'toTeams'); await A(p, 'toSettings'); await A(p, 'setTime', 180);
     if (diff) await A(p, 'setDiff', diff);
     if (cats) for (const k of ['pop', 'food', 'say', 'home', 'out', 'life']) if (!cats.includes(k)) await A(p, 'togCat', k);
     await A(p, 'setFreq', 0); await A(p, 'start'); await mission(p);
@@ -189,7 +221,7 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
   await t('Difficulty: Easy serves only Easy puzzles; Expert only Expert', async p => {
     await setupMix(p, { diff: 'E' });
     const a = await rapidPlay(p, 25); assert.ok(a.every(d => d && d[4] === 'E'), a.map(d => d && d[4]).join(''));
-    await A(p, 'pause'); await A(p, 'exit'); await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings');
+    await A(p, 'pause'); await A(p, 'exit'); await A(p, 'setup'); await A(p, 'toTeams'); await A(p, 'toSettings');
     await A(p, 'setDiff', 'X'); await A(p, 'start'); await mission(p);
     const b = await rapidPlay(p, 25); assert.ok(b.every(d => d && d[4] === 'X'));
     assert.match(await (async () => { await A(p, 'pause'); await A(p, 'exit'); await A(p, 'continue'); await A(p, 'resume'); return 'ok'; })(), /ok/);
@@ -223,7 +255,7 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
   });
 
   await t('Categories: only the chosen groups; the brief names the mix; settings show counts', async p => {
-    await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings');
+    await A(p, 'setup'); await A(p, 'toTeams'); await A(p, 'toSettings');
     assert.match(await text(p), /324 puzzles in this mix/);
     await A(p, 'setMode', 'rapid').catch(() => {});
     for (const k of ['pop', 'say', 'home', 'out', 'life']) await A(p, 'togCat', k);
@@ -238,7 +270,7 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
   });
 
   await t('Too small a mix (Easy + Sayings = 1 puzzle): warning shown and Start disabled', async p => {
-    await A(p, 'setup'); await A(p, 'toMode'); await A(p, 'toSettings'); await A(p, 'setDiff', 'E');
+    await A(p, 'setup'); await A(p, 'toTeams'); await A(p, 'toSettings'); await A(p, 'setDiff', 'E');
     for (const k of ['pop', 'food', 'home', 'out', 'life']) await A(p, 'togCat', k);
     assert.match(await text(p), /1 puzzles in this mix[\s\S]*at least 12/);
     assert.ok(await p.locator('[data-a="start"]').isDisabled());
@@ -265,7 +297,7 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
     const q = await p.context().newPage();             // a fresh tab, as after the browser was closed
     await q.goto(BASE);
     assert.equal(await q.locator('[data-a="setup"]').count(), 1, 'menu shown');
-    await q.click('[data-a="setup"]'); await q.click('[data-a="toMode"]'); await q.click('[data-a="toSettings"]');
+    await q.click('[data-a="setup"]'); await q.click('[data-a="toTeams"]'); await q.click('[data-a="toSettings"]');
     assert.equal(await q.getAttribute('[data-a="setTime"][data-v="60"]', 'aria-pressed'), 'true', 'mission time kept');
   });
 

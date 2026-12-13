@@ -32,7 +32,7 @@ async function t(name, fn, args = ['--autoplay-policy=no-user-gesture-required']
   });
   await t('plays through setup screens, fades out when a game starts, back on exit to menu and at victory', async p => {
     await p.goto(BASE); await p.click('.ssf-skip'); await wait(600);
-    for (const a of ['how', 'back', 'setup', 'toMode', 'toSettings']) { await A(p, a); assert.ok((await state(p)).playing, a); }
+    for (const a of ['how', 'back', 'setup', 'toTeams', 'toSettings']) { await A(p, a); assert.ok((await state(p)).playing, a); }
     await A(p, 'start'); await wait(500);
     const mid = await state(p); assert.ok(mid.playing && mid.vol > 0 && mid.vol < .4, 'still fading: ' + JSON.stringify(mid));
     await wait(1400);
@@ -62,7 +62,7 @@ async function t(name, fn, args = ['--autoplay-policy=no-user-gesture-required']
     await p.addInitScript(iosHook);
     await p.goto(BASE); await p.click('.ssf-skip'); await wait(600);
     assert.ok((await state(p)).playing);
-    for (const a of ['setup', 'toMode', 'toSettings', 'start']) await A(p, a);
+    for (const a of ['setup', 'toTeams', 'toSettings', 'start']) await A(p, a);
     await wait(1900); assert.equal((await state(p)).playing, false, 'brief');
     await A(p, 'startMission'); await p.waitForSelector('[data-a="got"]'); await A(p, 'got'); await A(p, 'pow'); await wait(500);
     assert.equal((await state(p)).playing, false, 'mid-mission, after taps');
@@ -70,7 +70,7 @@ async function t(name, fn, args = ['--autoplay-policy=no-user-gesture-required']
   await t('starting a game straight after the first tap: a late play does not leak into the game', async p => {
     await p.addInitScript(() => { const P = HTMLMediaElement.prototype, play = P.play; P.play = function () { const r = play.apply(this, arguments); return new Promise(res => setTimeout(() => r.then(res, res), 700)); }; });
     await p.goto(BASE); await p.click('.ssf-skip');
-    for (const a of ['setup', 'toMode', 'toSettings', 'start', 'startMission']) await A(p, a);
+    for (const a of ['setup', 'toTeams', 'toSettings', 'start', 'startMission']) await A(p, a);
     await wait(1500); const s = await state(p); assert.ok(!s || !s.playing, JSON.stringify(s));
   });
   await t('volume slider: sets the level live, 0 silences, and the level is remembered', async p => {
