@@ -30,7 +30,7 @@ const DEV = ['iPhone SE', 'iPhone 14', 'iPhone 14 Pro Max', 'Pixel 7', 'Galaxy S
     await bot('[data-a="toBrief"]', 'handoff');
     // Team Up: mode picker, single-team name, handoff and the team victory screen
     await p.evaluate(() => localStorage.clear()); await p.reload();
-    await p.click('[data-a="setup"]'); await p.click('[data-a="setMode"][data-v="coop"]'); await bot('[data-a="toTeams"]', 'mode');
+    await p.click('[data-a="setup"]'); await p.click('[data-a="setCoop"][data-v="1"]'); await p.click('[data-a="setMode"][data-v="classic"]'); await bot('[data-a="toTeams"]', 'mode');
     await p.click('[data-a="toTeams"]'); await bot('[data-a="toSettings"]', 'coopName'); await p.click('[data-a="toSettings"]');
     await p.click('[data-a="setWin"][data-v="10"]'); await p.click('[data-a="setRiffle"][data-v="0"]'); await p.click('[data-a="setFreq"][data-v="0"]'); await p.click('[data-a="start"]');
     for (let k = 0; k < 2; k++) {

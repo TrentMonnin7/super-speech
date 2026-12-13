@@ -110,10 +110,10 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
   });
 
   await t('Team Up: one team, 5-puzzle missions with speed bonus, no Ambush, phone passes each mission', async p => {
-    await A(p, 'setup'); await A(p, 'setMode', 'coop'); await A(p, 'toTeams');
+    await A(p, 'setup'); await A(p, 'setCoop', 1); await A(p, 'setMode', 'classic'); await A(p, 'toTeams');
     assert.match(await text(p), /Name your team/); assert.equal(await p.locator('#n0, #n1').count(), 0);
     await p.fill('#nc', 'Night Owls'); await A(p, 'toSettings');
-    assert.match(await text(p), /Team Up/); assert.match(await text(p), /Team goal/);
+    assert.match(await text(p), /Team Up Classic/); assert.match(await text(p), /Team goal/);
     await A(p, 'setWin', 15); await A(p, 'setFreq', 0); await A(p, 'start');
     assert.match(await text(p), /Team goal\s*0 of 15 points/);
     await mission(p);
@@ -133,11 +133,30 @@ const allOops = async p => { for (let i = 0; i < 5; i++) await oops(p); };
     assert.match(await text(p), /reached in\s*2 missions/); assert.match(await text(p), /Your best to 15\s*2 missions · new record!/);
   });
 
+  await t('Team Up Rapid Fire: one team, endless puzzles, 1 point each, plays to the goal; its own best record', async p => {
+    await A(p, 'setup'); await A(p, 'setCoop', 1); await A(p, 'setMode', 'rapid');
+    assert.match(await text(p), /Team Up Rapid Fire/); assert.match(await text(p), /Reach 50 points together/);
+    await A(p, 'toTeams'); assert.match(await text(p), /Name your team/); await A(p, 'toSettings');
+    assert.match(await text(p), /Step 3 of 3 · Team Up Rapid Fire/);
+    await A(p, 'setWin', 10); await A(p, 'setFreq', 0); await A(p, 'start');
+    assert.match(await text(p), /Mode\s*Team Up Rapid Fire/);
+    await mission(p);
+    for (let i = 0; i < 6; i++) await pow(p);
+    await A(p, 'retreat'); await A(p, 'retreat'); await tick(p, 61000);
+    const r = await text(p);
+    assert.match(r, /cracked 6 puzzles/); assert.doesNotMatch(r, /Speed bonus|Steals/); assert.match(r, /6 of 10 points: 4 to go/);
+    await A(p, 'afterResults'); assert.match(await text(p), /Pass the phone to a new Lead Hero/);
+    await mission(p); for (let i = 0; i < 4; i++) await pow(p); await tick(p, 61000); await A(p, 'afterResults');
+    assert.match(await text(p), /10 points: goal of 10 reached in\s*2 missions/);
+    const best = JSON.parse(await p.evaluate(() => localStorage.getItem('ss-coop-best')));
+    assert.deepEqual(best, { r10: 2 });                                         // kept apart from Team Up Classic
+  });
+
   await t('Team Up survives a reload mid-game; the two-league games still name both leagues', async p => {
-    await A(p, 'setup'); await A(p, 'setMode', 'coop'); await A(p, 'toTeams'); await A(p, 'toSettings'); await A(p, 'setFreq', 0); await A(p, 'start');
+    await A(p, 'setup'); await A(p, 'setCoop', 1); await A(p, 'setMode', 'classic'); await A(p, 'toTeams'); await A(p, 'toSettings'); await A(p, 'setFreq', 0); await A(p, 'start');
     await mission(p); await pow(p); await p.reload();
     await A(p, 'resume'); assert.match(await p.innerText('.sc'), /1 \/ 30\s*Justice Squad/);
-    await A(p, 'pause'); await A(p, 'exit'); await A(p, 'setup'); await A(p, 'setMode', 'classic'); await A(p, 'toTeams');
+    await A(p, 'pause'); await A(p, 'exit'); await A(p, 'setup'); await A(p, 'setCoop', 0); await A(p, 'setMode', 'classic'); await A(p, 'toTeams');
     assert.match(await text(p), /Name your Hero Leagues/); assert.equal(await p.locator('#n0, #n1').count(), 2);
   });
 

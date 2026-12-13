@@ -24,10 +24,11 @@ Game progress and settings are saved in the browser's local storage.
   that were retreated from or not reached, with 15 seconds per steal (the clock stops on REVEAL;
   if it runs out, the steal is missed). First to 30.
 - **Rapid Fire:** as many phrases as possible in 60 seconds, no steals or bonuses. First to 50.
-- **Team Up:** cooperative. Everyone is one team (one name, one score). Same 5-phrase, 60-second
-  missions and speed bonus as Classic, no Ambush; the phone goes to a new Lead Hero each mission until
-  the team reaches its goal (30 by default). The win screen shows how many missions it took and the
-  best so far for that goal (kept on the phone).
+- **Team Up:** cooperative versions of both modes. Pick *Two leagues* or *Team Up* at the top of the
+  mode screen. Everyone is one team (one name, one score) and the phone goes to a new Lead Hero each
+  mission until the team reaches its goal. *Team Up Classic* plays Classic missions without Ambush
+  (goal 30); *Team Up Rapid Fire* plays Rapid Fire rounds (goal 50). The win screen shows how many
+  missions it took and the best so far for that mode and goal (kept on the phone).
 
 In both modes the clock stops once REVEAL is tapped and starts again on POW! or OOPS!.
 
